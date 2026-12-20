@@ -80,6 +80,8 @@ E aceeași idee ca la 9. Fiecare zece conține un 8 și mai rămân 2. În 43 su
 234 ÷ 6. Lui 6 îi lipsesc 4 până la 10, iar numerele cresc repede: 2; 3 + 8 = 11; 4 + 44 = 48. Câtul se strânge greu (2 × 10 + 11 = 31), iar restul 48 trebuie împărțit din nou la 6: iese 39 rest 0. E corect, dar pe abac, cu tabla lui 6, merge mai repede și mai sigur. La fel la 8 cu cifre mari: 987 ÷ 8 dă 9; 8 + 18 = 26; 7 + 52 = 59, prea multe socoteli pentru un rezultat pe care abacul îl dă direct (123 rest 3). Nici 11, 12 sau 101 nu sunt pentru metoda asta: sunt peste bază și au lecția lor, „Puțin peste 100”. Întrebarea pe care și-o pune copilul: „Divizorul e chiar sub 10 sau sub 100 și îi lipsește puțin, 1, 2 sau 3? Dacă da, folosesc ce lipsește. Dacă nu, abacul.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți pe abac 123 ÷ 8.” Copiii lucrează cum știu. Copilul care n-a împărțit încă pe abac încearcă cu tabla lui 8 și verifică prin înmulțire. Scrii rezultatul pe tablă: 15 rest 3. Apoi: „Acum faceți 123 ÷ 8 în scris, cu metoda de la 9.” Aștepți. Cei mai mulți scriu 1; 1 + 2 = 3; 3 + 3 = 6, adică 13 rest 6. „Verificăm. Cât face 13 × 8 + 6?” 110. „Dar noi aveam 123. Metoda de la 9 nu merge la 8 așa cum e. Hai să vedem ce trebuie schimbat.”

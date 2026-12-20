@@ -70,6 +70,8 @@ Nu e o metodă pe care o alegi pentru viteză. O folosești ca joc, ca verificar
 Exemplul de „nu”: 98 × 97. Cu tabelul: stânga 97, 48, 24, 12, 6, 3, 1, adică șapte rânduri; dreapta 98, 196, 392, 784, 1568, 3136, 6272; se păstrează 98, 3136 și 6272, iar suma e 98 + 3136 + 6272 = 9506. Cu „Aproape de 100” iese în câteva secunde: 97 − 2 = 95 și 3 × 2 = 6, scris 06, deci 9506. Nici 6 × 7 nu cere tabel: e în tablă. Întrebarea pe care și-o pune copilul: „Vreau răspunsul repede? Atunci aleg altă metodă. Vreau să verific pe alt drum sau să mă joc? Atunci tabelul.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți pe abac 13 × 24.” Copiii lucrează cum știu. Scrii rezultatul mare, într-un colț al tablei: 312. Apoi o încălzire rapidă, fără scris: „Dublul lui 24?” 48. „Dublul lui 48?” 96. „Dublul lui 96?” 192. „Jumătatea lui 12?” 6. „Și jumătatea lui 13?” Unii spun „6 și jumătate”. „Bine. Dar dacă nu vrei jumătăți? Câte întregi încap?” 6, și rămâne 1.

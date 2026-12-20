@@ -58,6 +58,8 @@ Pe foaia cu pătrățele se vede cu ochii. Un pătrat de 10 pe 10 are 100 de pă
 46 × 53. 46 + 53 = 99, iar jumătatea lui 99 nu e număr întreg: nu există un mijloc bun. Copilul lucrează pe abac (mai încolo va avea „Vertical și încrucișat”, bună pentru orice numere); rezultatul e 46 × 53 = 2438. Nici 34 × 40 nu e pentru mijloc: mijlocul e 37, iar pătratul lui 37 nu-l știe nimeni din cap. Un caz aparte e 43 × 47: metoda merge (45 × 45 − 2 × 2 = 2025 − 4 = 2021), dar la „Unitățile fac zece” e mai scurt: zecile sunt aceleași și 3 + 7 = 10, deci 4 × 5 = 20; 3 × 7 = 21; rezultat 2021. Întrebarea pe care și-o pune copilul: „Adun și împart la 2. Iese un număr întreg al cărui pătrat îl știu?”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât face 5 ori 5?” 25. „Dar 50 ori 50?” 2500. „30 ori 30?” 900. Apoi: „Puneți pe abac 47 × 53.” Copiii lucrează cum știu. Tu scrii 47 × 53 pe tablă și aștepți rezultatul de la toți: 2491. Îl scrii mare, lângă exercițiu. „Azi îl facem din cap, în două socoteli mici.”

@@ -93,6 +93,8 @@ Un triplet combinat cu el însuși: (3, 4, 5) cu (3, 4, 5) dă 16 − 9 = 7, apo
 Întrebarea pe care și-o pune copilul: „Fac pătratele celor două mici și le adun. Dă exact pătratul celui mare?”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Triunghiul din caiet (5 minute).**
 „În caiet, pe liniile pătrățelelor, desenați un colț: 3 pătrățele în sus și 4 pătrățele spre dreapta. Uniți capetele cu o linie oblică.” Apoi: „Cât de lungă e linia oblică, în pătrățele?” Fiecare pune fâșia de hârtie pe linia oblică și însemnează lungimea cu creionul. Apoi așază fâșia pe o linie a caietului. Răspunsul pe care îl cauți: exact 5 pătrățele. „Încercați cu 2 în sus și 3 spre dreapta.” De data asta linia oblică iese între 3 și 4 pătrățele, nu fix. „Deci 3, 4, 5 au ceva special.”

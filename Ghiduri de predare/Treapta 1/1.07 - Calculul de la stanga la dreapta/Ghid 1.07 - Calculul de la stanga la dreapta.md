@@ -9,7 +9,7 @@ _Pentru cine predă. Tot ce îți trebuie pentru lecție e aici: ce predai, cum,
 | **Ce învață copiii** | Să adune și să scadă din cap numere de două și trei cifre începând cu cifra cea mai mare, ca pe abac. Pe două drumuri: „corectez din mers” (țin în minte un număr care crește și îl îndrept când vine o zece de la dreapta) și „mă uit înainte” (înainte să spun o cifră, mă uit la coloana din dreapta, ca cifra spusă să fie deja cea bună). |
 | **Ce trebuie să știe dinainte** | Adunarea și scăderea pe abac cu numere de trei cifre, cu prietenii mari. Să țină în minte un număr de două-trei cifre cât mai face un calcul mic. Ajută dacă au făcut Prin adunare și prin scădere și Suma cifrelor și cercul celor nouă puncte (suma cifrelor e o verificare bună la adunare). |
 | **Pentru cine** | Copiii din R, T și Y. Pe abac lucrează de la stânga de ani de zile. Nou e că acum nu au abacul în față și că o cifră spusă cu voce tare nu se mai poate schimba. Lecția le dă obiceiul direcției pentru tot cursul: și înmulțirile de mai târziu merg tot de la stânga. |
-| **Cât durează** | Cam 40 de minute. Adunarea e miezul lecției. Scăderea (momentul 4 și nivelul greu al exercițiilor) se poate muta la începutul orei următoare. Cazul în care coloana din dreapta dă fix 9 (456 + 348) nu apare în exercițiile generate: e pentru copiii care termină repede. |
+| **Cât durează** | Cam 40 de minute. Adunarea e miezul lecției. Scăderea (momentul 4 și nivelul greu al exercițiilor) se poate muta la începutul orei următoare. Cazul în care coloana din dreapta dă fix 9 (456 + 348) e pe fișă la exercițiul 2: cine termină repede îl ia și explică ce s-a întâmplat. |
 | **Ce pregătești** | Abacul fiecăruia; fișa „De la stânga la dreapta”, câte una de copil (5 bucăți); materialele 1, 2, 3 și 4 deschise pe ecranul mare sau printate; pentru joc, câte o tăbliță de scris și un marker de copil (merge și o foaie A4 pusă într-o folie). Toate sunt la secțiunea 8. |
 | **Numele** | Pentru copii: Calculul de la stânga la dreapta. Pentru tine: nu are sutră proprie. E un mod de lucru: aduni și scazi pe coloane pornind de la cifra cea mai mare, iar trecerea peste zece o hotărăști înainte să spui cifra. |
 
@@ -78,6 +78,8 @@ Regula: **„sus minus jos, minus 1 dacă la vecinul din dreapta sus e mai mic�
 Întrebarea pe care și-o pune copilul: „Am două numere cu mai multe cifre, de mărimi apropiate? De la stânga. Adun un număr mic sau scad dintr-un număr rotund? Folosesc metoda lui.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Puneți 436 pe abac. Adunați 287, de la stânga: întâi sutele.” După sute îi oprești: „Ce ați pus pe tija sutelor?” 6. „Acum zecile.” După zeci: „Uitați-vă la tija sutelor. A rămas 6?” Nu, e 7. „De unde a venit bila în plus?” Zecile au trecut peste zece. „Acum unitățile.” După unități: „S-a mai schimbat ceva în stânga?” Zecile, din 1 în 2. „Care cifră a rămas cum ați pus-o prima dată?” Doar unitățile. Arăți materialul 1, „Pe abac: 436 + 287, de la stânga”. Concluzia o spun copiii: „Cifra din stânga se mai schimbă când vine o zece de la dreapta.”

@@ -67,6 +67,8 @@ De unde vin scăpările. Verificarea se uită doar la egalitate, nu și la mări
 Nu te bazezi pe ea când împărțitorul dă 9. 2301 ÷ 9 face 256 rest 6? 256 dă 4; 4 × 9 = 36, adică 9; 9 + 6 = 15, adică 6; 2301 dă 6. Se potrivește, și totuși e greșit: corect e 255 rest 6, pentru că 255 × 9 + 6 = 2301. La 9, 18, 27, 36 și ceilalți din tabla lui 9 verificarea nu vede câtul, deci verifici prin înmulțire. Întrebările pe care și le pune copilul, în ordine: „Restul e mai mic decât împărțitorul? Cifrele se potrivesc? Împărțitorul nu dă 9? Dacă da la toate, am încredere.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de la ce știu (5 minute).**
 „Cât face 29 ÷ 4?” 7 rest 1. „De unde știți că e bine?” Răspunsul pe care îl cauți: 7 × 4 = 28, plus 1 fac 29. Scrii pe tablă: 29 = 7 × 4 + 1. Apoi: „Scrieți pe margine 3456. Acum împărțiți-l pe abac la 7.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 493 rest 5. „Verificați la fel ca la 29.” Un copil face pe abac 493 × 7 = 3451 și adaugă 5: 3456. „Cât a durat verificarea?” Aproape cât împărțirea. „La înmulțire aveam o verificare scurtă. Care era?” Cifra de control.

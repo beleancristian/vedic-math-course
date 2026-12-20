@@ -100,6 +100,8 @@ Pătratul e simetric pentru că 4 × 7 face cât 7 × 4. Diagonala are doar 1, 4
 Cercul nu dă rezultatul, doar punctul pe care cade. La 7 × 8, dacă copilul ezită între 56 și 65, cercul nu ajută: amândouă cad pe 2. La fel la 6 × 7, între 42 și 51: amândouă cad pe 6. Atunci verifici altfel: pe abac, sau cu un fapt vecin, 7 × 8 = 7 × 7 + 7. Întrebarea pe care și-o pune copilul: „Numerele între care ezit cad pe puncte diferite? Dacă da, cercul îmi spune care e bun. Dacă nu, verific altfel.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți 3 pe abac. Adăugați 3. Încă 3.” După fiecare adunare copiii citesc de pe tije ce e pe abac și spun suma cifrelor: 3, 6, 9, apoi 12, care dă 1 + 2 = 3, apoi 15, care dă 6, 18, care dă 9, 21, care dă 3. Scrii pe tablă, pe un rând, doar sumele: 3, 6, 9, 3, 6, 9, 3. „Ce observați?” Răspunsul pe care îl cauți: se repetă 3, 6, 9. „Ce am făcut, de fapt, pe abac?” Tabla lui 3.

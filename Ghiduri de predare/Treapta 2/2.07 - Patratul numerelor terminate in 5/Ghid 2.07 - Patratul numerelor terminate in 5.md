@@ -68,6 +68,8 @@ La virgulă e aceeași desfacere: 7,5 × 7,5 = 49 + 3,5 + 3,5 + 0,25 = 56,25.
 36²: nu se termină în 5. Dacă copilul aplică totuși regula, face 3 × 4 = 12, lipește 6 × 6 = 36 și scrie 1236; corect e 36 × 36 = 1296. 35 × 45: amândouă se termină în 5, dar nu e același număr. Regula ar da 1225; corect e 35 × 45 = 1575. Pentru acestea copilul înmulțește pe abac, cu cele patru produse. Întrebarea pe care și-o pune: „Se termină în 5? E înmulțit cu el însuși? Dacă răspund de două ori da, merge.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (8 minute).**
 Dacă în grupă sunt copii din R care nu știu semnul ², începi cu foaia cu pătrățele: „Desenați un pătrat cu 5 pătrățele pe o parte. Câte pătrățele are în total?” 25. „Asta e 5 la pătrat: 5 ori 5. Se scrie 5 cu un 2 mic sus.” Apoi: „Faceți pe abac 15 × 15.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Apoi 25 × 25 și 45 × 45. Cine termină repede face și 55 × 55. Scrii rezultatele unul sub altul pe tablă: 225, 625, 2025, 3025. „Ce au la fel?” Se termină toate în 25. Acoperi 25 cu mâna. „Ce rămâne în față?” 2, 6, 20, 30. „La 25 × 25, ce stă în fața lui 5?” 2. „2 ori cât dă 6?” 3. „La 45, 4 ori cât dă 20?” 5. Copiii ajung singuri la „ce stă în față, ori următorul”. Dacă au făcut „Unitățile fac zece”, întrebi: „25 × 25 are tipar? În față aceeași cifră, unitățile fac 10?” Da, 5 + 5 = 10, și e așa la orice număr terminat în 5.

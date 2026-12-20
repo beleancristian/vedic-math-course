@@ -66,6 +66,8 @@ Pentru 25 nu folosi exemplul cu monedele: la noi nu există monedă de 25 de ban
 7 × 8 îl știe din tablă, iar 12 × 4 îl face pe loc: trei dublări sau două ar fi un ocol. 43 × 6: 6 nu e în familie. Merge „ori 3, apoi dublu”, dar e mai simplu pe abac. Întrebarea pe care și-o pune copilul: „Înmulțesc cu 4, 8, 5, 25 sau 50? Și celălalt număr e mai mare decât ce știu din tablă? Dacă da la amândouă, dublez sau înjumătățesc.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Puneți pe abac 46 × 5.” Copiii lucrează cum știu. Aștepți rezultatul de la toți: 230. Îl scrii pe tablă. „Acum 46 × 10.” Răspund pe loc: 460, numărul se mută cu o tijă la stânga. Scrii 460 lângă 230. „Ce legătură vedeți între 460 și 230?” Îi lași să caute. Răspunsul pe care îl cauți: 230 e jumătate din 460. „De ce jumătate? Cât e 5 față de 10?” Jumătate din 10. Copiii au o bănuială: ori 5 înseamnă ori 10, apoi jumătate. O verifică: „38 × 5. Jumătate din voi pe abac, jumătate cu zero și jumătate.” Cei cu regula: 380, jumătate 190. Cei de pe abac: tot 190. Abia acum arăți materialul 1, „Pe abac, 46 × 10 și 46 × 5”.

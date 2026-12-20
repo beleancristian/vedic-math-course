@@ -93,6 +93,8 @@ Copiii care au făcut „Numerele cu bară” pot scrie dreapta 0̄8̄; e acela�
 Întrebarea copilului: „Abaterea e mică? Știu sigur că numărul e un cub?”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Cuburile de la 1 la 10 (6 minute).**
 „Cât face 4²?” 16. „Azi mergem mai departe: 4 × 4 × 4. Cât face?” 16 × 4 = 64. „Asta e 4 la cub.” Împarți fișa (materialul 5). Fiecare copil face pe abac două cuburi din rândul 1 (unul face 3³ și 8³, altul 4³ și 9³ și așa mai departe), apoi le spun cu voce tare și toți completează. La 10³ întrebi: „Câte zerouri?” Trei.

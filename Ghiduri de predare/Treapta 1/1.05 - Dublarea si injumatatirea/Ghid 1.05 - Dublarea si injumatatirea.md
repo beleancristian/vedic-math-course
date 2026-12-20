@@ -71,6 +71,8 @@ Când prima cifră e impară, copilul are două drumuri. La 178: fie 100, 70 și
 Întrebarea pe care și-o pune copilul: „Am un număr de două-trei cifre înmulțit sau împărțit cu 2, 4 sau 8? Dacă da, dublez sau înjumătățesc. Dacă la înjumătățire dau de un număr impar înainte de final, împărțirea nu iese exact.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Încălzirea: dubluri și jumătăți (4 minute).**
 Rapid, cu toată grupa: „Dublul lui 6? Al lui 7? Al lui 8? Al lui 9?” 12, 14, 16, 18. „Jumătatea lui 40? A lui 80? A lui 60?” 20, 40, 30. Apoi: „Jumătatea lui 70?” Unii se opresc. „70 e 60 și încă 10. Jumătatea lui 60? Jumătatea lui 10?” 30 și 5, deci 35. Faceți la fel 30, 50 și 90: 15, 25, 45. La final: „Jumătatea lui 300?” 150.

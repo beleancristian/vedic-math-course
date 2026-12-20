@@ -80,6 +80,8 @@ Fiecare sută conține un 88 și îi mai rămân 12. În 1102 sunt 11 sute și �
 1234 ÷ 67. Lui 67 îi lipsesc 33 și produsele cresc repede: 1 × 33 = 33, apoi 5 × 33 = 165, care nici nu mai încape pe două coloane. Restul iese 229 și trebuie corectat de trei ori până la 18 rest 28. Rezultatul e corect, dar pe abac iese mai repede și mai sigur (mai încolo copiii vor avea și „Împărțirea pe un rând”, bună pentru orice împărțitor). Nici împărțitorii puțin peste 100 (104, 112) nu sunt pentru metoda asta: au lecția lor, „Puțin peste 100”. Iar la 90 sau la alt număr terminat în 0 se împarte direct. Întrebarea pe care și-o pune copilul: „Împărțitorul e puțin sub 100 și ce îi lipsește se înmulțește ușor din cap?” Ca reper pentru tine: ce lipsește să fie cel mult 12.
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât îi lipsește lui 88 până la 100?” 12. „Lui 93?” 7. „Lui 97?” 3. Apoi: „Puneți pe abac 1102 ÷ 88.” Copiii din T și Y împart cum știu. Cei din R așteaptă rezultatul și îl verifică: 12 × 88 pe abac, plus 46. Scrii pe tablă 1102 ÷ 88 și rezultatul, 12 rest 46. „V-a luat ceva timp. Azi îl facem cu o înmulțire mică.”

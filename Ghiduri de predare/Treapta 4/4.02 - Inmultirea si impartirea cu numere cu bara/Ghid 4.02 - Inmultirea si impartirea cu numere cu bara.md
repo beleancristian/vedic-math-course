@@ -96,6 +96,8 @@ Pentru tine: metodele nu se schimbă (Vertical și încrucișat, Împărțirea p
 Întrebarea pe care și-o pune copilul: „Cifra pe care o rescriu e 8 sau 9 și bara rămâne de o cifră după înmulțire? Dacă da, bară. Dacă nu, drumul obișnuit.” Cu 7 merge și el, dacă bara rămâne mică: 67 × 3 dă 7 3̄ × 3, adică 21 9̄ = 201 (exercițiile grele au câteva numere terminate în 7).
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Faceți 29 × 3 pe abac, cum știți.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce înmulțiri mici ați făcut?” 2 × 3 = 6 și 9 × 3 = 27. „Care a fost mai grea?” 9 × 3: a dat două cifre și s-a adunat peste zeci. Scrii pe tablă: 60 + 27 = 87. Apoi: „Cum scriem 29 cu bară?” 3 1̄. „Ce mișcare de pe abac e asta?” Pun trei zeci, scot unu.

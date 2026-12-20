@@ -107,6 +107,8 @@ Legătura cu Vertical și încrucișat: 59 × 73 se face acolo în trei pași, 5
 Întrebarea pe care și-o pune copilul: „Împărțitorul are drum scurt? Dacă nu, împart pe un rând. Indicatorul e 7, 8 sau 9? Atunci am grijă la corecții.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Faceți 986 ÷ 42 pe abac, cum știți. După fiecare scădere, spuneți cu voce tare ce ați scăzut și ce a rămas.” Tu scrii pe tablă, una sub alta, ce spun: cifrele câtului și ce rămâne după fiecare scădere. Dacă ordinea lor e alta decât cea din secțiunea 2, o păstrezi pe a lor. Apoi: „După ce cifră ați ghicit prima cifră a câtului?” După 4, prima cifră a lui 42. „Și 2-ul din 42 când l-ați folosit?” După, la o scădere separată. Pe abac a ieșit 23 rest 20. Un copil verifică: 23 × 42 + 20 = 986.

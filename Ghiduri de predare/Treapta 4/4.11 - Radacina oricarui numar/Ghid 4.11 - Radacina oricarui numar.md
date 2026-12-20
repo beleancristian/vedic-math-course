@@ -85,6 +85,8 @@ Pentru tine: e formula pătratului unei sume, citită invers. Pentru copii e des
 Întrebarea pe care și-o pune copilul: „Știu că iese exact? Atunci Rădăcina care iese exact. Împărțitorul iese 2 sau 4? Atunci iau răspunsul din tabelul pătratelor.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Metoda de data trecută ne păcălește (5 minute).**
 Scrii √5321. „Faceți-o cum ați învățat la Rădăcina care iese exact.” Copiii ajung la: 53 dă 7, ultima cifră 1 dă 71 sau 79, 53 e sub 56, deci 71. „Verificați pe abac: 71 × 71.” Iese 5041, nu 5321. „Ce s-a întâmplat?” 5321 nu iese exact, iar metoda nu ne-a avertizat. „Atunci ce rădăcină are? Între ce numere?” Cu tabelul sau pe abac: 72 × 72 = 5184 și 73 × 73 = 5329. Deci 72 și încă ceva: 5321 − 5184 = 137. „Azi găsim și 72, și 137, fără să încercăm pătrate la nimereală.” Dacă un copil din Y spune că pe abac a scos rădăcina și din numere care nu ies exact, îl lași să povestească pe scurt cum.

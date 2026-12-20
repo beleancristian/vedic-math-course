@@ -80,6 +80,8 @@ Privirea înainte merge la orice înmulțire. „Când nu” înseamnă aici „
 Întrebarea pe care și-o pune copilul: „Au numerele un tipar? Tiparul îmi dă direct prima parte. Nu au? Privirea înainte.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Faceți 73 × 7 pe abac. Începeți cu 7 × 7.” După ce au pus 49, îi oprești: „Dacă ar trebui să spuneți acum rezultatul cu voce tare, cu ce ați începe?” Cei mai mulți spun „patru sute...”. „Continuați cu 3 × 7.” Pe abac iese 511. „Ce s-a întâmplat cu 4?” S-a făcut 5. „Deci «patru sute» era greșit. Pe abac, bilele au reparat singure. Dacă o spuneam cu voce tare, n-o mai puteam lua înapoi. Ce trebuia să știm înainte să vorbim?” Răspunsul pe care îl cauți: ce vine din 21, adică cele 2 zeci.

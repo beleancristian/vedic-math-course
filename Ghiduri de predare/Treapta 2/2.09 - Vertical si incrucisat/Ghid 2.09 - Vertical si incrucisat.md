@@ -72,6 +72,8 @@ Vertical și încrucișat merge la orice două numere. „Când nu” înseamnă
 Întrebarea pe care și-o pune copilul, în ordinea asta: „Sunt amândouă aproape de 100? Au aceeași cifră în față și ultimele fac 10? Dacă nu, vertical și încrucișat.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Faceți 21 × 13 pe abac, cum știți. Spuneți cu voce tare fiecare înmulțire mică.” Tu scrii pe tablă, una sub alta, înmulțirile pe care le spun, în ordinea lor (de obicei 1 × 2, 1 × 1, 3 × 2, 3 × 1). Dacă ordinea lor e alta, o păstrezi pe a lor: contează doar pe ce tije ajunge fiecare produs. „Pe ce tije a ajuns fiecare?” Scrii lângă ele: sute, zeci, zeci, unități. „Care două au ajuns pe aceleași tije?” 1 × 1 și 3 × 2. „Dacă le adunăm dinainte, cât fac?” 7. „Deci câte bucăți avem, de fapt?” Trei: 2 sute, 7 zeci, 3 unități. Pe abac a ieșit 273.

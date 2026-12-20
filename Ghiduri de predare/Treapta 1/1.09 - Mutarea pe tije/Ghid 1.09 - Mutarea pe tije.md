@@ -71,6 +71,8 @@ E cea mai ușoară lecție din treaptă, dar o folosesc multe lecții de mai tâ
 Testul pe care îl învață copilul: „Înmulțesc sau împart cu un 1 urmat doar de zerouri? Dacă da, mut. Dacă am virgulă, mut virgula și nu adaug zerouri.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți 47 pe abac.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Cât face 47 × 10? Cei din R știu o regulă.” Adaug un zero: 470. „Ștergeți și puneți 470.” Apoi: „Uitați-vă la bilele lui 4 și ale lui 7. Unde erau înainte și unde sunt acum?” Răspunsul pe care îl cauți: sunt aceleași bile, o tijă mai la stânga. „Și ce e pe tija unităților?” Nimic, e goală. „Deci zeroul pe care îl scrieți e tija goală.” Apoi 47 × 100: copiii propun singuri două tije mai la stânga, 4700. Întrebi: „Și ori 1000?” Trei tije: 47000. La final arăți materialul 1.

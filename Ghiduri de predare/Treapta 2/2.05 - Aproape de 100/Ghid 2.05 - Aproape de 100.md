@@ -71,6 +71,8 @@ Pe tablă se așază în două coloane (materialul 1):
 67 × 72. Le lipsesc 33 și 28, iar 33 × 28 e mai greu decât exercițiul de la care ai pornit. Aici copilul lucrează pe abac (mai încolo va avea și metoda „vertical și încrucișat”, bună pentru orice numere). Nici 97 × 43 nu e pentru bază: 97 e aproape de 100, dar 43 e departe. Întrebarea pe care și-o pune copilul: „Sunt amândouă aproape de 100 și ce le lipsește se înmulțește ușor din cap?” Ca reper pentru tine: ce lipsește să fie cel mult 12.
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât îi lipsește lui 97 până la 100?” 3. „Lui 94?” 6. „Lui 88?” 12. Apoi: „Puneți pe abac 97 × 94.” Copiii lucrează cum știu. Tu scrii 97 × 94 pe tablă și aștepți rezultatul de la toți: 9118. Îl scrii mare, lângă exercițiu. „V-a luat ceva timp. Azi îl facem din cap.”

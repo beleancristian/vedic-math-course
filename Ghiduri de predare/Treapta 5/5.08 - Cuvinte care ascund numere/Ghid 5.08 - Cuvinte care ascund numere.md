@@ -80,6 +80,8 @@ Codul e o simplă înlocuire: fiecare cifră are mai multe consoane din care să
 - **Pe cuvinte românești.** În „casa”, c se citește „k”, dar în tabel c e cel din „ce”. Codul ar da cifre care nu înseamnă nimic. Întrebarea copilului: „E scris cu silabe din tabel? Atunci îl pot decoda. Altfel, nu.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Mesajul de pe tablă (6 minute).**
 Scrii pe tablă, fără nicio explicație:

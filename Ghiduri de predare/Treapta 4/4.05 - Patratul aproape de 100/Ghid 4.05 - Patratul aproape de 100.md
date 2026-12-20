@@ -72,6 +72,8 @@ La început se așază în două coloane, ca la „Aproape de 100”, cu număru
 67². Îi lipsesc 33 până la 100, iar 33 × 33 e mai greu decât exercițiul de la care ai pornit. Copilul îl face pe abac (67 × 67 = 4489); mai încolo va avea și o metodă pentru orice pătrat. Nici 75² nu e pentru bază: se termină în 5, deci cu „Pătratul numerelor terminate în 5” iese mai repede: 7 × 8 = 56, lipești 25, rezultat 5625. Întrebarea pe care și-o pune copilul: „Stă lângă 10, 100 sau 1000 și ce îi lipsește înmulțesc ușor din cap cu el însuși?” Ca reper pentru tine: ce lipsește să fie cel mult 19, după ce copiii și-au făcut pătratele de la 11 la 19.
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât îi lipsește lui 96 până la 100?” 4. „Lui 88?” 12. „Cât face 97 × 94, cu Aproape de 100?” 9118. Apoi: „Puneți pe abac 96 × 96.” Copiii lucrează cum știu. Tu scrii pe tablă 96 × 96 și, lângă, 96². „Cum se citește?” 96 la pătrat. Aștepți rezultatul de la toți: 9216. Îl scrii mare. „Azi îl facem din cap, cu ce știți deja.”

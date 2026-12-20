@@ -63,6 +63,8 @@ Cât lipsește până la zecea rotundă se află cu perechile lui 10: la 28 te u
 Întrebarea pe care și-o pune copilul: „Numărul pe care îl adun sau îl scad e cu 1, 2 sau 3 sub o zece rotundă? Dacă da, rotunjesc. Dacă nu, merg direct.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți 38 pe abac. Adăugați 7.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce au făcut degetele? Spuneți pe rând.” Răspunsul pe care îl cauți: pe unități au scos 3, pe zeci au pus o bilă. „Cât valorează bila de pe zeci?” 10. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 3. Scrii pe tablă: plus 7, scot 3, pun o zece. Apoi: „Puneți 62. Scădeți 8.” Pe zeci au scos o bilă, pe unități au pus 2. Scrii: minus 8, scot o zece, pun 2. Arăți materialele 1 și 2. „Asta e matematică vedică. O faceți de când ați învățat prietenii mari. Azi o facem fără abac.”
@@ -172,7 +174,7 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 **Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
 
 
-**Magazinul fără mărunțiș.** Materiale: materialul 5, decupat: etichetele de preț (pagina 1), bancnotele de 10 lei (pagina 2, printată de trei ori: 4 cumpărători × 10 bancnote = 40) și monedele de 1 leu (pagina 3). În loc de monede merg și nasturi sau jetoane. Pe masă pui etichetele, cu fața în sus. Un copil e vânzătorul și ține cutia cu monede. Ceilalți sunt cumpărători și primesc fiecare 10 bancnote, adică 100 de lei.
+**Magazinul fără mărunțiș.** Materiale: materialul 5, decupat: etichetele de preț (pagina 1), bancnotele de 10 lei (pagina 2, printată de trei ori: ajung pentru 4 cumpărători × 10 bancnote = 40) și monedele de 1 leu (pagina 3). În loc de monede merg și nasturi sau jetoane. Pe masă pui etichetele, cu fața în sus. Un copil e vânzătorul și ține cutia cu monede. Ceilalți sunt cumpărători și primesc fiecare 10 bancnote, adică 100 de lei.
 Pe rând, fiecare cumpărător alege un lucru și spune tot drumul cu voce tare: „Am 100 de lei. Acuarelele costă 28. Dau 30 și primesc 2 înapoi. Îmi rămân 72.” Vânzătorul verifică, dă restul în monede, iar cumpărătorul își numără banii: 7 bancnote și 2 monede fac 72. La a doua cumpărătură: „Am 72. Pixul costă 19. Dau 20 și primesc 1. Îmi rămân 53.” Dacă cumpărătorul greșește socoteala, dă rândul mai departe. După fiecare tură, vânzătorul devine cumpărător, iar vecinul lui devine vânzător. Jocul e metoda, făcută cu mâinile: 100 − 28 = 100 − 30 + 2 = 72.
 
 **Scara (fără materiale, bun de încălzire).** Spui un număr de pornire, de exemplu 23. Pe rând, fiecare copil adaugă 9 și spune tot drumul: „plus zece, minus unu: 32”. Următorul: „plus zece, minus unu: 41”. Cine greșește sau se oprește iese din rând până la tura următoare. Varianta grea: strigi pe sărite „plus nouă!” sau „minus opt!”.

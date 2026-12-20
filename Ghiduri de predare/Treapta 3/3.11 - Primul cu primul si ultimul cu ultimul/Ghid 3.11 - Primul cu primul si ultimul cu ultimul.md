@@ -71,6 +71,8 @@ Pe scurt, metoda citește înmulțirea în scris de la ambele capete.
 Întrebarea pe care și-o pune copilul: „Iese exact? Câtul are două cifre? Împărțitorul nu se termină în 5 sau 0? Dacă da la toate, primul cu primul și ultimul cu ultimul. Dacă nu, împart.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Copiii din T și Y: „Faceți pe abac 4307 ÷ 73.” Copiii din R: „Faceți pe abac 73 × 59.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Cei din T și Y spun câtul: 59, fără rest. Cei din R spun rezultatul: 4307. „Ce observați?” Au făcut aceeași socoteală, unii înainte, alții înapoi. Apoi, către cei din T: „Cifra 9 din cât când a apărut: la început sau la sfârșit?” La sfârșit, după toată munca. „Azi aflăm câtul fără să împărțim: prima cifră de la început, ultima de la sfârșit.”

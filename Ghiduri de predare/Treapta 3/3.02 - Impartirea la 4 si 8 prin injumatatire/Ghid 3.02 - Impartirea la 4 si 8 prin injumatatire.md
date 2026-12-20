@@ -70,6 +70,8 @@ La cât și rest: ce rămâne la a doua înjumătățire nu se adună simplu cu 
 Întrebarea pe care și-o pune copilul: „Împart la 4 sau la 8, iar numerele pe care le înjumătățesc sunt pare? Atunci înjumătățesc. Dacă nu, abacul.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Încălzirea: jumătăți (4 minute).**
 Rapid, cu toată grupa: „Jumătatea lui 48? A lui 86? A lui 70? A lui 90?” 24, 43, 35, 45. Apoi: „Jumătatea lui 17?” Unii spun 8 și ceva. „8 și rămâne 1.” Faceți la fel 13 și 19: 6 și rămâne 1; 9 și rămâne 1. La final: „Jumătatea lui 178?” 89. Dacă nu vine repede, amintește tăietura în bucăți pare: 160 și 18, adică 80 și 9.

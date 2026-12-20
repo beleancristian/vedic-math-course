@@ -68,6 +68,8 @@ La rest: 73 e 70 și 3, adică 14 bancnote de 5 lei și încă 3 lei. Dublat, 14
 235 ÷ 7: oricât ai dubla 7 (14, 28, 56), nu ajungi la 10 sau la 100, deci metoda n-are pe ce să se prindă. Aici e abacul. Nici 35 ÷ 5 nu e pentru metoda asta: e din tablă, iar tabla e mai rapidă decât orice dublare. Întrebarea pe care și-o pune copilul: „Împărțitorul, dublat o dată sau de două ori, face 10 sau 100? Și numărul e mai mare decât cele din tablă? Dacă da la amândouă, dublez și mut.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de la înmulțire, pe abac (7 minute).**
 „Puneți pe abac 46 × 5.” Aștepți rezultatul de la toți: 230. „Cum ați fi făcut-o din cap, la lecția cu dublu și jumătate?” Pun un zero, 460, iau jumătatea, 230. Scrii pe tablă drumul, cu săgeți: 46 → 460 → 230. „Acum invers. Am 230. Cât e 230 ÷ 5?” Răspund pe loc: 46, că de acolo am plecat. „Cum mă întorc pe drum, de la 230 la 46?” Îi lași să caute. Răspunsul pe care îl cauți: dublez (460), apoi tai zeroul (46). Desenezi săgețile înapoi, sub cele de dus. „Deci ce facem când împărțim la 5?” Copiii spun regula: dublez și tai zeroul. O verifică pe 380 ÷ 5: 760, apoi 76. Copiii din T și Y verifică pe abac, cu împărțirea obișnuită; cei din R verifică 76 × 5. Abia acum arăți materialul 1, „Pe abac, 230 ÷ 5”: tăiatul zeroului e aceeași mutare cu o tijă la dreapta pe care o știu.

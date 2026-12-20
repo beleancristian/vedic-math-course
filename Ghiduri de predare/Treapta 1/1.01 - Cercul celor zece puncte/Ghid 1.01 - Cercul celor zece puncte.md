@@ -51,6 +51,8 @@ Fiecare număr de la 1 la 9 are o singură pereche până la 10. Pe cerc, perech
 23 + 41 + 35. Ultimele cifre sunt 3, 1 și 5: nicio pereche nu face 10, deci n-ai ce completa. Aduni direct, pe abac sau din cap. Copilul nu trebuie să forțeze perechi care nu există. Întrebarea pe care și-o pune: „Văd două ultime cifre care fac 10? Dacă nu, adun direct.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți 37 pe abac. Adăugați 3.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce s-a întâmplat pe tija unităților?” Răspunsul pe care îl cauți: s-a golit. Mai faceți două: 48 + 2 și 61 + 9. Apoi: „Ce au în comun 7 cu 3, 8 cu 2 și 1 cu 9?” Copiii ajung singuri la „fac 10”. La final arăți materialul 3, „Pe abac, 37 + 3 = 40”.

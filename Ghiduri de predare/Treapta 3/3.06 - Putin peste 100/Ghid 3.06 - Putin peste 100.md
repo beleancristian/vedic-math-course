@@ -102,6 +102,8 @@ Fiecare sută conține un 112, dar îi lipsesc 12. În 1234 sunt 12 sute; dacă 
 1234 ÷ 167. Surplusul e 67, produsele cresc (7 × 67 = 469) și coloanele ies adânc negative. Aici e mai simplu să estimezi câtul și să verifici cu o singură înmulțire: 167 × 7 = 1169, iar 1234 − 1169 = 65, deci 7 rest 65. Nici divizorii puțin sub 100 (88, 97) nu sunt pentru metoda asta: acolo e „Aproape de 100, la împărțire”, cu adunare. Întrebarea pe care și-o pune copilul: „Divizorul e puțin peste 100 sau 1000 și surplusul e mic? Dacă da, îl scriu cu bare și scad. Dacă e puțin sub, adun. Altfel, abacul sau împărțirea pe un rând.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de la ce știu (5 minute).**
 „Faceți 1234 ÷ 88, cum ați făcut la «Aproape de 100, la împărțire».” Aștepți să ajungă toți la 14 rest 2. Scrii alături 1234 ÷ 112. „Credeți că iese mai mult sau mai puțin decât 14?” Mai puțin, pentru că 112 e mai mare. „Câte sute are 1234?” 12. „Dacă fiecare sută ar fi un 112, ar ajunge?” Nu, fiecăreia îi lipsesc 12. Concluzia o spun ei: „La 88 fiecare sută avea 12 în plus. La 112 fiecărei sute îi lipsesc 12.”

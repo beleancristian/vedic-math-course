@@ -63,6 +63,8 @@ Toate sunt, de fapt, ecuații obișnuite de gradul întâi, doar că deghizate. 
 (x + 2)(x + 7) = (x + 3)(x + 5). Seamănă cu tiparul 2, dar 2 × 7 = 14 și 3 × 5 = 15: produsele diferă, deci x nu e 0. Copilul care scrie x = 0 din obișnuință se prinde la verificare. Ce poate face: încearcă numere mici. Cu x = 1: 3 × 8 = 24 și 4 × 6 = 24, deci x = 1. Al doilea exemplu, pentru a doua oră: 1/(x + 1) + 1/(x + 5) = 1/(x + 2) + 1/(x + 3). Numitorii dau 2x + 6 în stânga și 2x + 5 în dreapta, deci nu e tipar. Ecuația are două răspunsuri cu virgulă, cam 4,46 și −2,46, și nu e pentru vârsta asta: o lași deoparte. Întrebarea pe care și-o pune copilul: „Ce e la fel pe ambele părți? E chiar la fel, număr cu număr? Dacă nu, nu e tipar.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 ### Prima oră: același factor, același produs
 

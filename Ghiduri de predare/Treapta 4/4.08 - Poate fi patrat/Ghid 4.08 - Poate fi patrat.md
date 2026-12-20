@@ -64,6 +64,8 @@ Pentru tine: ambele teste sunt filtre. Pot da afară un număr, dar nu pot doved
 Testele nu pot spune niciodată „da”. 1159 se termină în 9, iar suma cifrelor dă 1 + 1 + 5 + 9 = 16, adică 7: trece ambele teste. Dar 34² = 1156 și 35² = 1225, iar 1159 e între ele, deci nu e pătrat. Când trebuie să știi sigur, cauți pătratele vecine. Întrebarea pe care și-o pune copilul: „A picat un test? Sigur nu e pătrat. Le-a trecut pe amândouă? Doar poate, și caut pătratele vecine.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Ce e un pătrat (5 minute).**
 „Cât face 3 × 3?” 9. Desenezi pe tablă 3 rânduri de câte 3 puncte. „Ce formă au?” Un pătrat. „De aceea spunem că 9 e pătratul lui 3. Scriem 3², cu un 2 mic sus, și citim 3 la pătrat.” Mai desenezi 4 rânduri de câte 4: 16. Împarți fișa „Poate fi pătrat?” (materialul 4). „Scrieți în coloana a doua pătratele de la 1 la 10.” Copiii din Y le știu deja; ceilalți le iau din tabla înmulțirii.

@@ -64,6 +64,8 @@ Lângă 500: (500 + 3) × (500 + 3) = 250000 + 3000 + 9 = 253009. Stânga număr
 72²: e cu 22 peste 50. Regula merge (25 + 22 = 47; 22 × 22 = 484; 48 și 84, rezultat 5184), dar 22 × 22 e deja o înmulțire grea. Aici copilul înmulțește pe abac, iar mai încolo va avea o metodă pentru orice număr, „Pătratul general prin duplex”. Nici 97² nu e pentru 50: e lângă 100, deci „Pătratul aproape de 100” (97 − 3 = 94, apoi 09, rezultat 9409). La 45² și 55² merge și „Pătratul numerelor terminate în 5” (4 × 5 = 20, apoi 25, rezultat 2025); ambele drumuri sunt scurte. Întrebarea pe care și-o pune copilul: „E la cel mult 9 de 50? Atunci 25 plus sau minus. La 11-19 de 50, tot așa, cu transport. Mai departe, altă metodă.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Cât e 5 × 5? Dar 50 × 50?” 2500. Scrii pe tablă 50² = 2500. „Faceți pe abac 51 × 51.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Apoi 52 × 52. Scrii rezultatele unul sub altul: 50² = 2500; 51² = 2601; 52² = 2704. „Ce se întâmplă cu primele două cifre?” 25, 26, 27: cresc cu câte 1. „Dar cu ultimele două?” 00, 01, 04. „Ghiciți 53².” Lași copiii să încerce. Răspunsul pe care îl vrei: 2809. Un copil verifică pe abac: 53 × 53 = 2809.

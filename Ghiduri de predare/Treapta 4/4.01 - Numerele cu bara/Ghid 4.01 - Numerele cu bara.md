@@ -79,6 +79,8 @@ Un număr e suma cifrelor lui, fiecare înmulțită cu locul ei: 623 înseamnă 
 5432 − 1211. Nicio coloană nu cere împrumut: 5 − 1, 4 − 2, 3 − 1, 2 − 1 ies toate pozitive. Scazi direct: 4221. Barele n-ar aduce nimic, doar un pas în plus. La fel, un număr fără cifre mari (43, 212) nu are rost rescris cu bare. Întrebarea pe care și-o pune copilul: „Am coloane care ies cu minus sau cifre mari? Dacă nu, n-am nevoie de bară.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți 46 pe abac. Adăugați 9.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce au făcut degetele?” Răspunsul pe care îl cauți: au pus o bilă pe zeci și au scos una de pe unități. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 1. Rezultat 55. Apoi, din cap: „46 plus 29?” Copiii își amintesc de Prin adunare și prin scădere: 46 + 30 = 76, minus 1, 75. Scrii pe tablă: „29 = trei zeci, minus unu”. Întrebi: „Cum ați scrie mai scurt «trei zeci, minus unu»?” Îi lași să propună (un minus mic, o săgeată, un cerc). Apoi le spui semnul folosit în matematica vedică: „Punem o bară deasupra cifrei care se scade.” Scrii 3 1̄. Semnul e singurul lucru pe care îl primesc gata; restul îl descoperă.

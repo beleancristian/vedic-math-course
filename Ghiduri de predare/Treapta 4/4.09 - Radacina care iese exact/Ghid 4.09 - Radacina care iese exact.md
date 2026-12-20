@@ -82,6 +82,8 @@ Exemplul de lucru: √5329.
 Întrebarea pe care și-o pune copilul: „Știu sigur că iese exact? Dacă nu, întâi testul, iar la sfârșit înmulțesc rădăcina cu ea însăși.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 Fiecare copil primește altă înmulțire: 23 × 23, 27 × 27, 37 × 37, 73 × 73, 77 × 77. „Faceți-o pe abac.” Scrii rezultatele pe tablă, unul sub altul: 529, 729, 1369, 5329, 5929. „Ce au la fel toate?” Se termină toate în 9. „Și numerele pe care le-ați înmulțit?” Se termină toate în 3 sau în 7. Apoi: „Azi facem invers. Eu vă dau 5329, voi ghiciți numărul, fără să împărțiți. Semnul pentru asta e √.”

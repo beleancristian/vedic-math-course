@@ -80,6 +80,8 @@ Copiii au văzut ceva asemănător la „Suma cifrelor și cercul celor nouă pu
 Întrebarea pe care și-o pune copilul: „Vreau doar da sau nu? Împărțitorul se termină în 9 sau îi știu cheia? Dacă da, lanțul. Dacă vreau restul, împart.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți 19 pe abac. Adăugați 19. Încă o dată.” Copiii spun numerele pe rând, iar tu le scrii pe tablă: 19, 38, 57, 76, 95. Tabla lui 19 rămâne pe tablă toată ora. Apoi: „Se împarte 133 exact la 19?” Copiii din T împart pe abac: câtul 7, restul 0. Cei din R caută prin înmulțire: 19 × 7 = 133. „Ce ați aflat?” Da, se împarte. „Eu v-am întrebat doar da sau nu. Voi ați aflat și câtul. Azi vă arăt un drum mai scurt, doar pentru da sau nu.”

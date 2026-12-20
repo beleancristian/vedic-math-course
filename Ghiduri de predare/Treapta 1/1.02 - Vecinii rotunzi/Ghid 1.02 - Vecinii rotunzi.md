@@ -66,6 +66,8 @@ Completarea folosește a doua scriere: 38 + 5 = 40 − 2 + 5 = 40 + 3 = 43. La 3
 Întrebarea pe care și-o pune copilul: „Unul dintre numere e cu 1, 2 sau 3 sub o zece rotundă și unitățile trec peste zece? Dacă da, completez. Dacă nu, adun direct.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți 37 pe abac. Cu cât e 37 mai mare decât 30?” Copiii se uită la tija unităților: 7. „Și câte îi mai trebuie ca să ajungă la 40?” 3, prietenul mare al lui 7. Faceți la fel cu 82, 19 și 64. Fiecare copil spune cele două propoziții, cu degetul pe tija unităților: „82: cu 2 peste 80, cu 8 sub 90.” Apoi întrebi: „Ce observați la cele două numere pe care le-ați spus de fiecare dată? 7 și 3, 2 și 8, 9 și 1.” Fac 10. „De ce?” Pentru că de la 30 la 40 sunt zece pași. Abia acum arăți materialul 1, „Vecinii rotunzi ai lui 37”, și scrii pe tablă: 37 = 30 + 7; 37 = 40 − 3.

@@ -72,6 +72,8 @@ Nici x² = 49 (x înmulțit cu el însuși) nu e pentru metoda asta: nu ai o în
 Întrebarea pe care și-o pune copilul: „x apare o singură dată și nu e înmulțit cu el însuși? Atunci desfac de la coadă. Altfel, caut altă cale.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți 37 pe abac. Cât trebuie să adăugați ca să ajungeți la 100?” Copiii spun 63 (toate din 9 și ultimul din 10). „Adăugați 63.” Pe abac iese 100. Scrii pe tablă: x + 37 = 100. „x e numărul pe care nu-l știam. L-ați aflat deja: x = 63.” Apoi două povești, spuse cu voce tare: „Am avut niște lei, am cheltuit 17 și mi-au rămas 25. Câți am avut?” (42, pentru că 25 + 17 = 42). „Șase copii au primit la fel de multe bomboane, 42 în total. Câte a primit fiecare?” (7). Le scrii: x − 17 = 25 și 6x = 42. „6x înseamnă 6 ori x.”

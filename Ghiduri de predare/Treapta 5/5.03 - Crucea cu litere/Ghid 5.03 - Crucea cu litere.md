@@ -84,6 +84,8 @@ Abacul nu lucrează cu litere. Legătura e numărul 10: pus în locul lui x, fie
 Întrebarea pe care și-o pune copilul: „Am două paranteze cu câte doi termeni? Au aceleași numere, cu semne opuse? Atunci pătrat minus pătrat. Sunt la fel? Atunci pătratul, cu dublul la mijloc. Altfel, crucea.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de la numere (6 minute).**
 Scrii 13 × 15, cifră sub cifră. „Faceți-o cu Vertical și încrucișat. Spuneți doar bucățile.” Răspunsul: 1, 8, 15. „Și le lipim?” 1, apoi 18, apoi 195. Un copil verifică pe abac: 195. Apoi scrii sub 13 „10 + 3” și sub 15 „10 + 5”. „Ce înseamnă bucata 1?” 10 ori 10, o sută. „Dar 8?” 8 zeci. „Și 15?” 15 unități.

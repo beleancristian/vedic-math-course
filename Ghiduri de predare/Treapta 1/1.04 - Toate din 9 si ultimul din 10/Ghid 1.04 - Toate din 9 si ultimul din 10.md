@@ -65,6 +65,8 @@ Tot de aici vine și cazul cu zero la final. La 1000 − 350 tija unităților n
 La numere mici, ca 90 − 43, regula ar merge (varianta cu 5000), dar e mai simplu direct: 90 − 40 − 3 = 47. Regula merită când numărul rotund are cel puțin două zerouri.
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Perechile lui 9 (4 minute).**
 Începi cu ce știu. „3 și cât fac 10?” 7. „8 și cât fac 10?” 2. Mai faci două-trei. Apoi schimbi: „Acum vreau să facă 9. 3 și cât fac 9?” 6. „8 și cât fac 9?” 1. Întrebi: „Ce observați? Perechea lui 9 față de perechea lui 10?” Răspunsul pe care îl cauți: e cu unu mai mică. „Și 0? 0 și cât fac 9?” 9. Închei cu mingea: arunci mingea, spui o cifră, copilul răspunde cu perechea ei până la 9.

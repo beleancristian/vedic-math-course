@@ -98,6 +98,8 @@ Rotunjirea: 59,1917 stă între 59,191 și 59,192. Până la 59,192 sunt 3 zecim
 Întrebarea pe care și-o pune copilul: „Împărțitorul are drum scurt, prin dublare sau înjumătățire? Dacă nu, începe cu 1? Atunci împărțire lungă. Altfel, împart pe un rând și trec de virgulă.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Ce facem cu restul? (7 minute).**
 „Faceți pe un rând 986 ÷ 42, cum știți.” Aștepți: 23 rest 20. Un copil verifică pe abac: 23 × 42 + 20 = 986. Apoi povestea: „Avem 986 de lei de împărțit la 42 de copii. Fiecare primește 23 de lei și rămân 20 de lei. Îi ținem în buzunar?” Copiii spun că se pot împărți și ei. „Cum? 20 de lei nu ajung pentru câte un leu de copil.” Îi lași să caute. Răspunsul pe care îl cauți: îi schimbăm în monede de 10 bani. „Câte monede de 10 bani sunt 20 de lei?” 200. „Împărțiți 200 de monede la 42 de copii.” 4 de copil, pentru că 4 × 42 = 168, și rămân 32 de monede. „Deci cât primește fiecare?” 23 de lei și 40 de bani, adică 23,4 lei. Ultima întrebare: „Ce am făcut, de fapt, cu restul 20?” I-am pus un zero și am împărțit mai departe.

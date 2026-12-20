@@ -83,6 +83,8 @@ Duplexul merge la orice număr. Aici „când nu” înseamnă „există un dru
 **Numerele de la 41 la 59.** Exercițiile au și astfel de numere (43², 53², 41², 48², 49², 59²). Le lași intenționat: la ele „Pătratul lângă 50” e cam la fel de scurt ca duplexul. De exemplu 59²: prin duplex 25; 90, deci 340; 81, deci 3481. Lângă 50: 25 + 9 = 34 și 9 × 9 = 81, deci 3481. Copiii le fac pe amândouă și spun care le-a fost mai ușor. Nu există un răspuns corect aici; contează că se uită la număr înainte să calculeze.
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Scrii pe tablă 34². „Cine știe ce înseamnă?” Dacă nu știe nimeni: „Se citește 34 la pătrat. Înseamnă 34 × 34.” „Faceți 34 × 34 pe abac, cum știți. Spuneți cu voce tare fiecare înmulțire mică.” Scrii pe tablă, una sub alta, înmulțirile pe care le spun, în ordinea lor (de obicei 3 × 3, 3 × 4, 4 × 3, 4 × 4). Pe abac iese 1156. „Uitați-vă la cele patru înmulțiri. Observați ceva?” Răspunsul pe care îl cauți: două dintre ele dau la fel, 12 și 12. „Pe ce tije au ajuns?” Pe aceleași, la zeci. „Sunt gemeni. Dacă tot sunt la fel, cum le-am putea face mai repede?” O singură dată, și o dublăm.

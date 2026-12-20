@@ -87,6 +87,8 @@ La 13 și la 7 nu e nimic nou: o fracție nu se schimbă dacă înmulțești sus
 7/12. Numitorul e par, deci nu se termină în 9, 1, 3 sau 7. Aici se face împărțire obișnuită: 7/12 dă 0,5833... Nici 3/40 nu are nevoie de fracția ajutătoare: numitorul se termină în 0, iar 3/40 = 0,075 se termină repede, ca împărțire obișnuită. Întrebarea pe care și-o pune copilul: „În ce se termină numitorul? 9, 1, 3 sau 7: fracția ajutătoare. Cifră pară sau 5: împart obișnuit.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 ### Prima oră: numitorul se termină în 9
 

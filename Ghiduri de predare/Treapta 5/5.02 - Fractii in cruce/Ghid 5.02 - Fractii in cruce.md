@@ -81,6 +81,8 @@ La comparare, ambele fracții se aduc la numitorul 63: 3/7 = 27/63 și 4/9 = 28/
 Când numitorii sunt egali: 2/7 + 3/7. Aduni doar sus: 5/7. Crucea ar da (2 × 7 + 7 × 3)/49 = 35/49, pe care trebuie apoi să-l simplifici. La fel când un numitor intră de un număr întreg de ori în celălalt: 1/4 + 3/8. 4 intră în 8, deci 1/4 = 2/8, iar 2/8 + 3/8 = 5/8. Crucea dă (1 × 8 + 4 × 3)/32 = 20/32 = 5/8, cu o simplificare în plus. Întrebarea pe care și-o pune copilul: „Numitorii sunt la fel, sau unul intră în celălalt? Atunci aduc la numitorul mare. Altfel, crucea.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 ### Prima oră: adunarea, scăderea și compararea
 

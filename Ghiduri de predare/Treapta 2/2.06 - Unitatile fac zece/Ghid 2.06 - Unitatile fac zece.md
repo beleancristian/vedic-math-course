@@ -57,6 +57,8 @@ La oglindă: (20 + 7) × (80 + 7) = 20 × 80 + 20 × 7 + 7 × 80 + 7 × 7 = 1600
 43 × 48: unitățile fac 11, nu 10. 43 × 57: unitățile fac 10, dar în față sunt 4 și 5, cifre diferite. 24 × 24: în față e la fel, dar unitățile fac 8. Pentru toate acestea copilul înmulțește pe abac sau din cap, cu cele patru produse. Întrebarea pe care și-o pune: „În față e aceeași cifră? Unitățile fac 10? Dacă răspund de două ori da, merge.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Faceți pe abac 43 × 47, cum ați învățat.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 2021. „Acum 40 × 50.” 2000. „Și 3 × 7?” 21. „Ce observați la 2021?” Răspunsul pe care îl cauți: e 2000 și încă 21. Mai faceți unul la fel: 62 × 68 = 4216, iar 60 × 70 = 4200 și 2 × 8 = 16. Apoi întrebi: „Ce au la fel 43 și 47? Dar 62 și 68?” Aceeași cifră în față. „Și unitățile?” 3 și 7, 2 și 8: fac 10, sunt prietenii mari. „20 e 4 ori cât? Și 42 e 6 ori cât?” 5 și 7. Copiii ajung singuri la „cifra din față ori următoarea”. La final arăți materialul 2, „Pe abac: 43 × 47”. Dacă un copil n-a ajuns încă la înmulțirea cu două cifre pe abac, stă lângă un coleg care a ajuns și citește el numărul de pe abac.

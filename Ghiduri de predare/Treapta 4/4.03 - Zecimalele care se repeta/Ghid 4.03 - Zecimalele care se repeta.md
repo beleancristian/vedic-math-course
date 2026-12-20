@@ -90,6 +90,8 @@ Tot drumul, pentru tine:
 Întrebarea pe care și-o pune copilul: „Numitorul are în el doar 2 și 5? Atunci se termină și împart obișnuit. E 9, 99, 11 sau 7? Citesc tiparul. Se termină în 9, ca 19 sau 29? Împart la cheie.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 ### Prima oră: tiparele lui 9, 99, 11 și roata lui 7
 

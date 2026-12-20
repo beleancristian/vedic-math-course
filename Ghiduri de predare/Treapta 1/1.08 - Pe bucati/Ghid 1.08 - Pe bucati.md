@@ -65,6 +65,8 @@ Două idei:
 7 × 3968. Bucățile dau 7 × 39 = 273 și 7 × 68 = 476, amândouă de trei cifre. Lipirea cere încă o adunare: 273 \| 476 devine 277 \| 76, adică 27776. Nu se câștigă nimic; aici e mai simplu cifră cu cifră, pe abac. Întrebarea pe care și-o pune copilul: „Bucățile mele se fac ușor din cap și fiecare iese cu două cifre, cel mult cu 1 în plus? Dacă da, tai. Dacă nu, merg cifră cu cifră.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți 3456 pe abac.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Acoperiți cu mâna primele două tije. Ce număr vedeți pe ultimele două?” 56. „Acum acoperiți ultimele două. Ce vedeți pe primele două?” 34. „Dar 34 de ce? Ce tije sunt?” Miile și sutele. „Câte sute sunt în 3400?” Răspunsul pe care îl cauți: 34 de sute. Arăți materialul 1: „Am tăiat numărul în două bucăți. Fiecare bucată are două tije.”

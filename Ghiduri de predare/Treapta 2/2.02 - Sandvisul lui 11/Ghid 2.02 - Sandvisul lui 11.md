@@ -80,6 +80,8 @@ Sutele vin doar din 430 (4). Unitățile vin doar din 43 (3). La zeci se întâl
 47 × 12. Tentația e să aplice sandvișul și să scrie 4, 11, 7, adică 517. Dar 517 e 47 × 11, nu 47 × 12. Corect: 47 × 12 = 470 + 94 = 564; se face pe abac sau cu metoda pentru 12-19 („Dublez și adaug vecinul”), care vine mai încolo. Nici 11 × 8 nu cere regula: e în tablă. Iar la numerele terminate în 0 (40 × 11 = 440) nu e nimic de adunat. Întrebarea pe care și-o pune copilul: „Celălalt număr e chiar 11 sau 111? Sau 22, 33, adică 11 dublat sau triplat? Dacă nu, nu e sandvișul.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Faceți pe abac 43 × 11, cum știți.” Aștepți rezultatul de la toți: 473. Îl scrii pe tablă. „Acum 26 × 11.” 286. Îl scrii sub primul. Nu spui nimic despre regulă.

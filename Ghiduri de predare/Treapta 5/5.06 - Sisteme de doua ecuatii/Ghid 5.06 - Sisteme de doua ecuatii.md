@@ -78,6 +78,8 @@ Capcana pentru drumul 5: la 6x + 7y = 8 și 12x + 14y = 16 ambele perechi de coe
 Întrebarea pe care și-o pune copilul: „Am văzut un drum scurt? Dacă nu, fac crucea. Și dacă numitorul iese 0, mă opresc: sistemul nu are un singur răspuns.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 ### Prima oră: aduni și scazi ecuațiile
 

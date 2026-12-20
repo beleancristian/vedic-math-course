@@ -58,13 +58,15 @@ Ca să împartă la 4, copilul înjumătățește de două ori: 36, apoi 18, apo
 
 - **Unde se potrivește.** Planurile de lecție ale modulului R pomenesc tabla lui 5 ca „ori 10, apoi jumătate” și tabla lui 6 ca „ori 3, apoi ori 2”, dar nu e confirmat că așa se predă la clasă. Întreabă copiii dacă au auzit-o: dacă da, au mutat deja numere dintr-o parte în alta, fără să-i dea un nume. Înmulțirea cu 10 pe abac înseamnă că cifrele se mută cu o tijă spre stânga. Metoda duce exercițiul spre un număr rotund, unde rămâne de făcut un singur produs din tablă. La 35 × 18, pe abac sunt patru produse din tablă (3 × 1, 3 × 8, 5 × 1, 5 × 8); cu perechea ușoară e unul singur, 7 × 9. Abacul rămâne verificarea: la primele exerciții, rezultatul din cap se verifică pe abac.
 - **Unde nu se potrivește.** Pe abac numerele se pun așa cum sunt date; nimeni nu le schimbă înainte. Aici primul lucru pe care îl faci e să schimbi exercițiul. Copilul trebuie să știe sigur că perechea nouă dă același rezultat, altfel nu are încredere în ea. Ce îi spui: „Pe abac pui numerele cum le primești. Din cap ai voie să le schimbi, dar numai așa: unul crește de două ori, celălalt scade de două ori.”
-- **La virgulă (doar Y).** Înmulțiri cu virgulă pe abac nu sunt în modulul Y scris; virgula apare acolo la adunare și scădere. Copilul nu are deci un drum pe abac cu care să compare 0,25 × 36. Verifică așa: „un sfert din 36” e 9, iar invers, 9 × 4 = 36. Dacă în materialele video ale modulului Y apar și înmulțiri cu virgulă, te uiți acolo cum se fac.
+- **La virgulă (doar Y).** Înmulțiri cu virgulă pe abac nu sunt în modulul Y scris; virgula apare acolo la adunare și scădere. Copilul nu are deci un drum pe abac cu care să compare 0,25 × 36. Verifică așa: „un sfert din 36” e 9, iar invers, 9 × 4 = 36. Dacă ai acces la materialele video ale modulului Y, te uiți acolo cum se fac înmulțirile cu virgulă; dacă nu, lucrezi doar cu numere întregi.
 
 ### Când NU se folosește
 
 35 × 17. 17 e impar: jumătatea lui e 8,5, iar 70 × 8,5 nu e mai ușor. Aici copilul lucrează pe abac: 35 × 17 = 595. Nici 23 × 18 nu câștigă nimic: 23 dublat e 46, care nu e rotund, iar 46 × 9 = 414 e la fel de greu ca exercițiul de la început. Întrebarea pe care și-o pune copilul: „Dacă îl dublez pe unul, iese un număr rotund? Iar celălalt se înjumătățește fără rest? Dacă nu, fac altfel.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Puneți 35 × 18 pe abac.” Copiii lucrează cum știu. Scrii 35 × 18 pe tablă și aștepți rezultatul de la toți: 630. Îl scrii mare. Apoi: „Acum, fără abac: cât face 70 × 9?” Răspund repede: 630. Scrii 70 × 9 = 630 sub primul. „Ce observați?” Același rezultat. „E o întâmplare? Cum ajungem de la 35 la 70?” Dublu. „Și de la 18 la 9?” Jumătate. Mai încercați una, ca să vadă că nu e o întâmplare: jumătate din grupă face 45 × 16 pe abac, cealaltă jumătate face 90 × 8 din cap. Amândouă dau 720. Abia acum arăți materialul 2, „35 × 18 = 70 × 9”, și spuneți regula împreună: „Dublu aici, jumătate acolo.”

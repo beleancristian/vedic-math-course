@@ -90,6 +90,8 @@ Copiilor nu le explici toate astea. Le arăți partea gri din materialul 2 („s
 Întrebarea pe care și-o pune copilul: „Am o regulă pentru numărul ăsta? Dacă da, mă uit la ultimele cifre sau la suma cifrelor. Dacă nu, împart.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 ### Prima oră: ultima cifră, suma cifrelor, 4, 6 și 12
 

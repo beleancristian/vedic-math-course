@@ -78,6 +78,8 @@ Legătura e slabă și e bine să o spui cinstit.
 Întrebarea copilului: „Se împart toți la ceva? Scot întâi. Găsesc perechea ultimului număr cu suma (sau diferența) cât mijlocul? Dacă nu, trinomul nu se desface.”
 
 ## 3. Desfășurarea lecției
+**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
+
 
 **Momentul 1. Pornim de la Crucea cu litere (5 minute).**
 Scrii pe tablă (x + 3)(x + 5). „Faceți crucea cu litere.” Copiii scriu x² + 8x + 15. „De unde vine 8? Dar 15?” Răspunsul pe care îl cauți: 3 + 5 și 3 ori 5. „Acum puneți 10 în locul lui x.” Un copil face 13 × 15 pe abac, altul adună 100 + 80 + 15. Amândouă dau 195. Închei cu o întrebare: „Dacă v-aș da doar x² + 8x + 15, ați ghici parantezele?”
