@@ -208,7 +208,7 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 1. Primul spune partea din față, prima cifră și restul.
 2. Al doilea spune împărțitorul.
 3. Al treilea face împărțirea și spune cifra a doua și restul.
-4. Al patrulea face verificarea (scade pătratul cifrei noi) și anunță „zero”, „rest ...” sau „corectură!”. La „corectură!”, al treilea refece împărțirea cu cifra mai mică.
+4. Al patrulea face verificarea (scade pătratul cifrei noi) și anunță „zero”, „rest ...” sau „corectură!”. La „corectură!”, al treilea refece împărțirea cu cifra mai mică, ajutat de echipă.
 5. Al cincilea verifică totul pe abac, cu rădăcina × rădăcina + restul, sau cu tabelul pătratelor.
 
 Grupa ia un punct pentru fiecare număr terminat corect. Apoi rolurile se mută cu un loc. Cu 5 copii, în 5 runde fiecare trece o dată prin toate rolurile; cele 10 cartonașe ajung pentru două rotiri, deci pagina se printează o singură dată.

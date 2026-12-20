@@ -28,7 +28,7 @@ Două idei, nu mai multe:
 
 **Cercul.** Un cerc cu zece puncte la distanțe egale. Sus e 10, apoi, în sensul acelor de ceasornic, 1, 2, 3, 4, 5 (jos), 6, 7, 8, 9. Perechile se unesc cu linii drepte: 1 cu 9, 2 cu 8, 3 cu 7, 4 cu 6. Toate liniile ies orizontale, una sub alta, pentru că perechile stau în oglindă față de linia care coboară de la 10 la 5. 5 stă singur jos: e perechea lui însuși.
 
-**Cercul crește.** Numărătoarea continuă pe aceleași raze: 11 lângă 1, puțin mai departe de centru, 12 lângă 2 și așa mai departe. Pe o rază stau toate numerele care se termină cu aceeași cifră, iar zecile rotunde (10, 20, 30, 40) stau toate sus. Așa copilul vede că 37 e pe raza lui 7, deci până la zecea următoare îi lipsește tot 3.
+**Cercul crește.** Numărătoarea continuă pe aceleași raze (liniile care pleacă din centru spre cerc): 11 lângă 1, puțin mai departe de centru, 12 lângă 2 și așa mai departe. Pe o rază stau toate numerele care se termină cu aceeași cifră, iar zecile rotunde (10, 20, 30, 40) stau toate sus. Așa copilul vede că 37 e pe raza lui 7, deci până la zecea următoare îi lipsește tot 3.
 
 **La ce folosește, pe rând:**
 

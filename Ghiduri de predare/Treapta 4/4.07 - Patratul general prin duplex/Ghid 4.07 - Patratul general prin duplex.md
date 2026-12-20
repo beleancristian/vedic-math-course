@@ -195,7 +195,7 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 **Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
 
 
-**Fabrica de duplexuri.** Fără materiale, doar tabla. Cinci copii în linie la tablă, pentru un pătrat de trei cifre: fiecare are un singur duplex. Primul spune duplexul lui 2 și îl scrie; al doilea spune duplexul lui 21 și numărul nou din minte (44); al treilea, duplexul lui 213 și 453; și tot așa, până la al cincilea, care spune rezultatul. Cine greșește își reface pasul, iar restul liniei așteaptă. Grupa de probă are exact 5 copii: toată grupa lucrează la un pătrat. La pătratele de două cifre lucrează trei copii, iar ceilalți doi verifică: unul pe abac, celălalt cu suma cifrelor. Copiii se rotesc după fiecare pătrat, ca fiecare să prindă și duplexul din mijloc, cel mai greu.
+**Fabrica de duplexuri.** Fără materiale, doar tabla. Cinci copii în linie la tablă, pentru un pătrat de trei cifre: fiecare are un singur duplex. Primul spune duplexul lui 2 și îl scrie; al doilea spune duplexul lui 21 și numărul nou din minte (44); al treilea, duplexul lui 213 și 453; și tot așa, până la al cincilea, care spune rezultatul. Cine greșește își reface pasul cu ajutorul echipei, nu singur sub priviri. Grupa de probă are exact 5 copii: toată grupa lucrează la un pătrat. La pătratele de două cifre lucrează trei copii, iar ceilalți doi verifică: unul pe abac, celălalt cu suma cifrelor. Copiii se rotesc după fiecare pătrat, ca fiecare să prindă și duplexul din mijloc, cel mai greu.
 
 Pătrate pentru joc, cu duplexurile și numărul din minte după fiecare pas:
 

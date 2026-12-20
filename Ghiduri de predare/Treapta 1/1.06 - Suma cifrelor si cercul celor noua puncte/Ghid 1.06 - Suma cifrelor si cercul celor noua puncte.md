@@ -34,7 +34,7 @@ Două idei, nu mai multe:
 
 **Cercul celor nouă puncte.** Un cerc cu nouă puncte la distanțe egale: sus e 9, apoi, în sensul acelor de ceasornic, 1, 2, 3, 4, 5, 6, 7, 8. Perechile lui 9 se unesc cu linii drepte, orizontale, una sub alta: 1 cu 8, 2 cu 7, 3 cu 6, 4 cu 5. 9 stă singur, sus.
 
-**Cercul crește.** Numărătoarea continuă pe aceleași raze, puțin mai departe de centru: 10 lângă 1, 11 lângă 2, 18 lângă 9, apoi 19 iar lângă 1. Pe aceeași rază stau toate numerele cu aceeași sumă a cifrelor: pe raza lui 5 stau 5, 14, 23, 32, 41. Sus stau 9, 18, 27, 36, 45. Fiecare pas mai departe pe o rază înseamnă +9.
+**Cercul crește.** Numărătoarea continuă pe aceleași raze (liniile care pleacă din centru), puțin mai departe de centru: 10 lângă 1, 11 lângă 2, 18 lângă 9, apoi 19 iar lângă 1. Pe aceeași rază stau toate numerele cu aceeași sumă a cifrelor: pe raza lui 5 stau 5, 14, 23, 32, 41. Sus stau 9, 18, 27, 36, 45. Fiecare pas mai departe pe o rază înseamnă +9.
 
 **Cifra lipsă (nivelul greu).** În 47_13 lipsește o cifră. Care, ca suma cifrelor să dea 9? Aduni ce ai: 4 + 7 + 1 + 3 = 15; 1 + 5 = 6. Până la 9 lipsesc 3, deci cifra e 3. Verificare: 4 + 7 + 3 + 1 + 3 = 18; 1 + 8 = 9. Dacă cifrele pe care le ai dau deja 9, cifra lipsă ar putea fi 0 sau 9; în exercițiile din ghid cazul acesta nu apare.
 
