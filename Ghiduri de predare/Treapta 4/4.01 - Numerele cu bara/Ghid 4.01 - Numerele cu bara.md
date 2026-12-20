@@ -81,7 +81,7 @@ Un număr e suma cifrelor lui, fiecare înmulțită cu locul ei: 623 înseamnă 
 ## 3. Desfășurarea lecției
 
 **Momentul 1. Pornim de pe abac (5 minute).**
-„Puneți 46 pe abac. Adăugați 9.” Aștepți să termine toți. „Ce au făcut degetele?” Răspunsul pe care îl cauți: au pus o bilă pe zeci și au scos una de pe unități. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 1. Rezultat 55. Apoi, din cap: „46 plus 29?” Copiii își amintesc de Prin adunare și prin scădere: 46 + 30 = 76, minus 1, 75. Scrii pe tablă: „29 = trei zeci, minus unu”. Întrebi: „Cum ați scrie mai scurt «trei zeci, minus unu»?” Îi lași să propună (un minus mic, o săgeată, un cerc). Apoi le spui semnul folosit în matematica vedică: „Punem o bară deasupra cifrei care se scade.” Scrii 3 1̄. Semnul e singurul lucru pe care îl primesc gata; restul îl descoperă.
+„Puneți 46 pe abac. Adăugați 9.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce au făcut degetele?” Răspunsul pe care îl cauți: au pus o bilă pe zeci și au scos una de pe unități. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 1. Rezultat 55. Apoi, din cap: „46 plus 29?” Copiii își amintesc de Prin adunare și prin scădere: 46 + 30 = 76, minus 1, 75. Scrii pe tablă: „29 = trei zeci, minus unu”. Întrebi: „Cum ați scrie mai scurt «trei zeci, minus unu»?” Îi lași să propună (un minus mic, o săgeată, un cerc). Apoi le spui semnul folosit în matematica vedică: „Punem o bară deasupra cifrei care se scade.” Scrii 3 1̄. Semnul e singurul lucru pe care îl primesc gata; restul îl descoperă.
 
 **Momentul 2. Citim și scriem cu bară (7 minute).**
 Scrii 3 2̄, 7 3̄ și 4 1̄. „Ce număr e fiecare?” 30 − 2 = 28; 70 − 3 = 67; 40 − 1 = 39. „Uitați-vă la 3 2̄ și la 28. Ce s-a întâmplat cu 3? Dar cu 2?” Copiii observă că 3 a scăzut la 2, iar 2 a devenit 8, perechea lui până la 10. Arăți materialul 1. Apoi invers: „Scrieți 28 cu bară.” 3 2̄. „Dar 69? Dar 86?” 7 1̄ și 9 4̄. Regula o spun copiii: „zecile cresc cu 1, iar unitățile devin perechea lor, cu bară”.
@@ -93,6 +93,8 @@ Apoi 5000 − 2347: copiii scriu singuri coloanele (3, 3̄, 4̄, 7̄) și citesc
 
 **Momentul 4. Citim pe bucăți (6 minute).**
 Scrii 807 − 565. Copiii fac coloanele: 3, 6̄, 2. „Aici după bară mai vine o cifră fără bară. Unde se termină barele?” După 6̄. Tai cu o linie: 3 6̄ | 2. „Citiți doar 3 6̄.” 24. „Și 2?” Rămâne 2. Lipești: 242. „Verificăm: 242 + 565?” 807. Apoi 338 − 254: 1 2̄ | 4, adică 08 și 4, deci 84. „Zeroul din față îl scriem?” Nu. Arăți materialul 3.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Fișa „Numerele cu bară” (materialul 5), exercițiile 1-4, apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu. Fiecare scădere se verifică adunând: rezultatul plus numărul scăzut trebuie să dea numărul de sus. Copiii rapizi fac exercițiul 5 de pe fișă cu materialul 4 în față, apoi nivelul greu. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -192,6 +194,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 La mediu, trei răspunsuri se citesc pe bucăți (1 2̄ 4, 3 6̄ 2, 3 8̄ 2), iar un răspuns are bara doar la final (2 5 3̄). La greu, o treime din exerciții sunt scriere fără cifre mari, o treime citire de numere de patru cifre (tot pe bucăți: 6 3̄ 4 3̄ e 57 și 37, deci 5737) și o treime scăderi din mii.
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Termometrul.** Materiale: cartonașele de la materialul 6, prima pagină (20 de numere cu bară, între 16 și 87), o axă de la 0 la 100 desenată pe tablă sau lipită pe podea, cu semne din 10 în 10, și bandă adezivă sau magneți. Fiecare dintre cei 5 copii trage un cartonaș. La semnal, își pune cartonașul pe axă, la locul lui. Când toți sunt așezați, fiecare spune numărul normal („7 3̄ e 67”), iar ceilalți verifică ordinea. Se strâng cartonașele folosite și se joacă din nou: pagina ajunge pentru 4 ture de câte 5 copii, cu un singur print.
 Răspunsurile la prima pagină: 2 4̄ e 16; 2 1̄ e 19; 3 5̄ e 25; 3 4̄ e 26; 3 2̄ e 28; 4 5̄ e 35; 4 3̄ e 37; 4 1̄ e 39; 5 4̄ e 46; 5 2̄ e 48; 6 5̄ e 55; 6 3̄ e 57; 6 1̄ e 59; 7 5̄ e 65; 7 2̄ e 68; 8 4̄ e 76; 8 3̄ e 77; 8 1̄ e 79; 1 1̄ 5̄ e 85 (100 − 15); 9 3̄ e 87. Perechile apropiate (25 și 26, 76 și 77) sunt puse intenționat, ca ordinea să ceară atenție.

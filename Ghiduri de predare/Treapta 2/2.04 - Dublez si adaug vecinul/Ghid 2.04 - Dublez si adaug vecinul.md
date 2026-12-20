@@ -82,6 +82,8 @@ Scrii 34 × 12. Copiii găsesc bucățile: 3, 10, 8. „Le lipim?” Dacă cinev
 **Momentul 4. De la 13 la 19 (6 minute).**
 Doar dacă ×12 merge fără poticneli. „La 12 dublăm. Ce facem la 13?” Triplăm. „La 17?” Ori 7. Arăți materialul 3, „De la 12 la 19”. Faceți împreună 47 × 13: 4; 4 × 3 + 7 = 19, deci 59; 7 × 3 = 21, deci 611. Proba pe drumul lung: 470 + 141 = 611. Apoi 85 × 16, cu voce tare, câte un copil la fiecare bucată: 8, apoi 133, apoi 1360.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Dublez și adaug vecinul” (materialul 4): copilul scrie sus bucățile și jos numărul din minte după fiecare bucată. Cine termină fișa trece la exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. Înainte de fiecare exercițiu, estimarea spusă cu voce tare („iese peste 340”). La ușor, verificarea se face pe abac sau pe drumul lung; de la mediu încolo, cu suma cifrelor.
 
@@ -176,6 +178,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Ștafeta vecinilor.** Fără materiale, doar tabla. E făcut pentru 5 copii. Scrii pe tablă un exercițiu de trei cifre, înmulțit cu 12 până la 19. Primul copil spune prima bucată. Al doilea, al treilea și al patrulea spun câte o bucată, fiecare pentru cifra lui. Al cincilea strânge bucățile de la stânga, cu voce tare, și spune rezultatul. Toată grupa verifică prin suma cifrelor. La exercițiul următor, fiecare se mută cu un loc, așa că după cinci exerciții fiecare a strâns o dată. Chiar dacă numerele sunt de trei cifre, fiecare copil face doar o bucată, de aceea jocul merge și cu cei care n-au ajuns la nivelul greu.
 

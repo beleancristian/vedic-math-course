@@ -58,7 +58,7 @@ Suma cifrelor nu îți dă rezultatul unui calcul, doar îl verifică. Și nici 
 „Puneți 123 pe abac. Atingeți fiecare tijă și adunați cu voce tare ce e pe ea.” 1 + 2 + 3 = 6. „Asta e suma cifrelor lui 123.” Apoi 83: 8 + 3 = 11. „Au ieșit două cifre. Ce facem?” Lași copiii să propună; ajung la „le mai adunăm o dată”: 1 + 1 = 2. Regula o spun ei: „Adun până rămâne o singură cifră.” Încă una, pe patru tije: 4718. 4 + 7 + 1 + 8 = 20; 2 + 0 = 2.
 
 **Momentul 2. Ce face 9 (6 minute).**
-„Puneți 23. Suma cifrelor?” 5. „Adăugați 9.” Aștepți să termine toți: 32. „Suma cifrelor acum?” 5. „Încă 9.” 41, tot 5. „Încă 9.” 50, tot 5. „Ce observați?” Suma rămâne 5. „De ce? Uitați-vă ce ați făcut cu bilele când ați pus 9.” Răspunsul pe care îl cauți: am scos o bilă de pe unități și am pus una pe zeci. „Una iese, una intră.” Abia acum arăți materialul 3, „Pe abac, 23 plus 9”. Concluzia o spun copiii: „9 nu schimbă suma cifrelor.”
+„Puneți 23. Suma cifrelor?” 5. „Adăugați 9.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 32. „Suma cifrelor acum?” 5. „Încă 9.” 41, tot 5. „Încă 9.” 50, tot 5. „Ce observați?” Suma rămâne 5. „De ce? Uitați-vă ce ați făcut cu bilele când ați pus 9.” Răspunsul pe care îl cauți: am scos o bilă de pe unități și am pus una pe zeci. „Una iese, una intră.” Abia acum arăți materialul 3, „Pe abac, 23 plus 9”. Concluzia o spun copiii: „9 nu schimbă suma cifrelor.”
 
 **Momentul 3. Desenăm cercul (8 minute).**
 Împarți fișa „Cercul meu de nouă” (materialul 4). „Sus e deja 9. Scrieți numerele de la 1 la 8 în jurul cercului, în sensul acelor de ceasornic.” Apoi: „Unește 1 cu numărul cu care face 9. Folosește o culoare.” La fel pentru 2, 3 și 4, fiecare cu altă culoare. Nu le spui ce o să iasă. Întrebi: „Ce observați la linii?” Sunt drepte, culcate, una sub alta, ca la cercul de zece. „Dar perechile sunt aceleași ca la cercul de zece?” Nu: acolo 1 mergea cu 9, aici merge cu 8. „Și 9?” Stă singur, sus. Arăți materialul 1, „Cercul celor nouă puncte”, și copiii își compară desenul cu el.
@@ -68,6 +68,8 @@ Pe fișă, punctul 3: „Dacă merg mai departe după 9, unde ar sta 10? Dar 11?
 
 **Momentul 5. Tăiem ce face 9 (7 minute).**
 „Dacă 9 nu schimbă nimic, putem să-l tăiem?” Scrii pe tablă 4718. „Cine vede două cifre care fac 9?” 1 și 8. Le tai. 4 + 7 = 11; 1 + 1 = 2. „Ce a ieșit în momentul 1, fără tăiere?” Tot 2. Apoi 3456: copiii taie 3 cu 6 și 4 cu 5. „N-a mai rămas nimic. Cât e suma cifrelor?” Unii o să spună 0. Îi întorci la cerc: „Unde e 0 pe cerc?” Nu există; sus stă 9. Verificați fără tăiere: 3 + 4 + 5 + 6 = 18; 1 + 8 = 9. La final, 2873: „Aici ce tăiem?” Copiii care vin de la cercul de zece sar la 2 cu 8 și 7 cu 3. Întrebi: „2 și 8 fac 9?” Nu, fac 10. Nu se taie nimic: 2 + 8 + 7 + 3 = 20; 2 + 0 = 2. Copiii fac pe fișă punctul 4.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 6. Exersăm (7 minute).**
 Exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. Regula la fiecare: „Tai cu creionul, apoi aduni ce a rămas.” La primele exerciții, copilul face calculul în ambele feluri, cu tăiere și fără: trebuie să iasă aceeași cifră. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -163,6 +165,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Raza mea.** Materiale: cartonașele de la materialul 5. Primele trei pagini au cifrele mari de la 1 la 9, pentru podea. A patra pagină are 20 de numere pentru nivelul ușor (19, 55, 101, 230...), a cincea 20 de numere pentru nivelul greu (4718, 3456, 999...). Pui pe podea cele nouă cartonașe mari în cerc, cu 9 în capătul dinspre tablă și 1-8 în sensul acelor de ceasornic, ca pe cercul din materialul 1. Fiecare copil primește un cartonaș cu un număr. La semnal, fiecare merge la raza lui: cifra pe care o dă suma cifrelor numărului său. Copiii de pe aceeași rază își verifică unul altuia numerele. Tura următoare: copiii își schimbă cartonașele sau primesc altele noi. După ce merge ușor, treceți la numerele roz. Ultima pagină a PDF-ului e pentru tine: acolo scrie pe ce rază stă fiecare număr.
 

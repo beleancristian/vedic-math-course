@@ -117,6 +117,8 @@ Scrii mare pe tablă 9 8 | 6, cu linia înaintea ultimei cifre, și împărțito
 **Momentul 3. Corecția (10 minute).**
 Scrii 4321 ÷ 73. Întâi estimarea: „73 × 60 cât face?” 4380, prea mult, deci câtul e sub 60. „Prima cifră, 4, e mai mică decât 7. Ce facem?” Luăm 43. Lași copiii să încerce singuri. Cineva scrie 6 și se blochează la 12 − 18. Bine că s-a blocat. „Pe abac ce faci când nu ajunge?” Micșorez cifra câtului. „Deci?” 5, iar restul mic crește cu 7: 8. Continuați împreună: 82 − 15 = 67; 67 la 7 dă 9, rest 4; „ne uităm înainte: 41 − 27 se poate?” Da. Restul 14. Scrii regula pe tablă: „Înainte să scriu cifra, mă uit la pasul care urmează.” Arăți materialul 2, „Corecția, 4321 ÷ 73”. Un copil verifică pe abac: 59 × 73 + 14 = 4321. Apoi încă unul, unde corecția vine la a doua cifră: 1884 ÷ 43. 18 la 4 dă 4, rest 2; 28 − 12 = 16; 16 la 4 ar da 4, dar 4 − 12 nu se poate, deci 3, rest 4; dincolo de linie 44 − 9 = 35. Rezultat: 43 rest 35.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (8 minute).**
 Împarți fișa „Împărțirea pe un rând” (materialul 3). Primul rând e modelul. Ultimele două exerciții au câte o corecție și scrie pe ele. Cine termină fișa trece la exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, cât ajunge fiecare. Fiecare rezultat se verifică pe abac, cu cât × împărțitor + rest.
 
@@ -214,6 +216,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Ecoul.** Materiale: cartonașele de la materialul 4 (10 exerciții; primele șase fără corecție, ultimele patru cu câte o corecție, marcate „corecție!”), abacul fiecăruia, tabla. Tu ții cartonașul și scrii exercițiul pe tablă. Jos pe cartonaș sunt răspunsul și numerele de pe hârtie, pentru tine și pentru arbitri. Doi copii lucrează același exercițiu: unul pe abac, altul pe hârtie, pe un rând. După fiecare cifră a câtului, amândoi o spun cu voce tare. Cifrele trebuie să iasă la fel, ca un ecou. Ceilalți trei copii sunt arbitri, fiecare cu treaba lui: primul urmărește cifrele câtului, al doilea strigă „corecție!” când vine una (cel de pe hârtie trebuie s-o vadă înainte să scrie), al treilea verifică la final, pe abacul lui, cât × împărțitor + rest. Dacă la voi pe abac se scade întâi produsul cu prima cifră și apoi pe cel cu a doua, se potrivesc și numerele din mijloc: cel de pe abac spune ce a rămas pe tije, cel de pe hârtie spune numărul lui de lucru. La fiecare exercițiu copiii se rotesc. Cu 5 copii, în 5 runde fiecare lucrează o dată pe abac și o dată pe hârtie; cele 10 cartonașe ajung pentru două rotiri, deci pagina se printează o singură dată.
 

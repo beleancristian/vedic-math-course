@@ -98,6 +98,8 @@ Faceți √2116 împreună pe tablă, cu voce tare: „21: cel mai mare pătrat 
 **Momentul 4. Corecturile (8 minute).**
 Scrii √1444 și îi lași să încerce singuri. Cineva ajunge la 9 și se blochează la 04 minus 81. Bine că s-a blocat. „La Împărțirea pe un rând ce făceai când pasul următor ieșea negativ?” Micșoram cifra cu 1. „Și restul?” Creștea cu împărțitorul. Deci 8, rest 0 + 6 = 6; 64 − 64 = 0; 38. Apoi √2401: 80 la 8 ar da 10. „Poate o cifră să fie 10?” Nu, pui 9. Rest 80 − 72 = 8; 81 − 81 = 0; 49. Arăți materialul 3, „Cele două corecturi”. Scrii pe tablă regula: „Iese negativ: cifra scade cu 1, restul crește cu împărțitorul. Iese 10: pui 9.”
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (7 minute).**
 Împarți fișa „Rădăcina oricărui număr” (materialul 4). Primul exercițiu e modelul. Ultimele două au câte o atenționare scrisă pe ele. Cine termină fișa trece la exercițiile de la secțiunea 6: întâi ușor, apoi mediu, cu tabelul pătratelor (materialul 5) pe masă. Fiecare rezultat se verifică pe abac, cu rădăcina × rădăcina + restul. Copilului care termină și mediul îi arăți zecimala (secțiunea 5, „Copilul care termină repede”).
 
@@ -196,6 +198,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Ștafeta Vargamūla.** Materiale: cartonașele de la materialul 6 (10 numere de 4 cifre: primele patru ies exact, de la 5 la 8 nu ies exact, ultimele două sunt 1444 și 2401; cele cu corectură sau cu împărțirea care dă 10 au scris sus „corectură!” sau „iese 10!”, ca să știi dinainte), tabla, tabelul pătratelor, un abac. Tu ții cartonașul și scrii numărul pe tablă; ce e jos pe cartonaș (rădăcina, restul și drumul pe pași) e pentru tine și pentru copilul care verifică. Cinci copii, cinci roluri:
 

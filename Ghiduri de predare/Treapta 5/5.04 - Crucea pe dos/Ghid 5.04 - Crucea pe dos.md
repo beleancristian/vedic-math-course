@@ -91,6 +91,8 @@ Scrii x² + 7x + 10 = (x   )(x   ). „Cu ce încep parantezele?” Cu x, pentru
 **Momentul 4. Semnele (8 minute).**
 Întâi regula semnelor: „Cât face minus 3 ori minus 6? Dar 7 ori minus 3?” Plus 18, minus 21. Scrii x² − 9x + 18. „La sfârșit e plus. Ce semne pot avea cele două numere?” La fel, ori amândouă plus, ori amândouă minus. „Adunate trebuie să dea minus 9. Deci?” Amândouă minus: (x − 3)(x − 6). „Faceți proba cu 1.” Iese (1 − 3) × (1 − 6), cu numere negative. „Cu 10 e mai ușor”: 100 − 90 + 18 = 28 și 7 × 4 = 28. Apoi x² + 4x − 21. „Acum la sfârșit e minus. Ce înseamnă?” Semne diferite. „Atunci nu mai caut suma, caut diferența.” 7 și 3, iar 7 ia plusul, pentru că mijlocul e plus: (x + 7)(x − 3). Proba cu 10: 100 + 40 − 21 = 119 și 17 × 7 = 119. Arăți materialul 3 ca rezumat.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (10 minute).**
 Fișa copilului: fiecare lucrează singur, cu proba sub fiecare rând. Cine termină trece la exercițiile de la secțiunea 6, ușor, apoi mediu. La mediu, proba se face cu x = 10. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -189,6 +191,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Suma și produsul.** Materiale: câte o tăbliță (sau o foaie și un marker) de copil. Tu spui două numere, de exemplu „înmulțite 24, adunate 11”. Copiii scriu perechea (3 și 8) și ridică tăblițele toți odată. Fiecare răspuns corect primește un punct. După câteva runde, spui același lucru ca trinom: „x² + 11x + 24”, iar copiii scriu parantezele. Apoi treci la diferențe: „înmulțite 21, diferența 4”.
 

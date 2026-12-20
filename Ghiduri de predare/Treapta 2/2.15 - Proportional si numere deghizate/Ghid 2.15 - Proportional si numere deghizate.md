@@ -78,6 +78,8 @@ Dacă ai o ciocolată adevărată, o arăți. Dacă nu, desenezi pe tablă un dr
 **Momentul 4. Perechile mari (7 minute).**
 Scrii 25 × 36. „Ce prieten îi trebuie lui 25?” 4. „Are 36 un 4 ascuns în el?” Îi lași să caute. Ajung la 36 = 4 × 9. „Deci ce facem?” 25 cu 4 fac 100, rămâne 9: 100 × 9 = 900. Cine nu vede 4-ul poate merge pas cu pas, dublu și jumătate de două ori: 50 × 18, apoi 100 × 9. Tot 900. Apoi 125 × 24. „Ce prieten îi trebuie lui 125?” 8. „Unde e 8-ul în 24?” 24 = 8 × 3. Deci 1000 × 3 = 3000. Arăți materialul 3, partea de jos. Un copil verifică 25 × 36 pe abac.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (10 minute).**
 Împarți fișa „Caută perechea ușoară” (materialul 5). Prima căsuță e modelul. Printre ele e o capcană, 35 × 17: acolo copilul scrie NU și face exercițiul pe abac. Primele două rezultate se verifică pe abac. Cine termină fișa trece la exercițiile de la secțiunea 6: ușor, apoi mediu, apoi greu. Înainte de greu îi dai materialul 4 și îi arăți pe scurt 75 × 28. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -172,6 +174,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Perechile prietene (joc de memorie).** Materiale: cartonașele de la materialul 6. Prima pagină e pentru toată grupa: câte trei de 2, 5, 4, 25, 8 și 125, plus 7 și 13, care nu au pereche. Cartonașele stau cu fața în jos. Pe rând, fiecare copil întoarce două. Dacă produsul lor e exact 10, 100 sau 1000, copilul spune produsul cu voce tare („4 cu 25, o sută!”), păstrează cartonașele și mai întoarce o dată. Dacă nu, le întoarce la loc și vine rândul vecinului. 8 cu 25 fac 200, care e rotund, dar nu e pereche prietenă: nu se păstrează. Câștigă cine are cele mai multe perechi.
 

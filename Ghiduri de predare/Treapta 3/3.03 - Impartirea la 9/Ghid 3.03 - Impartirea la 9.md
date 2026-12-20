@@ -89,6 +89,8 @@ Scrii pe tablă, unul sub altul: 21, 32, 41, 52, 13, 70. „Împărțiți fiecar
 **Momentul 3. Trei rânduri și o bară (9 minute).**
 „Și la numere mai lungi?” Copiii din T și Y fac pe abac 213 ÷ 9, cum știu din modul: 23 rest 6. Apoi desenezi la tablă cele trei rânduri pentru 213, iar copiii îți dictează. „Câte cifre are restul la împărțirea la 9?” Una, pentru că e mai mic decât 9. „Atunci bara o punem înaintea ultimei cifre.” „Prima cifră coboară: 2. O copiem în coloana următoare. Cât face coloana?” 1 + 2 = 3. „Copiem 3 după bară. Cât face?” 3 + 3 = 6. „Câtul?” 23. „Restul?” 6. „Ca pe abac?” Da. Abia acum arăți materialul 1, „Trei rânduri și o bară”, cu 2301 ÷ 9, și faceți-l împreună, cu voce tare: 2; 5; 5; după bară 6. „Cât e 2301 fără ultima cifră?” 230. „Și câtul?” 255, puțin mai mult. Așa arată o estimare bună.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa copilului (materialul 5): exercițiile 1-6, cu căsuțele pe rândul din mijloc și pe cel de jos. Căsuța gri, de sub prima cifră, rămâne goală: acolo nu se copiază nimic. Apoi exercițiile de la secțiunea 6, ușor și mediu, cât ajunge fiecare. La primele trei, verificarea pe abac sau cu înmulțirea: câtul ori 9, plus restul. Înainte de fiecare exercițiu mediu, estimarea spusă cu voce tare: „câtul e puțin peste...”. Exercițiile 7 și 8 de pe fișă rămân pentru momentul 6. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -190,6 +192,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Trenul sumelor.** Materiale: cartonașele cu cifre de la materialul 6 (20 de cartonașe, câte două din fiecare cifră, deci ajung pentru orice număr de patru cifre în care o cifră apare cel mult de două ori) și semnul „REST”, printate o singură dată; bandă adezivă sau magneți; cretă. Cu o grupă de 5 copii: patru sunt vagoanele, al cincilea e conductorul. Lipești pe tablă patru cartonașe în rând, de exemplu 2 3 0 1, și tragi cu creta bara înaintea ultimei cifre. Fiecare vagon stă sub cartonașul lui; ultimul vagon ține semnul „REST”. Conductorul pornește din stânga și spune cu voce tare suma de până atunci. Fiecare vagon strigă suma lui și o scrie cu creta sub cartonaș: „doi!”, „cinci!”, „cinci!”, iar vagonul REST: „șase!”. La final grupa citește câtul și restul și un copil verifică: pe abac sau cu înmulțirea. Apoi se schimbă rolurile și cifrele, până ajunge fiecare copil conductor o dată. Cinci runde bune, fără corectare: 2301 (255 rest 6), 1213 (134 rest 7), 3102 (344 rest 6), 1320 (146 rest 6), 4102 (455 rest 7).
 

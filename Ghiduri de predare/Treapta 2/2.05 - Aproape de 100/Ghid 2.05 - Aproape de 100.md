@@ -81,6 +81,8 @@ Scrii mic, în dreapta lui 97, un 3, iar în dreapta lui 94, un 6. „Ce sunt 3 
 **Momentul 3. În dreapta stau două cifre (5 minute).**
 „97 × 98, cu regula.” Lipsesc 3 și 2; 97 − 2 = 95; 3 × 2 = 6. Unii copii scriu 956. Nu corectezi încă. Întrebi: „Cam cât trebuie să iasă? 97 și 98 sunt aproape de 100. Cât face 100 × 100?” 10000. „Deci câte cifre are rezultatul?” Patru. „956 are trei. Unde lipsește o cifră?” Ajung la 9506: în dreapta scriu 06. Regula o spun ei: „În dreapta stau mereu două cifre, câte zerouri are 100.” Un copil verifică pe abac: 9506. Arăți materialul 2.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (8 minute).**
 Împarți fișa „Aproape de 100” (materialul 5). Prima căsuță e rezolvată, ca model. Copiii completează pe rând: cât lipsește, stânga, dreapta, rezultatul. Primele două le verifică pe abac; de acolo încolo, cu întrebarea „Are patru cifre și e sub 10000?”. Cine termină fișa trece la exercițiile de la nivelul ușor, secțiunea 6.
 
@@ -183,6 +185,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Duelul bazei.** Materiale: tabla și un abac. Doi copii: unul lucrează pe abac, celălalt cu baza, pe tablă. Tu arăți o pereche de numere. Cine termină primul, cu rezultatul corect, câștigă runda; apoi schimbă rolurile. Ceilalți copii verifică rezultatul. Perechile, cu răspunsurile pentru tine: 96 × 97 (9312), 98 × 95 (9310), 99 × 93 (9207), 94 × 94 (8836), 92 × 98 (9016), 104 × 102 (10608). După câteva runde strecori 67 × 72 (4824) și discutați cu toată grupa: „De ce a câștigat abacul de data asta?” Așa ajung singuri la „când nu”. Cu o grupă de 5: doi joacă, trei verifică, apoi se schimbă.
 

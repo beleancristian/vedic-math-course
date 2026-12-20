@@ -97,6 +97,8 @@ Scrii (x + 4)(x − 3). „Minusul stă lipit de 3. Unde merge 3, merge și minu
 **Momentul 4. Pătratul (7 minute).**
 Scrii (x + 4)². „Ce înseamnă pătratul?” (x + 4) ori (x + 4). Copiii fac crucea: 4x și 4x. „Ce observați?” Sunt la fel: doi gemeni. „Deci la pătrat, la mijloc e dublul.” x² + 8x + 16. Verificarea: 14 × 14 = 196 și 100 + 80 + 16 = 196. Arăți materialul 3, „Grădina”: în stânga (x + 3)(x + 5) cu fâșiile 5x și 3x, în dreapta (x + 4)² cu fâșiile gemene. Mai faceți unul împreună: (3x − 2)², care dă 9x² − 12x + 4. Cu x = 10: 28 × 28 = 784 și 900 − 120 + 4 = 784.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (7 minute).**
 Împarți fișa „Crucea cu litere” (materialul 4): copilul scrie în căsuțe cele trei bucăți, cu semnul lor, și verifică fiecare rând cu x = 10. Cine termină fișa trece la exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu. La mediu, exercițiile alternează: unul cu minus, unul cu număr în fața lui x. La fiecare exercițiu, o verificare, cu x = 1 sau cu x = 10, cum alege copilul.
 
@@ -193,6 +195,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Perechile ascunse (joc de memorie).** Materiale: cartonașele de la materialul 5, un singur set de 20: 10 înmulțiri și 10 rezultate, cu eticheta scrisă pe fiecare. Unele rezultate seamănă între ele, ca să fie capcane (trei au 8x la mijloc). Cartonașele stau cu fața în jos pe masă. Pe rând, fiecare dintre cei 5 copii întoarce două. Dacă sunt o înmulțire și rezultatul ei, copilul le păstrează, dar numai după ce spune o verificare, cu x = 10 sau cu x = 1 („12 ori 16 fac 192, 100 plus 80 plus 12 fac 192”). Dacă nu se potrivesc sau greșește verificarea, le întoarce la loc și vine rândul vecinului. Câștigă cine are mai multe perechi.
 

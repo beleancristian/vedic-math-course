@@ -10,7 +10,7 @@ _Pentru cine predă. Tot ce îți trebuie pentru lecție e aici: ce predai, cum,
 | **Ce trebuie să știe dinainte** | Suma cifrelor redusă la o cifră, cu 9 în loc de 0, și cercul celor nouă puncte (9 sus, apoi 1-8 în sensul acelor de ceasornic), de la Suma cifrelor și cercul celor nouă puncte. Tabla înmulțirii până la 9 × 9, sigură. |
 | **Pentru cine** | Copiii din R, T și Y, după ce tabla înmulțirii e sigură. E o lecție de joc și de desen, fără metodă nouă de calcul. Vine imediat înaintea lecției Verificarea înmulțirii prin suma cifrelor, pe care o pregătește. |
 | **Cât durează** | Cam 40 de minute. Jocul „Steaua din sfoară” și fișa cu pătratul de colorat se pot muta la ora următoare. La nivelul greu al exercițiilor apar tablele unor numere de două cifre (33, 38, 42): regula e la metoda de mai jos, dar în oră o arăți doar copiilor care termină repede. |
-| **Ce pregătești** | Fișa „Stelele tablelor” cu cercurile goale, câte una de copil (două pagini, se poate printa față-verso), plus 2-3 foi în plus; fișa „Pătratul vedic de colorat”, câte una de copil; creioane colorate, 4 culori de copil; abacul fiecăruia, doar pentru primul moment; materialele 1, 2 și 3 deschise pe ecranul mare sau printate. Pentru joc: cele nouă cartonașe mari, trei ghemuri de sfoară colorată și bandă adezivă. Toate sunt la secțiunea 8. |
+| **Ce pregătești** | Fișa „Stelele tablelor” cu cercurile goale, câte una de copil (două pagini, se poate printa față-verso), plus 2-3 foi în plus; fișa „Pătratul vedic de colorat”, câte una de copil; creioane colorate, 4 culori de copil; abacul fiecăruia, doar pentru primul moment; materialele 1, 2, 3 și 6 deschise pe ecranul mare sau printate. Pentru joc: cele nouă cartonașe mari, trei ghemuri de sfoară colorată și bandă adezivă. Toate sunt la secțiunea 8. |
 | **Numele** | Pentru copii: Stelele tablelor. Pentru tine: nu are sutră proprie, e o lecție de observat. Numele lung: șabloanele tablelor pe cercul celor nouă puncte și pătratul vedic. |
 
 ## 1. Ce trebuie să înțeleagă copilul
@@ -211,6 +211,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Steaua din sfoară.** Materiale: cele nouă cartonașe mari cu cifrele 1-9 (materialul 7, printate o singură dată; dacă le aveți deja de la jocul „Raza mea”, le folosiți pe acelea), trei ghemuri de sfoară de culori diferite și bandă adezivă. Pui cartonașele pe podea în cerc, cam cât un cerc de 2 metri, cu 9 în capătul dinspre tablă și 1-8 în sensul acelor de ceasornic. Înainte de start, grupa ghicește ce desen va ieși. Primul copil lipește capătul sforii lângă cartonașul 2 și spune „2 × 1 face 2”. Al doilea duce sfoara la următorul punct („2 × 2 face 4, merg la 4”) și o prinde cu bandă. Și tot așa, pe rând, cei cinci copii, până se închide desenul înapoi pe 2: sunt nouă linii, deci unii copii merg de două ori. Cu a doua sfoară se face tabla lui 7: copiii văd că sfoara merge pe același drum, în sens invers. Cu a treia, tabla lui 3: triunghiul. Ajunge cam un ghem întreg de fiecare culoare.
 

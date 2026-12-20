@@ -65,7 +65,7 @@ Cât lipsește până la zecea rotundă se află cu perechile lui 10: la 28 te u
 ## 3. Desfășurarea lecției
 
 **Momentul 1. Pornim de pe abac (6 minute).**
-„Puneți 38 pe abac. Adăugați 7.” Aștepți să termine toți. „Ce au făcut degetele? Spuneți pe rând.” Răspunsul pe care îl cauți: pe unități au scos 3, pe zeci au pus o bilă. „Cât valorează bila de pe zeci?” 10. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 3. Scrii pe tablă: plus 7, scot 3, pun o zece. Apoi: „Puneți 62. Scădeți 8.” Pe zeci au scos o bilă, pe unități au pus 2. Scrii: minus 8, scot o zece, pun 2. Arăți materialele 1 și 2. „Asta e matematică vedică. O faceți de când ați învățat prietenii mari. Azi o facem fără abac.”
+„Puneți 38 pe abac. Adăugați 7.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce au făcut degetele? Spuneți pe rând.” Răspunsul pe care îl cauți: pe unități au scos 3, pe zeci au pus o bilă. „Cât valorează bila de pe zeci?” 10. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 3. Scrii pe tablă: plus 7, scot 3, pun o zece. Apoi: „Puneți 62. Scădeți 8.” Pe zeci au scos o bilă, pe unități au pus 2. Scrii: minus 8, scot o zece, pun 2. Arăți materialele 1 și 2. „Asta e matematică vedică. O faceți de când ați învățat prietenii mari. Azi o facem fără abac.”
 
 **Momentul 2. Din cap, fără abac (8 minute).**
 Abacul se pune deoparte. Scrii 38 + 7. „Faceți ca degetele, dar din cap. Ce puneți întâi?” Zecea. Scrii 38 + 10 − 3. „Cât e 38 + 10?” 48. „Și acum?” 45. Completezi: 38 + 7 = 38 + 10 − 3 = 45. Întrebi: „Pe abac ați scos întâi 3 și apoi ați pus zecea. Aici am pus întâi zecea. Iese la fel?” Un copil verifică pe abac: tot 45. „Din cap e mai ușor așa, pentru că 38 + 10 se vede dintr-o privire.” Apoi 62 − 8: copiii propun singuri 62 − 10 + 2 = 54.
@@ -73,6 +73,8 @@ Acum întrebarea importantă: „La plus am scos 3. La minus am pus 2. De ce o d
 
 **Momentul 3. Unde abacul nu are formulă (7 minute).**
 „Pe abac, cum adunați 28?” Tijă cu tijă: 2 pe zeci, 8 pe unități. „Din cap, 28 e aproape de ce?” De 30. Scrii 465 + 28. Copiii: 465 + 30 = 495, minus 2, 493. Un copil verifică pe abac, tijă cu tijă. Apoi 713 − 49: 713 − 50 = 663, plus 1, 664. La final 256 + 99. „Cu 99 e cel mai ușor: pun 100 și scot 1.” 355.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (10 minute).**
 Fișa „Săritura mare și pasul mic” (materialul 4), apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. La ușor și la mediu copilul spune formula cu voce tare înainte să scrie rezultatul și verifică din când în când pe abac. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -167,6 +169,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Magazinul fără mărunțiș.** Materiale: materialul 5, decupat: etichetele de preț (pagina 1), bancnotele de 10 lei (pagina 2, printată de trei ori: 4 cumpărători × 10 bancnote = 40) și monedele de 1 leu (pagina 3). În loc de monede merg și nasturi sau jetoane. Pe masă pui etichetele, cu fața în sus. Un copil e vânzătorul și ține cutia cu monede. Ceilalți sunt cumpărători și primesc fiecare 10 bancnote, adică 100 de lei.
 Pe rând, fiecare cumpărător alege un lucru și spune tot drumul cu voce tare: „Am 100 de lei. Acuarelele costă 28. Dau 30 și primesc 2 înapoi. Îmi rămân 72.” Vânzătorul verifică, dă restul în monede, iar cumpărătorul își numără banii: 7 bancnote și 2 monede fac 72. La a doua cumpărătură: „Am 72. Pixul costă 19. Dau 20 și primesc 1. Îmi rămân 53.” Dacă cumpărătorul greșește socoteala, dă rândul mai departe. După fiecare tură, vânzătorul devine cumpărător, iar vecinul lui devine vânzător. Jocul e metoda, făcută cu mâinile: 100 − 28 = 100 − 30 + 2 = 72.

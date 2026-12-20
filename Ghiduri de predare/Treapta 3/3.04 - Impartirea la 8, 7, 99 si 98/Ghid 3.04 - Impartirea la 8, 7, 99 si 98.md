@@ -87,6 +87,8 @@ E aceeași idee ca la 9. Fiecare zece conține un 8 și mai rămân 2. În 43 su
 **Momentul 2. Ce rămâne din zece (8 minute).**
 „La 9, de ce copiam cifra câtului în coloana următoare?” Lași copiii să-și amintească. Dacă nu vine răspunsul, spui povestea: „Avem 10 bomboane și facem pungi de câte 9. Câte bomboane rămân?” 1. „Dar dacă facem pungi de câte 8?” 2. Scrii 43 pe tablă. „43 de bomboane înseamnă 4 zeci și 3. Din fiecare zece fac o pungă de 8. Câte bomboane îmi rămân din cele 4 zeci?” 8. „Plus cele 3?” 11. „Mai fac o pungă?” Da. „Câte pungi am și câte bomboane rămân?” 5 pungi, 3 bomboane. Un copil verifică: 5 × 8 + 3 = 43. „Deci la 8, ce facem cu cifra câtului înainte s-o scriem în coloana următoare?” Răspunsul pe care îl cauți: o dublăm. Refaceți împreună 123 ÷ 8 pe tablă: 1; 2 + 2 = 4; 3 + 8 = 11. „E gata?” Nu, 11 trece de 8: 15 rest 3, ca pe abac. Abia acum arăți materialul 1. Copiii copiază în caiet propoziția de jos: „La 9 copiai. La 8 dublezi. La 7 triplezi.”
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 3. Exersăm la 8 (8 minute).**
 Împarți fișa „Împart la 8, 99 și 98” (materialul 4). Copiii completează partea 1: prima căsuță e modelul, apoi cinci exerciții. Primele două le verifică pe abac sau prin înmulțire. Cine termină trece la nivelul mediu de la secțiunea 6 (toate sunt la 8). La cele de două cifre (59 ÷ 8), unii copii spun că tabla lui 8 e mai rapidă. Au dreptate; îi lași.
 
@@ -190,6 +192,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Zaruri și perechi.** Materiale: 4 zaruri, tabla, abacul fiecărui copil. Copiii aruncă pe rând cele patru zaruri și le așază în rând: au un număr de patru cifre (de exemplu 3 5 2 6). Scrii numărul pe tablă și strigi „la 99!” sau „la 98!”. Strigi „la 98!” doar când primul zar arată 1, 2, 3 sau 4; așa restul trece de 98 cel mult o dată. Primul care spune corect câtul și restul primește un punct; ceilalți verifică prin înmulțire sau pe abac. Exemple, ca să vezi cum iese: 3526 la 98 dă 35 rest 96 (26 + 70); 6566 la 99 dă 65 + 66 = 131, care trece de 99, deci 66 rest 32. Cu zarurile, restul trece uneori de divizor, așa că micșorarea apare singură, fără s-o anunți. Cu 5 copii, fiecare aruncă de două ori: 10 runde.
 

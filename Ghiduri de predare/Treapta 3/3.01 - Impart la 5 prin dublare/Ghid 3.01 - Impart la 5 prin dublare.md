@@ -78,6 +78,8 @@ La rest: 73 e 70 și 3, adică 14 bancnote de 5 lei și încă 3 lei. Dublat, 14
 **Momentul 3. 50 și 25 (8 minute).**
 „5 dublat face 10. Dar 50 dublat?” 100. „Atunci ce facem la împărțit la 50?” Dublu și două tije la dreapta. 1350 ÷ 50: 2700, apoi 27. Verificarea: „27 × 50?” 2700, jumătate, 1350. Apoi: „Și 25? De câte ori trebuie să-l dublez pe 25 ca să ajung la 100?” 25, 50, 100: de două ori. „Atunci numărul îl dublez tot de două ori.” 675 ÷ 25: copiii ridică câte un deget la fiecare dublare, 1350, 2700, apoi două tije la dreapta: 27. „Cam cât trebuia să iasă? Cât e 700 ÷ 25?” 28, deci 27 e în regulă. Arăți materialul 2, planșa cu toate trei. Tabelul rămâne pe tablă. Înainte de fiecare exercițiu, copiii spun cu voce tare mișcarea: „dublu, dublu, două tije”.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa „Împart la 5 prin dublare” (materialul 3). Primul rând e rezolvat, ca model. Deasupra fiecărei căsuțe scrie mișcarea; căsuța cu marginea groasă e rezultatul. Fiecare rezultat se verifică prin înmulțire (instrucțiunea 3 de pe fișă); primele două rânduri, cei din T și Y le verifică și pe abac. Cine termină fișa trece la exercițiile de la ușor și mediu, secțiunea 6. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -177,6 +179,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Bancomatul.** Materiale: cartonașele „Bancomatul” (materialul 4), 24 de bucăți pe două pagini, printate o singură dată și decupate. Un copil e bancomatul. Ceilalți patru vin pe rând și trag câte un cartonaș din teancul tău, cu fața în jos, apoi citesc cererea cu voce tare: „Vreau 235 de lei, numai în bancnote de 5!”. Bancomatul spune câte bancnote dă înainte să numeri tu până la trei. Pentru 25 nu există bancnotă, așa că acolo cererea e în plicuri: „Vreau 675 de lei în plicuri de câte 25 de lei!”. Răspuns corect: rămâne bancomat. Răspuns greșit sau prea încet: cel care a cerut devine bancomat. Cu 5 copii, cele 24 de cartonașe ajung pentru 6 runde a câte 4 cereri. Ultimele șase cartonașe au scris „cu rest”: bancomatul spune câte bancnote dă și câți lei rămân („47 de bancnote și rămân 2 lei”). Le scoți din teanc până când grupa a făcut momentul 5.
 

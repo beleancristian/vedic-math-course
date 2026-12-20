@@ -98,7 +98,7 @@ Pentru tine: metodele nu se schimbă (Vertical și încrucișat, Împărțirea p
 ## 3. Desfășurarea lecției
 
 **Momentul 1. Pornim de pe abac (5 minute).**
-„Faceți 29 × 3 pe abac, cum știți.” Aștepți să termine toți. „Ce înmulțiri mici ați făcut?” 2 × 3 = 6 și 9 × 3 = 27. „Care a fost mai grea?” 9 × 3: a dat două cifre și s-a adunat peste zeci. Scrii pe tablă: 60 + 27 = 87. Apoi: „Cum scriem 29 cu bară?” 3 1̄. „Ce mișcare de pe abac e asta?” Pun trei zeci, scot unu.
+„Faceți 29 × 3 pe abac, cum știți.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce înmulțiri mici ați făcut?” 2 × 3 = 6 și 9 × 3 = 27. „Care a fost mai grea?” 9 × 3: a dat două cifre și s-a adunat peste zeci. Scrii pe tablă: 60 + 27 = 87. Apoi: „Cum scriem 29 cu bară?” 3 1̄. „Ce mișcare de pe abac e asta?” Pun trei zeci, scot unu.
 
 **Momentul 2. Unde dispare transportul (7 minute).**
 Scrii 3 1̄ × 3. „Înmulțim fiecare cifră cu 3. Cât e 3 × 3?” 9, adică 9 zeci. „Și 1̄ ori 3? 1̄ înseamnă că scot unu. Dacă scot unu de trei ori?” Am scos trei: 3̄. Scrii 9 3̄. „Cât înseamnă?” 90 − 3 = 87. „Am avut transport?” Nu. „Unde a dispărut?” Lași copiii să caute. Răspunsul pe care îl vrei: s-a mutat în scăderea de la sfârșit. Un copil face 90 − 3 pe abac: scoate o zece, pune 7. Arăți materialul 1, „Unde a dispărut transportul”. Copiii fac pe caiet 49 × 4 și 69 × 7: 20 4̄, adică 196; 49 7̄, adică 483. Un copil verifică pe abac.
@@ -115,6 +115,8 @@ Apoi a doua ciocolată de pe fișă, 8 × 9: copiii taie două rânduri și o co
 
 **Momentul 5. 38 × 49 (5 minute).**
 Scrii 38 × 49. „Ce rescriem?” Amândouă: 4 2̄ și 5 1̄. Faceți împreună: stânga 4 × 5 = 20; crucea 4 ori 1̄, scot 4, și 2̄ ori 5, scot 10: scot 14, deci 200 − 14 = 186; dreapta 2̄ ori 1̄: „câte bare?” Două, deci plus 2: 1860 + 2 = 1862. Verificați cu cifra de control: 38 dă 2, 49 dă 4, 2 × 4 = 8; 1862 dă 17, adică 8. Arăți materialul 4, „Două bare fac plus, 38 × 49”.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 6. Exersăm (5 minute).**
 Exercițiile de la secțiunea 6, în ordine: ușor, mediu, apoi înmulțirile de la greu, cât ajunge fiecare. La ușor verificarea e estimarea („29 × 3 e sub 90”); de la mediu încolo, cifra de control.
@@ -214,6 +216,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Duelul barelor.** Materiale: abacul, tabla și lista de mai jos (ține-o doar tu). Doi copii la tablă, aceeași înmulțire. Unul o face pe abac, celălalt cu bară. Primul care spune rezultatul corect câștigă runda. Ceilalți trei copii verifică: unul pe abac, doi cu cifra de control. Cu 5 copii (A, B, C, D, E) mergeți pe perechile A-B, C-D, E-A, B-C, D-E: în cele 5 runde fiecare copil joacă de două ori, o dată pe abac și o dată cu bară, pentru că primul din pereche ia abacul. Apoi strecori capcanele. „De ce a câștigat abacul de data asta?” Pentru că bara ieșea mare sau nu era nimic de rescris.
 

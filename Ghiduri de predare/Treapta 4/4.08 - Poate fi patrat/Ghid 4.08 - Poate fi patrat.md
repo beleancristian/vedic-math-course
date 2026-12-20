@@ -77,6 +77,8 @@ Testele nu pot spune niciodată „da”. 1159 se termină în 9, iar suma cifre
 **Momentul 4. Poate fi pătrat? (8 minute).**
 Scrii pe tablă 3427. „Poate fi pătrat?” Nu, se termină în 7. Apoi 6116. Ultima cifră, 6, e bună. Suma: 6 + 1 + 1 + 6 = 14; 1 + 4 = 5. Nu e pe listă, deci nu e pătrat. Apoi 7381. Se termină în 1: bun. Suma: 19, apoi 10, apoi 1: bun. „Deci e pătrat?” Lași copiii să spună „da”. „Hai să căutăm pătratul lui.” 80² = 6400, 90² = 8100: e între ele. Copiii care știu pătratul numerelor terminate în 5 spun 85² = 7225; ceilalți îl fac pe abac. Un copil face pe abac 86 × 86 = 7396. „7381 e între 7225 și 7396. E pătrat?” Nu. „Ce ne-au spus testele?” Poate. Încă unul: 5776. Trece ambele teste (6; suma 25, adică 7). Un copil face 76 × 76 pe abac: 5776. „Acum e pătrat?” Da. Concluzia o spun copiii: „Dacă pică un test, sigur nu. Dacă le trece pe amândouă, poate.” Arăți materialul 3, „Poate fi pătrat?”, și îl lași pe ecran.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Punctul 3 al fișei, apoi exercițiile de la secțiunea 6: ușor, apoi mediu. La fiecare „nu”, copilul spune și testul care a picat. Nivelul greu și punctul 4 al fișei le dai copiilor care termină repede, cu tabelul pătratelor (materialul 5) în față. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -171,6 +173,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Detectivul de pătrate.** Materiale: cele 15 cartonașe de la materialul 6, cele trei etichete de pe a doua pagină, trei cutii sau farfurii și tabelul pătratelor (materialul 5), câte unul de copil. Pui etichetele lângă cutii: „NU, ultima cifră”, „NU, suma cifrelor”, „POATE”. Pe cartonașe sunt numere de patru cifre: câteva sunt pătrate adevărate, restul sunt impostori. Unii impostori pică la ultima cifră, alții la suma cifrelor, iar trei trec ambele teste.
 

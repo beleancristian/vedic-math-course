@@ -85,6 +85,8 @@ Mai departe, la fel, cu copiii care spun numerele: 6 coșuri de 48 dau 3 coșuri
 Acum copiii verifică regula pe un exercițiu nou: „5 × 23. Jumătate din voi pe abac, jumătate cu tabelul.” Cu tabelul: 5 și 23; 2 și 46, se taie; 1 și 92. Rămân 23 + 92 = 115. Pe abac: tot 115.
 Dacă grupa merge repede, o întrebare pentru cei mari: „Faceți pe abac 6 × 48 și 3 × 96.” Amândouă dau 288: jumătate într-o parte, dublu în cealaltă, iese la fel.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa „Tabelul țăranului” (materialul 3). Prima căsuță, 5 × 23, e modelul pe care tocmai l-ați făcut. Copiii completează pe rând: stânga jumătate, dreapta dublul, până la 1; taie rândurile pare; adună; fac aceeași înmulțire pe abac. Spune-le dinainte că nu se umplu mereu toate cele cinci rânduri: te oprești la 1. Cine termină fișa trece la exercițiile de la secțiunea 6.
 
@@ -179,6 +181,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Țăranii la târg.** Materiale: cartonașele de la materialul 4 (o pagină, 10 cartonașe, printată o singură dată și decupată), 5 foi A4 albe și 5 markere groase, câte una de copil. Cei cinci copii stau în rând, fiecare cu foaia și markerul lui; fiecare copil e un rând din tabel. Primul copil trage un cartonaș, scrie pe foaie cele două numere (stânga și dreapta) și le spune cu voce tare. Al doilea scrie jumătatea din stânga (fără rest) și dublul din dreapta, le spune, și tot așa. Pe toate cartonașele, la al cincilea copil în stânga ajunge exact 1. La semnalul tău, „Pară, jos!”, copiii cu număr par în stânga se așază. Cei rămași în picioare își citesc numerele din dreapta, iar toată grupa le adună. Tu verifici pe abac. La runda următoare, primul copil trece la coada rândului, așa că fiecare ajunge pe rând și primul, și ultimul.
 

@@ -93,6 +93,8 @@ Scrii 3x + 4y = 19 și 5x + 4y = 29. „Ce e la fel în cele două ecuații?” 
 **Momentul 4. Coeficienții schimbați (7 minute).**
 Scrii 5x + 3y = 29 și 3x + 5y = 27. „Ce observați la numerele din fața literelor?” Sunt aceleași, schimbate. „Adunați-le.” 8x + 8y = 56. „Ce putem face cu toate aceste 8?” Împărțim: x + y = 7. „Acum scădeți-le.” 2x − 2y = 2, deci x − y = 1. „Ați mai văzut perechea asta azi?” E drumul 1: x = 4, y = 3. Verificare: 20 + 9 = 29 și 12 + 15 = 27.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Exercițiile ușoare, apoi cele medii de la secțiunea 6. Fiecare răspuns se verifică în ambele ecuații, din cap sau pe abacul mental. Oralele le folosești între exerciții, cu toată grupa. Copiii fără numere negative scad mereu ecuația cu numărul liber mai mic din cea cu numărul mai mare (secțiunea 2, drumul 4).
 
@@ -213,6 +215,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Numerele ascunse.** Materiale: câte o foaie sau tăbliță și un marker de copil. Un copil alege în gând două numere între 1 și 20 și spune doar suma și diferența lor: „Fac 23 împreună, iar unul e cu 7 mai mare.” Ceilalți patru scriu pe foaie cele două numere (15 și 8) și le ridică toți odată. Primul cu răspunsul corect alege următoarea pereche; dacă a mai ales o dată, dă rândul cuiva care n-a ales încă, ca să ajungă toți cinci. Nivelul doi, pentru ora a doua: cel care ascunde spune „de două ori primul plus de trei ori al doilea” și „de trei ori primul plus de două ori al doilea”. Pentru 7 și 4: 2 × 7 + 3 × 4 = 26 și 3 × 7 + 2 × 4 = 29. Grupa adună (55, deci suma e 11) și scade (diferența e 3). Cel care ascunde își scrie întâi calculul pe foaie, ca să nu greșească el.
 

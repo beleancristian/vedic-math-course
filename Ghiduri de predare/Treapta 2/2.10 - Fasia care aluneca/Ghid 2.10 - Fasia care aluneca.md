@@ -107,6 +107,8 @@ Pe masa din mijloc pui cartonașele 1, 2, 3, unul lângă altul, și sub primele
 **Momentul 3. Ce am, ori 10, plus (8 minute).**
 Scrii 124 × 13. Copiii găsesc bucățile: 1, 5, 10, 12. „Le lipim?” Dacă cineva spune 151012, bine că a spus. „Câte cifre poate avea trei cifre ori două cifre?” 4 sau 5. „Cum făceam la două cifre?” Ce am, ori 10, plus bucata nouă. Pe rând: 1; 1 × 10 + 5 = 15; 15 × 10 + 10 = 160; 160 × 10 + 12 = 1612. Un copil verifică pe abac: 1612. Apoi 476 × 58, cu voce tare, împreună: 20, 267, 2756, 27608. La final: „Cum faceți 36 × 214? Ce pun pe fâșie?” Numărul scurt, 36. Sus stă 214.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (10 minute).**
 Fișa „Fâșia care alunecă”: copilul scrie numărul scurt pe fâșie, o mută cu mâna și scrie în căsuțe numărul din minte după fiecare pas. Ultimul rând, 24 × 356, are numărul lung deja sus: copilul scrie 24 pe fâșie. Cine termină fișa trece la exercițiile de la secțiunea 6: ușor, apoi mediu. Înainte de fiecare exercițiu spune cu voce tare câte cifre poate avea rezultatul. La ușor, verificarea se face pe abac; de la mediu, cu suma cifrelor. Când un copil face ușoarele fără să mai mute fâșia cu mâna, îl lași la mediu fără fâșie.
 
@@ -206,6 +208,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Fâșia și patru pași (3 × 2, cinci copii).** Materiale: cartonașele cu cifre și fâșia mare (materialul 5), printate o singură dată pentru toată grupa. Pe masă pui numărul lung din cartonașe, unul lângă altul. Cartonașele numărului scurt stau pe fâșia mare, sub primele două cifre. Un copil e „mutătorul”: așază fâșia și o mută la momentul potrivit. Ceilalți patru fac câte un pas, pe rând, și spun cu voce tare bucata și numărul din minte („unu”; „patru, paisprezece”; „șapte, o sută patruzeci și șapte”; „șase, o mie patru sute șaptezeci și șase”). La sfârșit, mutătorul verifică cu suma cifrelor. La exercițiul următor, rolurile se rotesc cu un loc, ca fiecare copil să fie o dată mutător. Cele 20 de cartonașe au fiecare cifră de două ori, așa că ajung pentru toate exercițiile de mai jos.
 

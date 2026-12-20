@@ -66,7 +66,7 @@ Lângă 500: (500 + 3) × (500 + 3) = 250000 + 3000 + 9 = 253009. Stânga număr
 ## 3. Desfășurarea lecției
 
 **Momentul 1. Pornim de pe abac (6 minute).**
-„Cât e 5 × 5? Dar 50 × 50?” 2500. Scrii pe tablă 50² = 2500. „Faceți pe abac 51 × 51.” Aștepți să termine toți. Apoi 52 × 52. Scrii rezultatele unul sub altul: 50² = 2500; 51² = 2601; 52² = 2704. „Ce se întâmplă cu primele două cifre?” 25, 26, 27: cresc cu câte 1. „Dar cu ultimele două?” 00, 01, 04. „Ghiciți 53².” Lași copiii să încerce. Răspunsul pe care îl vrei: 2809. Un copil verifică pe abac: 53 × 53 = 2809.
+„Cât e 5 × 5? Dar 50 × 50?” 2500. Scrii pe tablă 50² = 2500. „Faceți pe abac 51 × 51.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Apoi 52 × 52. Scrii rezultatele unul sub altul: 50² = 2500; 51² = 2601; 52² = 2704. „Ce se întâmplă cu primele două cifre?” 25, 26, 27: cresc cu câte 1. „Dar cu ultimele două?” 00, 01, 04. „Ghiciți 53².” Lași copiii să încerce. Răspunsul pe care îl vrei: 2809. Un copil verifică pe abac: 53 × 53 = 2809.
 
 **Momentul 2. Scara de lângă 50 (7 minute).**
 Arăți materialul 1, „Pătratele de lângă 50”, cu coloana din stânga acoperită. „Uitați-vă la 54². De unde vine 29?” 25 + 4. „Și 16?” 4 × 4. „Verificați pe 58².” 25 + 8 = 33 și 8 × 8 = 64. Copiii spun regula. Abia acum descoperi coloana din stânga. „Ce se întâmplă sub 50?” 49² = 2401: stânga coboară, 25 − 1 = 24. „Ce au la fel 47² și 53²?” Aceeași dreaptă, 09. „Și stângile, 22 și 28?” Fac împreună 50. Arăți jumătatea de sus a materialului 2, cu 53² și 47² pe pași, și lipești materialul 1 pe perete.
@@ -79,6 +79,8 @@ Arăți materialul 3, „Pătratul tăiat”. „Pătratul mare are 50 pe 50. C�
 
 **Momentul 5. Lângă 500 și cu virgulă (5 minute).**
 „Cât e 500 la pătrat?” 5 × 5 = 25, cu patru zerouri: 250000. „Ce credeți că ține locul lui 25?” 250. „Și câte locuri are dreapta?” Trei. 503²: 250 + 3 = 253 și 009, rezultat 253009. Arăți ultimul rând din materialul 2. Pentru copiii din Y, încă un minut: „5,3 e 53 împărțit la 10. Deci 5,3² e 53² împărțit la 100.” 2809 ÷ 100 = 28,09. „E între 5 × 5 și 6 × 6?” Da, între 25 și 36.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 6. Exersăm (8 minute).**
 Întâi fișa copilului (materialul 4): la fiecare rând scrie cât de departe e, stânga, dreapta și rezultatul. Apoi exercițiile de la secțiunea 6, ușor și mediu, cât ajunge fiecare. Primele rezultate de la ușor se verifică pe tabelul de pe perete. Nivelul greu, cu virgulă, doar pentru copiii din Y care termină repede; cei din R și T care termină repede primesc varianta fără virgulă.
@@ -180,6 +182,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 **Răspunsuri:** 1) 1225 · 2) 3364 · 3) 4096 · 4) 2601 · 5) 1764 · 6) 4489 · 7) 3249 · 8) 2704 · 9) 1521 · 10) 2025
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Cine e pătratul meu?** Materiale: materialul 5, prima pagină, printată o dată și decupată: 18 cartonașe cu numerele de la 41 la 59, fără 50. Fiecare copil primește trei cartonașe. La 5 copii se împart 15, iar 3 rămân la tine. Tu citești un pătrat, de exemplu 2809. Copilul care are numărul potrivit (53) ridică cartonașul și spune cum l-a găsit: „28 e 25 plus 3, 09 e 3 ori 3”. Un punct pentru cartonaș ridicat corect, minus un punct pentru cartonaș ridicat greșit. Când citești pătratul unui număr rămas la tine, nimeni nu trebuie să ridice nimic: cine stă cuminte a înțeles. Drumul copilului e invers: din 28 află 3 peste 50, deci 53; din 22 ar afla 3 sub 50, deci 47. Mai citește și un pătrat cu stânga sub 25, ca să caute și sub 50.
 

@@ -98,6 +98,8 @@ Fiecare copil primește altă înmulțire: 23 × 23, 27 × 27, 37 × 37, 73 × 7
 **Momentul 5. Încă trei, împreună (5 minute).**
 Cu voce tare, toată grupa: √784 („partea din față e doar 7; începe cu 2; 22 sau 28; 2 × 3 = 6; 7 nu e mai mic, deci 28”), √4225 („se termină în 5: o singură variantă, 65”) și √676 („2 × 3 = 6, iar partea din față e tot 6; nu e mai mică, deci cifra mare, 26”). La fiecare, un copil verifică pe abac.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 6. Exersăm (8 minute).**
 Fișa copilului, exercițiul 3, rândurile 1-7. Fiecare rând se verifică pe abac: rădăcina înmulțită cu ea însăși. Rândul 8 (2738) e capcana: se termină în 8, deci nu e pătrat. Cine termină trece la exercițiile de la secțiunea 6: ușor, apoi mediu. Nivelul greu e cu tabelul pătratelor (materialul 4), pentru cine a terminat tot. Oralele le folosești între exerciții, cu toată grupa.
 
@@ -195,6 +197,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Ștafeta rădăcinii.** Pentru 5 copii. Materiale: cartonașele de la materialul 6, printate o singură dată și decupate (24 de cartonașe: 20 de pătrate și 4 intruși, pe a doua pagină); un abac; tabelul pătratelor (materialul 4). Pentru primele runde scoți intrușii din teanc.
 

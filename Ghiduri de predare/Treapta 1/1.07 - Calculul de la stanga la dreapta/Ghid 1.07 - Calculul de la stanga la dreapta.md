@@ -91,6 +91,8 @@ Abacul se pune deoparte. „Faceți la fel, dar în minte. Sutele?” 6. „Vin 
 **Momentul 4. Scăderea (7 minute).**
 „Pe abac, 813 − 345, de la stânga.” După sute: 5. După zeci: „Ce s-a întâmplat cu tija sutelor?” A scăzut: 4. „De ce?” Pe zeci aveam 1 și trebuia să scoatem 4. Am luat o bilă de la sute. „Deci la scădere, vecinul din dreapta poate cere 1.” Din cap, cu privirea înainte: „Sutele: 8 − 3 = 5. La zeci, sus e mai mic decât jos?” Da. „Atunci?” 4. Zecile: 11 − 4 = 7; la unități sus e mai mic, deci 6. Unitățile: 13 − 5 = 8. Rezultatul: 468. Arăți materialul 4. Verificarea o face un copil, prin adunare: 468 + 345 = 813. Dacă ora e prea plină, momentul acesta deschide ora următoare.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Fișa „De la stânga la dreapta” (materialul 5), apoi exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. La ușor și la mediu copilul spune cu voce tare, înainte de fiecare cifră, ce vede la vecin („trece” sau „nu trece”). La adunare, verificarea se face pe abac sau cu suma cifrelor; la scădere, prin adunare. Oralele le folosești între exerciții sau la final, cu toată grupa, pe drumul „corectez din mers”.
 
@@ -186,6 +188,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Prima cifră câștigă.** Materiale: câte o tăbliță (sau o foaie A4 într-o folie) și un marker pentru fiecare dintre cei 5 copii. Scrii pe tablă o adunare de două numere de trei cifre. Copiii scriu doar prima cifră a rezultatului și ridică tăblița toți odată, la semnalul tău. Fiecare primă cifră corectă ia un punct. Cine a scris 8 în loc de 9 vede pe loc de ce trebuia să se uite la zeci. Apoi ceri a doua cifră, apoi a treia, tot cu tăblițele ridicate odată. După câteva runde treci la scăderi. Câștigă cine are cele mai multe puncte.
 

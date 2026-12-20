@@ -70,13 +70,15 @@ La numere mici, ca 90 − 43, regula ar merge (varianta cu 5000), dar e mai simp
 Începi cu ce știu. „3 și cât fac 10?” 7. „8 și cât fac 10?” 2. Mai faci două-trei. Apoi schimbi: „Acum vreau să facă 9. 3 și cât fac 9?” 6. „8 și cât fac 9?” 1. Întrebi: „Ce observați? Perechea lui 9 față de perechea lui 10?” Răspunsul pe care îl cauți: e cu unu mai mică. „Și 0? 0 și cât fac 9?” 9. Închei cu mingea: arunci mingea, spui o cifră, copilul răspunde cu perechea ei până la 9.
 
 **Momentul 2. Pornim de pe abac (8 minute).**
-„Puneți 100 pe abac. Scădeți 43.” Aștepți să termine toți. Rezultatul: 57. Scrii pe tablă 43 și dedesubt 57, cifră sub cifră. „Adunați cifrele de pe aceeași coloană. 4 și 5?” 9. „3 și 7?” 10. Apoi: „Puneți 1000. Scădeți 357.” Rezultatul: 643. Scrii 357 și dedesubt 643. „3 și 6? 5 și 4? 7 și 3?” 9, 9, 10. „Ce observați?” Lași copiii să spună regula: „Toate fac 9, ultima face 10.” Abia acum arăți materialul 1, „Pe abac: 1000 − 357 = 643”.
+„Puneți 100 pe abac. Scădeți 43.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Rezultatul: 57. Scrii pe tablă 43 și dedesubt 57, cifră sub cifră. „Adunați cifrele de pe aceeași coloană. 4 și 5?” 9. „3 și 7?” 10. Apoi: „Puneți 1000. Scădeți 357.” Rezultatul: 643. Scrii 357 și dedesubt 643. „3 și 6? 5 și 4? 7 și 3?” 9, 9, 10. „Ce observați?” Lași copiii să spună regula: „Toate fac 9, ultima face 10.” Abia acum arăți materialul 1, „Pe abac: 1000 − 357 = 643”.
 
 **Momentul 3. De ce ultima din 10 (5 minute).**
 Refaceți 1000 − 357 pe abac, încet, tijă cu tijă. La fiecare tijă întrebi: „De unde ai luat? Cui ai dat?” Copiii văd că fiecare tijă primește de la stânga și dă o bilă la dreapta. „Tija unităților cui îi dă?” Nimănui. Concluzia, spusă de un copil: „Fiecare tijă dă o bilă vecinei. Ultima nu mai are cui să dea, de aceea ea e din 10.” Dacă grupa e rapidă, adaugi și varianta cu 999: „Cât face 999 − 357? Trebuie să împrumuți?” Nu: 642. „Și dacă pun 1 înapoi?” 643.
 
 **Momentul 4. Regula pe tablă și zerourile (7 minute).**
 Arăți materialul 2, „Toate din 9 și ultimul din 10”. Faceți împreună 100 − 68 și 1000 − 482, de la stânga la dreapta, și verificați adunând: 32 + 68 = 100; 518 + 482 = 1000. Apoi scrii 1000 − 57 și îi lași să încerce singuri. Unii spun 43. „Verificați: 43 + 57?” Iese 100, nu 1000. „Câte zerouri are 1000? Câte cifre are 57?” Pui zeroul în față: 057, deci 943. Apoi 1000 − 350. Unii spun 660. „Verificați: 660 + 350?” Iese 1010, prea mult. „Ce facem cu zeroul de la final?” Rămâne zero. „Ultima” e ultima cifră care nu e zero. Rezultat 650. Arăți materialul 3, „Când apar zerouri”.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Împarți fișa copilului (materialul 5). Primele patru exerciții au cifrele deja scrise; la 5-8 copilul le scrie singur, cu zerourile la locul lor. Cine termină fișa trece la exercițiile de la secțiunea 6: ușor, apoi mediu. La fiecare exercițiu, adunarea de verificare, pe caiet sau pe abac. Oralele le folosești între exerciții, cu toată grupa.
@@ -175,6 +177,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Casierul fulger.** Materiale: materialul 6 (cartonașele cu sumele și bancnotele de joc). Un copil e casierul și ține bancnota de 100 lei. Ceilalți vin pe rând cu un cartonaș mov (43, 68, 25...): „Cumpăr ceva de 43 de lei și plătesc cu o sută.” Casierul trebuie să spună restul înainte ca tu să numeri până la trei. Rest corect: casierul rămâne casier. Rest greșit sau prea încet: cel care a plătit devine casier. Clientul verifică de fiecare dată, adunând. Varianta grea: casierul ține bancnota de 1000 lei, iar clienții vin cu cartonașele roz, de trei cifre.
 

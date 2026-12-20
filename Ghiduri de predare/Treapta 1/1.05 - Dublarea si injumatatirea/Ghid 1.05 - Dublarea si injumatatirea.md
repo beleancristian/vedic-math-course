@@ -76,7 +76,7 @@ Când prima cifră e impară, copilul are două drumuri. La 178: fie 100, 70 și
 Rapid, cu toată grupa: „Dublul lui 6? Al lui 7? Al lui 8? Al lui 9?” 12, 14, 16, 18. „Jumătatea lui 40? A lui 80? A lui 60?” 20, 40, 30. Apoi: „Jumătatea lui 70?” Unii se opresc. „70 e 60 și încă 10. Jumătatea lui 60? Jumătatea lui 10?” 30 și 5, deci 35. Faceți la fel 30, 50 și 90: 15, 25, 45. La final: „Jumătatea lui 300?” 150.
 
 **Momentul 2. Pornim de pe abac (7 minute).**
-„Puneți 342 pe abac. Adăugați încă o dată 342.” Aștepți să termine toți. „Ce număr aveți?” 684. „Ce s-a întâmplat pe fiecare tijă?” Răspunsul pe care îl cauți: fiecare cifră s-a dublat pe tija ei. Arăți materialul 1.
+„Puneți 342 pe abac. Adăugați încă o dată 342.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce număr aveți?” 684. „Ce s-a întâmplat pe fiecare tijă?” Răspunsul pe care îl cauți: fiecare cifră s-a dublat pe tija ei. Arăți materialul 1.
 „Acum puneți 68 și adăugați încă o dată 68.” 136. „Dacă dublăm fiecare cifră, ca la 342, ce iese?” Dublul lui 6 e 12, dublul lui 8 e 16. „Și dacă le scriem una lângă alta?” 1216. „Pe abac v-a ieșit 1216?” Nu, 136. „De ce?” Îi lași să caute. Răspunsul: 12 nu încape pe o tijă, deci 1 trece pe tija din stânga. Arăți materialul 2. Concluzia o spun copiii: „Bucățile se adună, nu se lipesc.”
 
 **Momentul 3. Dublez din cap, pe bucăți (7 minute).**
@@ -88,6 +88,8 @@ Apoi 178. „Aici 17 e impar. Cum tăiem?” Copiii încearcă. Unii iau 100, 70
 
 **Momentul 5. Liftul: ×4, ×8, ÷4, ÷8 (5 minute).**
 „4 e de câte ori 2?” De două ori. „Atunci 45 × 4?” Dublez de două ori. Copiii ridică un deget la fiecare dublare: 90, 180. „Și 8?” De trei ori 2. 17 × 8: 34, 68, 136, trei degete. La împărțire, invers: 96 ÷ 4 dă 48, apoi 24; 184 ÷ 8 dă 92, 46, 23. Arăți materialul 4, „Liftul dublurilor”. Întrebi: „17 × 8 e aproape de cât?” De 20 × 8, adică 160. „Deci 136 e credibil?” Da.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 6. Exersăm (7 minute).**
 Fișa „Dublez și înjumătățesc” (materialul 5), apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. La ușor și la mediu copilul spune bucățile cu voce tare înainte să scrie rezultatul. Fiecare jumătate o verifică dublând-o. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -182,6 +184,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Liftul dublurilor.** Materiale: o minge moale (merge și un ghem de hârtie). Cei cinci copii stau în cerc. Tu spui un număr de pornire: 3, 7 sau 12. Cine prinde mingea spune dublul și o aruncă mai departe: 3, 6, 12, 24, 48, 96, 192... Liftul urcă până la primul număr greșit sau până trece de 1000. Apoi liftul coboară: spui un număr bun de înjumătățit (384, 448 sau 736), iar mingea merge cu jumătățile până la un număr impar. De la 384 se ajunge la 3, de la 448 la 7, de la 736 la 23. Cine greșește nu iese din joc: spune din nou, cu ajutorul celorlalți, iar liftul pornește mai departe de acolo.
 

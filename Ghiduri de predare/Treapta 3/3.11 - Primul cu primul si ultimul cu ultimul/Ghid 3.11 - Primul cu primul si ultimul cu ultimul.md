@@ -73,7 +73,7 @@ Pe scurt, metoda citește înmulțirea în scris de la ambele capete.
 ## 3. Desfășurarea lecției
 
 **Momentul 1. Pornim de pe abac (6 minute).**
-Copiii din T și Y: „Faceți pe abac 4307 ÷ 73.” Copiii din R: „Faceți pe abac 73 × 59.” Aștepți să termine toți. Cei din T și Y spun câtul: 59, fără rest. Cei din R spun rezultatul: 4307. „Ce observați?” Au făcut aceeași socoteală, unii înainte, alții înapoi. Apoi, către cei din T: „Cifra 9 din cât când a apărut: la început sau la sfârșit?” La sfârșit, după toată munca. „Azi aflăm câtul fără să împărțim: prima cifră de la început, ultima de la sfârșit.”
+Copiii din T și Y: „Faceți pe abac 4307 ÷ 73.” Copiii din R: „Faceți pe abac 73 × 59.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Cei din T și Y spun câtul: 59, fără rest. Cei din R spun rezultatul: 4307. „Ce observați?” Au făcut aceeași socoteală, unii înainte, alții înapoi. Apoi, către cei din T: „Cifra 9 din cât când a apărut: la început sau la sfârșit?” La sfârșit, după toată munca. „Azi aflăm câtul fără să împărțim: prima cifră de la început, ultima de la sfârșit.”
 
 **Momentul 2. Ultimul cu ultimul (8 minute).**
 Scrii pe tablă 73 × 59 = 4307. „Voi, cei din R, ați făcut patru înmulțiri mici. Care au fost?” 7 × 5, 7 × 9, 3 × 5, 3 × 9. „Care dintre ele a pus ceva pe tija unităților?” Doar 3 × 9 = 27: 7 a rămas pe unități, 2 a trecut la zeci. Arăți materialul 1, „Pe abac: 73 × 59 = 4307”. Mai scrii două: 23 × 63 = 1449 și 47 × 73 = 3431. „Uitați-vă doar la ultimele cifre.” 3 × 3 = 9 și 1449 se termină în 9; 7 × 3 = 21 și 3431 se termină în 1. Copiii spun regula: „Ultima cifră vine doar din ultimele cifre.”
@@ -85,6 +85,8 @@ Apoi înapoi la 4307 ÷ 73. „Acoperiți cu degetul ultimele două cifre. Ce r�
 
 **Momentul 4. Lipim și verificăm (5 minute).**
 „Zecile 5, unitățile 9. Câtul?” 59. „Cum știm că e bine?” Cei din R au deja 4307 pe abac. Arăți și verificarea cu suma cifrelor: 73 dă 1, 59 dă 5, 1 × 5 = 5; 4307 dă 5. Arăți materialul 3, „4307 ÷ 73 se împarte exact”. Apoi faceți împreună, cu voce tare, 1449 ÷ 23: „primul: 14 la 2, șapte; 23 ori 7 face 161, trece de 144; șase. Ultimul: 3 ori trei, nouă. Șaizeci și trei.” Un copil din T face aceeași împărțire pe abac în același timp. Cine termină primul?
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Întâi nivelul mediu de la secțiunea 6, ca joc la tablă, cu toată grupa: scrii împărțirea, copiii strigă doar ultima cifră. Apoi fișa copilului (materialul 5), rândurile 1-6. Fiecare rând se verifică: pe abac, prin înmulțire, sau cu suma cifrelor. Nivelul greu e pentru cine termină. Atenție la greu: exercițiile 3, 6 și 9 au împărțitor par și se fac după momentul 6, iar la exercițiul 3 (1416 ÷ 24) cifra zecilor se micșorează de două ori, de la 7 la 5.
@@ -184,6 +186,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Ultima cifră fulger.** Materiale: cartonașele de la materialul 6 (o pagină, 20 de cartonașe), printate o singură dată și decupate. Ajung pentru o grupă de 5 copii: un singur teanc, pe care îl ții tu. Primele 17 sunt împărțiri exacte, cu împărțitor terminat în 1, 3, 7 sau 9. Ultimul rând de pe pagină (cartonașele 18, 19 și 20) are capcanele; după decupare, fă-le un punct cu creionul pe spate și scoate-le din teanc pentru primele runde.
 

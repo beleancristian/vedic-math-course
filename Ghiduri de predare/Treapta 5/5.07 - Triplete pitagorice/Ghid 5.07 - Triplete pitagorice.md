@@ -109,6 +109,8 @@ Scrii (6, 8, 10). „E triplet?” Da: 36 + 64 = 100. „Seamănă cu cineva?”
 **Momentul 5. Fabrica de triplete (10 minute).**
 Arăți materialul 2. „Alegem două numere: m = 2 și n = 1. Primul număr: 2 × 2 − 1 × 1. Al doilea: 2 × 2 × 1. Al treilea: 2 × 2 + 1 × 1.” Copiii calculează: 3, 4, 5. „Pe cine am fabricat?” Apoi m = 3 și n = 2, tot împreună: 9 − 4 = 5; 2 × 3 × 2 = 12; 9 + 4 = 13. Apoi jocul „Fabrica de triplete” (secțiunea 7), cu partea C din fișă, cât ține timpul.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 6. Exersăm (dacă mai e timp).**
 Exercițiile de la secțiunea 6: ușor, apoi mediu. La ușor, fiecare răspuns se face cu tabelul pătratelor. La mediu, copilul spune familia și de câte ori: „(7, 24, 25) de trei ori.” Oralele le folosești între exerciții, cu toată grupa. Ce nu se face rămâne pentru ora următoare.
 
@@ -202,6 +204,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Fabrica de triplete.** Pentru 5 copii. Materiale: două zaruri (o pereche care circulă ajunge; dacă aveți, câte două de copil), partea C din fișa copilului, tabelul pătratelor, tabla.
 

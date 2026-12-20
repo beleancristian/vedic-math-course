@@ -107,6 +107,8 @@ La final, restul: „4718 e cu 2 mai mult decât 4716. Ce rest rămâne la împ�
 **Momentul 4. Două reguli deodată: 6 și 12 (5 minute).**
 „6 e 2 × 3. Ca să se împartă la 6, ce trebuie să treacă un număr?” Și regula lui 2, și regula lui 3. Scrii 6118: e par, dar suma cifrelor dă 7. „Se împarte la 6?” Nu. Apoi: „12 e 2 × 6. Merge: la 2 și la 6?” Scrii 18: se împarte la 2, se împarte la 6. „Se împarte 18 la 12?” Copiii numără: 12, 24; 18 e între ele. Nu. „Deci perechea 2 și 6 ne-a păcălit. 12 e și 4 × 3.” 4056: 56 se împarte la 4, suma cifrelor dă 6, deci și la 3. Da.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Fișa „Se împarte sau nu?” (materialul 5), primul tabel, apoi exercițiile de la secțiunea 6: tot nivelul ușor și, de la mediu, doar cele cu 4, 6 și 12 (8 și 11 rămân pentru a doua oră). La primele exerciții, fiecare răspuns se verifică: un copil din T împarte pe abac. Oralele le folosești între exerciții.
 
@@ -227,6 +229,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Porțile.** Materiale: cartonașele porților (materialul 6), 10 cartonașe, printate o singură dată: 2, 3, 4, 5, 6, 8, 9, 10, 11, 12. Pentru 5 copii ajung câte cinci porți pe rundă. Fiecare copil e paznicul unei porți și ține cartonașul ei. Tu scrii pe tablă un număr. La „trei!”, fiecare paznic ridică cartonașul dacă numărul trece prin poarta lui, adică se împarte exact. Un punct pentru fiecare decizie corectă, și când ridici, și când nu ridici. După fiecare rundă, cartonașele se mută la vecinul din dreapta. Pe cartonaș scrie mic regula porții, ca ajutor.
 

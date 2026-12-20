@@ -77,6 +77,8 @@ Scurtătura merge doar când numărul are cel mult atâtea cifre câți de 9 are
 **Momentul 4. La 999 și zeroul din față (6 minute).**
 „763 × 999. Câte cifre stau în dreapta?” Trei, câți de 9 sunt. Stânga 762, dreapta 237: 762237. „Verificăm: 762 + 237?” 999. Apoi: „47 × 999.” Unii copii scriu 46 și 53. Întrebi: „Cât face 47 × 1000?” 47000. „Deci câte cifre are rezultatul?” Cinci. „4653 are patru. Unde lipsește ceva?” Ajung la ideea că 47 se scrie 047: stânga 46, dreapta 953, rezultat 46953. Ultimul: „98 × 99.” Dreapta e 2. „Câte cifre stau în dreapta?” Două, deci 02: 9702. Arăți materialul 4.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Cu unu mai puțin” (materialul 5). Prima căsuță e rezolvată, ca model. Copiii completează pe rând: stânga, dreapta, rezultatul. Primele două le verifică pe abac; de acolo încolo, cu „stânga plus dreapta fac 99”. Cine termină fișa trece la exercițiile de la secțiunea 6: întâi mediu (×99), apoi ușor (×9, ori 10 și scot o dată), apoi greu.
 
@@ -176,6 +178,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Ștafeta lui 99.** Fără materiale. Cinci copii în rând. Tu spui un număr de două cifre, de exemplu 64. Primul copil spune stânga (63), al doilea dreapta (36), al treilea tot rezultatul (6336), al patrulea verifică cu voce tare, stânga plus dreapta, și spune „bate” (fac 99) sau „nu bate”, iar al cincilea spune următorul număr. După fiecare număr, toți se mută cu un loc, ca fiecare să treacă prin toate rolurile. Numerele, cu rezultatele pentru tine: 64 × 99 = 6336; 83 × 99 = 8217; 71 × 99 = 7029; 45 × 99 = 4455; 98 × 99 = 9702; 36 × 99 = 3564; 27 × 99 = 2673. Mai încolo spui 999 în loc de 99, sau un număr scurt, ca să apară zeroul din față: 58 × 999 = 57942; 312 × 999 = 311688; 7 × 99 = 693.
 

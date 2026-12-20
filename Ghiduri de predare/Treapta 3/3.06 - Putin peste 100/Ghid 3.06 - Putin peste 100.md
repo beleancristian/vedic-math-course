@@ -118,6 +118,8 @@ Copiii fac singuri, doi câte doi, 1876 ÷ 112. La coloana restului ajung la 7 �
 **Momentul 5. Baza 1000 (3 minute).**
 Scrii 23456 ÷ 1002. „Câte zerouri are 1000?” Trei. „Atunci bara stă înaintea ultimelor trei cifre, iar surplusul se scrie cu trei cifre: 0 0 2̄.” Faceți împreună: câtul 23, restul 410. Aici urmărești un singur lucru: produsul are trei coloane, deci 2 × 002 se scrie 0, 0, 4̄.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 6. Exersăm (8 minute).**
 Fișa „Puțin peste 100” (materialul 3): primul exercițiu e modelul, rezolvat. Răspunsurile celorlalte: 2695 ÷ 111 dă 24 rest 31; 1357 ÷ 104 dă 13 rest 5; 2427 ÷ 105 dă 23 rest 12; 3456 ÷ 109 dă 31 rest 77 (brut 32 rest −32); 2472 ÷ 103 dă 24 rest 0. Cine termină trece la exercițiile de la secțiunea 6: ușor, apoi mediu. Fiecare copil verifică pe abac măcar un rezultat. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -217,6 +219,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 **Ca să verifici drumul copilului, nu doar rezultatul.** La mediu, câtul și restul brute, înainte de corectare: 2) 22 rest −28 · 4) 91 rest −55 · 6) 25 rest −76 · 8) 83 rest −13 · 10) 41 rest −7. La greu: 1) 91 rest 175 · 2) 399 rest 26 · 3) 84 rest 160 · 4) 192 rest 46 · 5) 197 rest −49 · 6) 118 rest 140 · 7) 252 rest 73 · 8) 465 rest −74 · 9) 36 rest 60 · 10) 769 rest −113. Unde restul brut e negativ, câtul scade cu 1; unde trece de divizor (1, 3, 6), câtul crește cu 1.
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Oglinda.** Materiale: cartonașele de la materialul 4 (10 cartonașe), abacele, foi. Pe fiecare cartonaș e un deîmpărțit și doi divizori în oglindă față de 100 (88 și 112, 95 și 105...). Cei cinci copii stau în rând. Primul face împărțirea la divizorul de sub 100, cu adunare; al doilea, la divizorul de peste 100, cu bare și scădere. Al treilea și al patrulea verifică pe abac câte un rezultat, prin înmulțire. Al cincilea spune dinainte care cât va fi mai mare și de ce, apoi verifică la amândoi că restul e mai mic decât divizorul. La fiecare cartonaș nou, copiii se mută cu un loc. După 5 cartonașe, fiecare copil a stat o dată pe fiecare loc; cartonașele 6-10 rămân pentru altă oră. Întrebarea de la sfârșit: „Care cât e mai mare și de ce?” Divizorul mai mic dă câtul mai mare.
 

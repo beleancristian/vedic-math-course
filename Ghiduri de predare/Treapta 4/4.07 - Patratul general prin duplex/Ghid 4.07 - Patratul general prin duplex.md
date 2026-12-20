@@ -93,6 +93,8 @@ Scrii pe tablă 34². „Cine știe ce înseamnă?” Dacă nu știe nimeni: „
 **Momentul 3. Pătratul cu trei duplexuri (8 minute).**
 Te întorci la 34² de pe tablă. „Câte duplexuri are un număr de două cifre?” Îi lași să ghicească, apoi le arăți: al lui 3, al lui 34, al lui 4. „Le luăm de la stânga, ca la Vertical și încrucișat. Ce am, ori 10, plus duplexul nou.” Pe rând, cu voce tare: „Duplexul lui 3?” 9. „În minte 9. Duplexul lui 34?” 24. „9 ori 10, plus 24?” 114. „Duplexul lui 4?” 16. „114 ori 10, plus 16?” 1156. „Ce ne-a dat abacul?” Tot 1156. Arăți materialul 2, „34²: numărul din minte crește”. Apoi unul cu cifre mari, făcut de copii, câte unul pe pas: 67² dă 36, apoi 444, apoi 4489. Un copil verifică cu suma cifrelor: 67 dă 13, adică 4; 4 × 4 = 16, adică 7; 4489 dă 25, adică 7.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (9 minute).**
 Împarți fișa „Pătratul prin duplex” (materialul 4). Copilul scrie în căsuțe numărul din minte după fiecare duplex și, sub căsuță, cifrele din care l-a făcut. Cine termină rândurile de două cifre trece la exercițiile de la secțiunea 6, ușor și mediu. Înainte de fiecare, estimarea cu voce tare („iese între 900 și 1600”); după, suma cifrelor. Când un copil ajunge la 43², 53² sau 59², îl întrebi: „Nu e cumva lângă 50? Fă-l și așa. Care a fost mai ușor?”
 
@@ -188,6 +190,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Fabrica de duplexuri.** Fără materiale, doar tabla. Cinci copii în linie la tablă, pentru un pătrat de trei cifre: fiecare are un singur duplex. Primul spune duplexul lui 2 și îl scrie; al doilea spune duplexul lui 21 și numărul nou din minte (44); al treilea, duplexul lui 213 și 453; și tot așa, până la al cincilea, care spune rezultatul. Cine greșește își reface pasul, iar restul liniei așteaptă. Grupa de probă are exact 5 copii: toată grupa lucrează la un pătrat. La pătratele de două cifre lucrează trei copii, iar ceilalți doi verifică: unul pe abac, celălalt cu suma cifrelor. Copiii se rotesc după fiecare pătrat, ca fiecare să prindă și duplexul din mijloc, cel mai greu.
 

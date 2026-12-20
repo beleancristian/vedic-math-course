@@ -70,13 +70,15 @@ Toate sunt, de fapt, ecuații obișnuite de gradul întâi, doar că deghizate. 
 „Eu am 9 cutii cu bomboane. Tu ai 7 cutii. În fiecare cutie e același număr de bomboane. Avem amândoi la fel de multe. Câte bomboane sunt într-o cutie?” Copiii încearcă: cu 1 bomboană, 9 și 7; cu 2, 18 și 14. Nu merge. Lași să se gândească până spune cineva: „Cutiile sunt goale!” Arăți materialul 1, „Nouă cutii cât șapte cutii”. Scrii 5(x − 4) = 3(x − 4). „Care e cutia aici?” x − 4. „Și cât trebuie să fie?” Zero. Deci x = 4. Un copil verifică: 5 × (4 − 4) = 0 și 3 × (4 − 4) = 0. Pentru copiii care știu negative: 9(x + 1) = 7(x + 1), cutia e x + 1, deci x = −1. La final: 8x + 5x = 6x + 4x. „Care e cutia?” Chiar x, deci x = 0.
 
 **Momentul 2. Încercăm numere (10 minute).**
-Împarți fișa „Ce e la fel?” (materialul 4). La exercițiul 1, copiii pun pe rând 0, 1, 2 și 3 în locul lui x și calculează fiecare parte, pe abac sau din cap. Aștepți să termine toți. „La ce x ies la fel?” La 0. „De ce tocmai la 0?” Când x e 0, rămân doar numerele: 7 × 9 și 3 × 21, și amândouă dau 63. „Ce se întâmplă cu diferența?” Crește cu 8 de fiecare dată. Abia acum arăți materialul 2, „Încercăm numere”. Regula o spun copiii: „Dacă numerele fără x dau același produs, x e 0.”
+Împarți fișa „Ce e la fel?” (materialul 4). La exercițiul 1, copiii pun pe rând 0, 1, 2 și 3 în locul lui x și calculează fiecare parte, pe abac sau din cap. Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „La ce x ies la fel?” La 0. „De ce tocmai la 0?” Când x e 0, rămân doar numerele: 7 × 9 și 3 × 21, și amândouă dau 63. „Ce se întâmplă cu diferența?” Crește cu 8 de fiecare dată. Abia acum arăți materialul 2, „Încercăm numere”. Regula o spun copiii: „Dacă numerele fără x dau același produs, x e 0.”
 
 **Momentul 3. Capcana (5 minute).**
 Scrii (x + 2)(x + 6) = (x + 6)(x + 2). „Produsele sunt 12 și 12. Deci x = 0?” Lași un copil să încerce x = 1: 3 × 7 = 21 și 7 × 3 = 21. Altul încearcă x = 5: 7 × 11 = 77 și 11 × 7 = 77. „Ce s-a întâmplat?” Merge orice x, pentru că sunt aceleași numere, doar schimbate. Întorci la materialul 2: diferența crește cu 8 pentru că sumele sunt diferite (16 și 24). Regula completă: produsele la fel, sumele diferite.
 
 **Momentul 4. Fișa, exercițiul 2 (8 minute).**
 Copiii încercuiesc ce e la fel, scriu x și verifică fiecare răspuns. Una dintre ecuații nu are tipar, iar fișa le spune asta dinainte. Răspunsurile sunt la secțiunea 8. Cine termină și știe negative face și g.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (7 minute).**
 Din secțiunea 6: nivelul ușor, apoi oralele cu toată grupa. Copiii care știu negative fac și exercițiile 3, 6 și 9 de la mediu (produsele cu semne). Copiii care nu știu negative fac de la ușor doar 2, 4, 5, 6, 7, 8 și 10, iar de la orale 1, 2 și 4. La fiecare răspuns, verificarea e obligatorie: x pus înapoi, fiecare parte calculată.
@@ -194,6 +196,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Vânătorul de tipare.** Materiale: cartonașele de la materialul 5, printate o dată și decupate. Paginile 1 și 2 (cartonașele 1-20) sunt pentru prima oră: 12 au tipar, 8 doar seamănă. Pagina 3 (cartonașele 21-30) e pentru a doua oră: 6 au tipar, 4 doar seamănă. Cartonașele stau cu fața în jos. Pe rând, fiecare copil trage unul și are zece secunde: spune „tipar!” și cât e x, sau „fără tipar”. Vecinul din dreapta verifică, punând x înapoi. Un punct pentru decizia corectă, încă unul pentru x corect. Cine găsește totuși x la un cartonaș fără tipar, încercând numere mici, primește un punct în plus (la 2, 5, 8, 11 și 13 merge x = 1). La 5 copii ajung: în prima oră câte 4 cartonașe de copil, în a doua câte 2. Cartonașele marcate „cu negative” (7, 15, 17) le scoți dacă joacă un copil care nu le-a făcut. Cartonașele „fără tipar” sunt partea cea mai importantă: acolo copilul învață să nu vadă ce nu e.
 

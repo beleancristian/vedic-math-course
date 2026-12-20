@@ -93,6 +93,8 @@ Scrii 23 × 14. „Cum ați făcut-o la Vertical și încrucișat?” 2, apoi 31
 **Momentul 4. A doua privire (5 minute).**
 Scrii 38 × 29. „Fiecare pe foaie, fără să vorbiți.” Unii vor scrie 1002. Nu spui încă cine are dreptate. Faceți împreună suma cifrelor: 38 dă 2, 29 dă 2, 2 × 2 = 4; 1002 dă 3. „Ceva nu e bine. Unde?” Bucățile: 6, 43, 72. „Ce vine din dreapta peste cruce?” 7: 43 + 7 = 50. „Și acum, din cruce peste stânga?” 5, nu 4. 6 + 5 = 11. Rezultatul: 1102, iar 1102 dă 4. Arăți materialul 3, „A doua privire”. Copiii spun regula cu cuvintele lor: „Dacă unitățile crucii și zecile din dreapta fac 10, mai trece 1.”
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Spune de la prima cifră” (materialul 4): copilul scrie bucățile, câte cifre are rezultatul, apoi rezultatul cifră cu cifră, de la stânga, fără radieră. Cine termină fișa face exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. La ușor, verificarea se face pe abac; de la mediu încolo, cu suma cifrelor. Oralele le spui cu toată grupa, între exerciții sau la final: copiii răspund cu voce tare, de la prima cifră.
 
@@ -188,6 +190,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Fără radieră.** Materiale: cartonașele de la materialul 5 (12 înmulțiri); câte o foaie albă și un marker de copil, fără radieră. Arăți un cartonaș timp de trei secunde, apoi îl întorci. Copiii scriu rezultatul cifră cu cifră, de la stânga; o cifră scrisă nu se mai taie. Rezultat corect, fără nicio cifră tăiată: două puncte. Rezultat corect, cu o cifră tăiată și rescrisă alături: un punct. La final, fiecare copil spune la ce exercițiu a tăiat și de ce. Aproape mereu răspunsul e „nu m-am uitat înainte”. Cartonașele merg în ordine: întâi cele cu o cifră (1-4), apoi cele la care ajunge o privire (5-8), apoi cele cu a doua privire (9-12).
 

@@ -103,6 +103,8 @@ Copiii care au făcut „Numerele cu bară” pot scrie dreapta 0̄8̄; e acela�
 **Momentul 3. Trucul (10 minute).**
 „Am un truc. Trageți un cartonaș din teanc și citiți-l cu voce tare. Eu vă spun al cui cub e.” Un copil trage din cartonașele pentru joc (materialul 6) și citește, de exemplu 12167. Tu spui „23” pe loc; copilul verifică pe lista poștașului. Mai faceți două. Scrii fiecare cub pe tablă, cu rădăcina lângă el. „Cum am făcut?” Întâi ultima cifră: „Comparați ultima cifră a cubului cu ultima cifră a rădăcinii. Uitați-vă la fișă, rândul 2.” Se potrivește cu tabelul. Apoi prima cifră: „Cât face 20³?” 8000. „Dar 30³?” 27000. „12167 e între ele. Deci rădăcina e...?” Douăzeci și ceva. „Tăiați ultimele trei cifre din 12167. Ce rămâne?” 12, între 8 și 27. Concluzia o spun copiii: „Tai trei cifre, văd ce cub încape, apoi mă uit la ultima cifră.” Arăți materialul 2. Un copil verifică pe abac: 23 × 23 = 529, apoi 529 × 23 = 12167.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm rădăcina (5 minute).**
 Rândul 3 al fișei, primul fiind modelul. Cine termină trece la exercițiile de rădăcină de la nivelul ușor și mediu (secțiunea 6).
 
@@ -204,6 +206,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Poștașul cuburilor.** Materiale: cartonașele de la materialul 6 (36 de cuburi de 4, 5 și 6 cifre), lista poștașului de pe ultima pagină și fișa fiecărui copil, cu tabelul cuburilor completat. La început tu ești poștașul: ții teancul cu fața în jos și lista. Întorci un cartonaș cu fața spre toți deodată. Primul copil care spune rădăcina corect ia cartonașul și devine poștaș: primește teancul și lista și întoarce următorul cartonaș. Poștașul nu răspunde la cartonașul pe care îl întoarce; el verifică pe listă. Dacă răspunsul e greșit, cartonașul se pune sub teanc. Câștigă cine strânge primul cinci cartonașe. Cu 5 copii, până la câștig se folosesc cel mult 21 de cartonașe (patru la fiecare, plus cinci la câștigător), deci cele 36 ajung, chiar și cu cele puse sub teanc.
 

@@ -73,7 +73,7 @@ Testul pe care îl învață copilul: „Înmulțesc sau împart cu un 1 urmat d
 ## 3. Desfășurarea lecției
 
 **Momentul 1. Pornim de pe abac (6 minute).**
-„Puneți 47 pe abac.” Aștepți să termine toți. „Cât face 47 × 10? Cei din R știu o regulă.” Adaug un zero: 470. „Ștergeți și puneți 470.” Apoi: „Uitați-vă la bilele lui 4 și ale lui 7. Unde erau înainte și unde sunt acum?” Răspunsul pe care îl cauți: sunt aceleași bile, o tijă mai la stânga. „Și ce e pe tija unităților?” Nimic, e goală. „Deci zeroul pe care îl scrieți e tija goală.” Apoi 47 × 100: copiii propun singuri două tije mai la stânga, 4700. Întrebi: „Și ori 1000?” Trei tije: 47000. La final arăți materialul 1.
+„Puneți 47 pe abac.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Cât face 47 × 10? Cei din R știu o regulă.” Adaug un zero: 470. „Ștergeți și puneți 470.” Apoi: „Uitați-vă la bilele lui 4 și ale lui 7. Unde erau înainte și unde sunt acum?” Răspunsul pe care îl cauți: sunt aceleași bile, o tijă mai la stânga. „Și ce e pe tija unităților?” Nimic, e goală. „Deci zeroul pe care îl scrieți e tija goală.” Apoi 47 × 100: copiii propun singuri două tije mai la stânga, 4700. Întrebi: „Și ori 1000?” Trei tije: 47000. La final arăți materialul 1.
 
 **Momentul 2. Drumul înapoi (7 minute).**
 „Puneți 4700. Împărțim la 10. Ce credeți că se întâmplă cu bilele?” Merg o tijă la dreapta: 470. „Unde s-a dus un zero?” A ieșit, n-a mai avut tijă. „Și dacă împărțim 4700 la 100?” Două tije la dreapta: 47. Acum capcana: „Puneți 4070. Împărțim la 10.” Copiii pun 407. „Zeroul din mijloc a ieșit?” Nu, a ieșit doar tija goală de la capăt. Pentru copiii din R, care n-au făcut împărțirea pe abac, spui simplu: „Împărțit la 10 e drumul înapoi. Ce ați mutat la stânga mutați acum la dreapta.”
@@ -81,6 +81,8 @@ Testul pe care îl învață copilul: „Înmulțesc sau împart cu un 1 urmat d
 **Momentul 3. Pe hârtie (7 minute).**
 Abacul se pune deoparte. Desenezi pe tablă cinci căsuțe, cu numele deasupra: zeci de mii, mii, sute, zeci, unități. „Pe hârtie nu avem tije. Avem căsuțe.” Un copil scrie 47 în ultimele două căsuțe, altul scrie dedesubt 47 × 100, cu cifrele mutate. „Câte zerouri are 100? Cu câte locuri s-au mutat cifrele?” Două și două. Regula o spun copiii: „Câte zerouri are, cu atâtea locuri mut.” Arăți materialul 2, partea din stânga. Apoi două capcane, pe tablă: 30 × 100 (3000: zeroul lui 30 rămâne și se mai adaugă două) și 63000 ÷ 1000 (63). Arăți partea din dreapta a materialului 2: 4070 ÷ 10 = 407, cu verificarea 407 × 10 = 4070.
 Încheiați cu o întrebare pe care o pui de acum înainte la fiecare exercițiu: „Înainte să calculați: iese mai mare sau mai mic?” Faceți oral: 58 × 100; 5800 ÷ 10; 9000 ÷ 100. Copiii arată întâi cu mâna direcția (stânga pentru mai mare, dreapta pentru mai mic), apoi spun rezultatul.
+
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (10 minute).**
 Fișa copilului (materialul 4), apoi exercițiile de la secțiunea 6: ușor și mediu. Oralele le folosești între exerciții sau la final, cu toată grupa. Cât timp ceilalți lucrează, stai 4 minute cu copiii din Y: le pui autocolantul de virgulă pe abac, între tija unităților și tija din dreapta ei, și le arăți materialul 3. Pun 4,7, apoi îl mută o tijă, apoi încă o tijă, și citesc: 47, apoi 470. Apoi fac nivelul greu. Copiii din R și T care termină repede primesc exercițiile de la secțiunea 5.
@@ -191,6 +193,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Scaunele cu locuri.** Materiale: materialul 5, printat o singură dată și decupat: etichetele pentru scaune (primele patru pagini) și 20 de cartonașe cu cifre (ultima pagină: șase de 0, cifrele de la 1 la 9 și încă o dată 2, 3, 5, 6, 8). Pui cinci scaune în rând, cu etichetele, de la stânga la dreapta: ZM (zeci de mii), M (mii), S (sute), Z (zeci), U (unități). Cartonașele stau pe masă, cu fața în sus.
 Tu spui un număr, de exemplu „47!”. Doi copii iau cartonașele 4 și 7 și se așază pe Z și pe U. Cine nu stă pe scaun citește numărul. „Ori 100!”: cei doi se ridică și se mută două scaune spre stânga, pe M și pe S. Pe scaunele goale din dreapta se așază copii cu 0. Grupa citește: „patru mii șapte sute”. „Împărțit la 10!”: toți se mută un scaun spre dreapta; zeroul de pe U nu mai are scaun și iese din rând. Grupa citește: „patru sute șaptezeci”. Cine greșește mutarea mai încearcă o dată, iar ceilalți îl ajută.

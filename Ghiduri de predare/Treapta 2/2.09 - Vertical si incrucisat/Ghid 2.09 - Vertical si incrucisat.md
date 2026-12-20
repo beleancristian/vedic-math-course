@@ -82,6 +82,8 @@ Scrii mare pe tablă 21 deasupra lui 13, cifră sub cifră. „Care cifre au dat
 **Momentul 3. Când bucata are două cifre (8 minute).**
 Scrii 23 × 14. Copiii găsesc bucățile: 2, 11, 12. „Le lipim?” Dacă cineva spune 21112, bine că a spus. „Câte cifre poate avea o înmulțire de două cifre cu două cifre? Cea mai mare e 99 × 99 = 9801.” Patru, deci nu se lipesc. „Pe abac ce faci când pe o tijă se strâng mai mult de 9?” Trece o bilă pe tija din stânga. „Din cap o facem noi.” Apoi pe rând: „Am 2 sute. Câte zeci înseamnă asta?” 20. „Plus 11 zeci din cruce?” 31. „Și 31 de zeci plus 12 unități?” 322. Scrii regula pe tablă: „ce am, ori 10, plus bucata nouă”. Arăți materialul 2, „Numărul din minte crește”. Un copil verifică pe abac: 322. Apoi le spui direcția, limpede: „Pornim din stânga, ca pe abac. Ții minte tot numărul, pentru că mai crește până la final.” Mai faceți unul împreună, cu voce tare, cu transport din dreapta: 15 × 12 dă 1, apoi 17, apoi 180.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa „Vertical și încrucișat” (materialul 3): copilul scrie în căsuțe numărul din minte după fiecare pas. Cine termină fișa trece la exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. Înainte de fiecare exercițiu, estimarea spusă cu voce tare („iese între 200 și 600”). La ușor, verificarea se face pe abac; de la mediu încolo, cu suma cifrelor.
 
@@ -176,6 +178,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Pe care o alegi?** Materiale: cartonașele de la materialul 4, câte un set de copil: A (Aproape de 100), U (Unitățile fac zece), V (Vertical și încrucișat). Scrii pe tablă o pereche de numere. La „trei, doi, unu, sus!”, copiii ridică toți odată cartonașul cu metoda aleasă, apoi calculează. Un punct pentru alegere, un punct pentru rezultatul corect. La perechile cu tipar, V e și el corect, pentru că merge mereu, dar primește doar punctul pentru rezultat. Discuția e partea cea mai valoroasă: „Ai ales V la 96 × 97 și ți-a ieșit. Cât a durat, față de colegul cu A?”
 

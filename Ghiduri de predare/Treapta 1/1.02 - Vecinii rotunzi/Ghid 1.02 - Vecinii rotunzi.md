@@ -79,6 +79,8 @@ Completarea folosește a doua scriere: 38 + 5 = 40 − 2 + 5 = 40 + 3 = 43. La 3
 **Momentul 4. Completarea la adunare (8 minute).**
 „Puneți 38 pe abac. Adăugați 5.” Pe abac au scos bila de 5 de pe unități și au pus o bilă pe zeci: 43. „Acum din cap. Cât îi lipsește lui 38 până la 40?” 2. „Din 5 dau 2. Câte rămân?” 3. „40 și 3?” 43. „Iese la fel ca pe abac?” Da. Scrii pe tablă: 38 + 5 = 40 + 3 = 43. Apoi 37 + 47: „Cine vrea să ajungă la 40? Cât îi trebuie?” 3. „De unde îi luăm?” Din 47, care rămâne 44. 40 + 44 = 84. Arăți materialul 3, „Întâi până la zecea rotundă”. Verificarea rapidă, cu ultima cifră: 7 + 7 = 14, deci rezultatul se termină în 4.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Fișa „Vecinii rotunzi” (materialul 5), apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. La ușor, copilul verifică din când în când pe abac. La întrebările „cât îi lipsește”, verificarea e adunarea: numărul plus ce a găsit trebuie să dea numărul rotund. Oralele le folosești între exerciții sau la final, cu toată grupa.
 
@@ -174,6 +176,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Magnetul.** Materiale: cartonașele de la materialul 6, printate o singură dată și decupate. Prima pagină are zecile rotunde (10, 20... 100) și sutele rotunde (100, 200... 1000); 100 apare de două ori, câte unul pentru fiecare rând. A doua pagină are 20 de numere de două cifre, a treia 20 de numere de trei cifre. Cu 5 copii ajung pentru patru ture la fiecare nivel.
 Pe jos sau pe o masă lungă așezi în rând zecile rotunde, de la 10 la 100, cu un pas între ele. Fiecare copil trage un cartonaș cu un număr de două cifre, fără să-l arate. La „Magnetul!”, fiecare merge și se așază lângă zecea care îl „trage” și spune propoziția: „37, cu 3 sub 40.” Cine are un număr terminat în 5 se așază fix între cele două zeci și spune „la mijloc, cu 5 de fiecare parte”. Tu verifici pe rând, apoi copiii schimbă cartonașele. Varianta grea: rândul cu sutele, de la 100 la 1000, și cartonașele cu trei cifre („368, cu 32 sub 400”).

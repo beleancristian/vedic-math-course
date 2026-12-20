@@ -100,6 +100,8 @@ Scrii pe tablă, fără nicio explicație:
 **Momentul 4. Consoanele lipite și versul lui pi (6 minute).**
 Scrii gya. „Aici sunt două consoane lipite, g și y. Contează ultima.” Deci gya e ca ya, adică 1. Apoi scrii versul: go-pī-bhā-gya-ma-dhu-vrā-ta. „E un vers vechi din India. Decodați-l, silabă cu silabă.” Copiii lucrează în perechi: 3, 1, 4, 1, 5, 9, 2, 6. Abia la final le spui: „Sunt primele cifre ale lui pi. Dacă măsori un cerc de jur împrejur, iese de puțin peste 3 ori cât e de lat. Pi spune exact de câte ori. Oamenii țineau minte cifrele astea cu un vers.” Copiii din Y, care știu virgula, pot scrie 3,1415926; pentru ceilalți ajunge „primele cifre ale lui pi”.
 
+_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+
 **Momentul 5. Exersăm (8 minute).**
 Fișa „Mesajul secret” (materialul 3), cu tabelul alături. Cine termină trece la exercițiile de la secțiunea 6: ușor, apoi mediu, apoi greu. La exercițiile cu adunări și scăderi, calculul se face pe abac. Oralele le folosești la final, cu toată grupa.
 
@@ -195,6 +197,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
+**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
+
 
 **Poștașul secret.** Materiale: tabelul codului pentru fiecare copil, 10 bilete (câte două de copil), creioane. Fiecare dintre cei 5 copii scrie pe un bilet un număr de trei cifre, codat cu silabe din tabel, și îl dă vecinului din dreapta. Vecinul îl decodează și îl spune cu voce tare; cel care l-a scris confirmă. Dacă nu iese, caută amândoi silaba care i-a încurcat. Runda a doua, pe al doilea bilet: fiecare scrie un număr care înseamnă ceva pentru el (anul nașterii, numărul casei, numărul de la tricou), iar grupa decodează și ghicește ce e.
 
