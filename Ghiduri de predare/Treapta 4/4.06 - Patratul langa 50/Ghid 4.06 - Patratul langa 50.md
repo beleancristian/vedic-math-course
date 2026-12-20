@@ -96,8 +96,8 @@ Scrii 72². „Merge regula?” Copiii încearcă: e cu 22 peste 50, deci 25 + 2
 ## 4. Cum le explici pe înțelesul lor
 
 - **Scara cu etaje.** „50² e etajul 25. Fiecare pas peste 50 te urcă un etaj, fiecare pas sub 50 te coboară unul. În dreapta scrii cât de departe ai mers, la pătrat.”
-- **Oglinda.** „47 și 53 stau la aceeași distanță de 50, unul de o parte, unul de alta. Au aceeași coadă, 09. Doar etajul e altul.”
-- **Buzunarul cu două locuri.** „Dreapta are un buzunar cu două locuri. 9 intră cu un zero în față, 09. 169 nu mai încape: 1 iese din buzunar și se duce în stânga.”
+- **Oglinda.** „47 și 53 stau la aceeași distanță de 50, unul de o parte, unul de alta. Au aceeași parte din dreapta, 09. Doar etajul e altul.”
+- **Dreapta are două locuri.** „Dreapta are două locuri. 9 intră cu un zero în față, 09. 169 nu mai încape: 1 iese din ea și se duce în stânga.”
 - **Pe abac.** „Cele două produse din mijloc, 5 ori 3 și 3 ori 5, fac 300. Asta e cu 3 sute mai mult decât 2500.” Copilul care se îndoiește verifică oricând pe abac.
 
 ## 5. Greșeli de urmărit și ce spui
