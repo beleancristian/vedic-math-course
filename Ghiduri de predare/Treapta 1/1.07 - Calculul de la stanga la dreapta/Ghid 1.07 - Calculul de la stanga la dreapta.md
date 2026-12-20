@@ -49,7 +49,7 @@ Regula: **„cifra coloanei, plus 1 dacă vecinul din dreapta trece peste zece�
 
 **Când vecinul dă fix 9.** 456 + 348: la zeci, 5 + 4 = 9, nu trece. Dar la unități 6 + 8 = 14 trece, iar zecile ajung la 10 și trec și ele. Deci sutele sunt 8, nu 7, și rezultatul e 804. Pe drumul „mă uit înainte”, când vecinul dă fix 9 te uiți încă o coloană mai departe. Pe drumul „corectez din mers” cazul se rezolvă singur: 7, apoi 79, apoi 79 × 10 + 14 = 804. În exercițiile din ghid cazul acesta nu apare; îl ții pentru copiii rapizi.
 
-**Scăderea, pe 813 − 345, cu privirea înainte.**
+**Scăderea, pe 813 − 345, cu privirea înainte (regula „mă uit înainte").**
 
 - Sutele: 8 − 3 = 5. Te uiți la zeci: sus e 1, jos e 4, sus e mai mic. Zecile vor lua 1 de la sute. Scrii 4.
 - Zecile: cu cel luat, 11 − 4 = 7. Te uiți la unități: sus e 3, jos e 5, sus e mai mic. Scrii 6.

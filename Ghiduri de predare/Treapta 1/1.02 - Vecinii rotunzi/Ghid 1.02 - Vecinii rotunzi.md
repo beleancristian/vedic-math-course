@@ -7,7 +7,7 @@ _Pentru cine predă. Tot ce îți trebuie pentru lecție e aici: ce predai, cum,
 | | |
 |---|---|
 | **Ce învață copiii** | Orice număr stă între doi vecini rotunzi. Copilul spune pe loc cu cât e peste cel de jos și cu cât e sub cel de sus, apoi alege vecinul mai apropiat. La adunare, merge întâi până la zecea rotundă și apoi adaugă restul: 38 + 5 = 40 + 3 = 43. |
-| **Ce trebuie să știe dinainte** | Zeci și unități pe abac (37 înseamnă 3 zeci și 7 unități). Bila de 5 (7 pe unități e bila de 5 și încă 2). Prietenii mari, adică perechile lui 10, spuse pe loc. Pentru sute și mii ajută regula „Toate din 9 și ultimul din 10”; dacă nu au făcut-o încă, merge și în doi pași, iar regula e scrisă mai jos, la Metoda. |
+| **Ce trebuie să știe dinainte** | Zeci și unități pe abac (37 înseamnă 3 zeci și 7 unități). Regina sau bila de 5 (7 pe unități e bila de 5 și încă 2). Prietenii mari, adică perechile lui 10, spuse pe loc. Pentru sute și mii ajută regula „Toate din 9 și ultimul din 10”; dacă nu au făcut-o încă, merge și în doi pași, iar regula e scrisă mai jos, la Metoda. |
 | **Pentru cine** | Copiii din R, T și Y. Pentru ei partea cu zecile e o încălzire: o fac repede, pe abac și din cap. Timpul se duce pe alegerea vecinului mai apropiat, pe sute și pe completarea la adunare. Lecția merge și la copiii mai mici, din S și M, doar cu zecile. |
 | **Cât durează** | Cam 40 de minute. Miile (nivelul greu) sunt pentru copiii care merg repede sau pentru ora următoare. Jocul se poate muta la începutul orei următoare. |
 | **Ce pregătești** | Abacul fiecăruia; fișa „Vecinii rotunzi”, câte una de copil; materialele 1-4 deschise pe ecranul mare sau printate; pentru joc, cartonașele decupate. Toate sunt la secțiunea 8. |

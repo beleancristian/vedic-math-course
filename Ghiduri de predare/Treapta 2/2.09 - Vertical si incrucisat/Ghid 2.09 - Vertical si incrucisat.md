@@ -41,7 +41,7 @@ Două idei:
 
 Regula de la fiecare pas: **„ce am, ori 10, plus bucata nouă”**. Numărul din minte crește: 2, apoi 31, apoi 322.
 
-**Fără transport (nivelul ușor).** 21 × 13: 2 × 1 = 2; 2 × 3 + 1 × 1 = 7; 1 × 3 = 3. Fiecare bucată are o singură cifră, deci se lipesc: 273. Regula dă același lucru: 2, apoi 27, apoi 273.
+**Fără transport (nimic nu trece peste ordin; nivelul ușor).** 21 × 13: 2 × 1 = 2; 2 × 3 + 1 × 1 = 7; 1 × 3 = 3. Fiecare bucată are o singură cifră, deci se lipesc: 273. Regula dă același lucru: 2, apoi 27, apoi 273.
 
 **Cu un transport (nivelul mediu).** Din dreapta, la 15 × 12: stânga 1; crucea 1 × 2 + 5 × 1 = 7, deci 17; dreapta 5 × 2 = 10, deci 17 × 10 + 10 = 180. Din mijloc, la 51 × 51: stânga 25; crucea 5 × 1 + 1 × 5 = 10, deci 25 × 10 + 10 = 260; dreapta 1 × 1 = 1, deci 2601.
 
