@@ -69,7 +69,7 @@ Aduni fiecare echipă. Dacă sumele sunt egale sau diferă cu 11 (sau cu 22), nu
 
 - **2, 5, 10:** 10 = 2 × 5, deci orice număr de zeci se împarte la 2, la 5 și la 10. Din 4736 rămâne de judecat doar 6.
 - **4 și 8:** 100 = 4 × 25, deci toate sutele se împart la 4 și contează doar ultimele două cifre. 1000 = 8 × 125, deci la 8 contează ultimele trei. Iar „ultima plus de două ori penultima”: 76 înseamnă 7 zeci și 6; fiecare zece e 8 + 2, iar partea de 8 se împarte oricum la 4. Rămâne de judecat 7 × 2 + 6 = 20.
-- **3 și 9:** fiecare zece e „9 și încă 1”, fiecare sută „99 și încă 1”. Dacă dai deoparte toți nouarii, rămâne exact suma cifrelor. De aceea suma cifrelor e restul la 9. Iar 9 = 3 × 3, deci ce se împarte la 9 se împarte și la 3; la 3 contează sumele 3, 6 și 9.
+- **3 și 9:** fiecare zece e „9 și încă 1”, fiecare sută „99 și încă 1”. Dacă dai deoparte toți de 9 (9, 99, 999...), rămâne exact suma cifrelor. De aceea suma cifrelor e restul la 9. Iar 9 = 3 × 3, deci ce se împarte la 9 se împarte și la 3; la 3 contează sumele 3, 6 și 9.
 - **6 și 12:** 6 = 2 × 3 și 12 = 4 × 3, cu perechi care nu au nimic în comun. 2 și 6 se suprapun: amândouă conțin un 2, de aceea 18 le păcălește.
 - **11:** 10 = 11 − 1, deci fiecare zece „lipsește cu 1” de la un multiplu de 11. 100 = 99 + 1 = 9 × 11 + 1, deci fiecare sută „trece cu 1”. 1000 = 1001 − 1 = 91 × 11 − 1, deci fiecare mie iar lipsește cu 1. De aici echipele: ce e în echipa unităților se adună, ce e în echipa zecilor se scade.
 - **De ce prinde restul la 11 cifrele inversate.** Două cifre vecine diferite, schimbate între ele, trec dintr-o echipă în cealaltă, deci restul la 11 se schimbă. Suma cifrelor nu ține cont de ordine, de aceea verificarea prin suma cifrelor nu vede inversarea.

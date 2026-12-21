@@ -53,7 +53,7 @@ La început copilul scrie pe margine patru cifre, cu numele lor: cât, împărț
 
 ### De ce merge
 
-Orice împărțire cu rest se scrie ca o înmulțire și o adunare: 4321 = 59 × 73 + 14. Cifra de control a unui număr e ce rămâne din el după ce scoți toți nouarii. 59 e 54 și încă 5, 73 e 72 și încă 1, 14 e 9 și încă 5 (54, 72 și 9 sunt din tabla lui 9). Când înmulțești și aduni, toate bucățile în care intră un 9 dau tot nouari și nu contează. Rămân 5 × 1 + 5 = 10, adică 1. Dacă deîmpărțitul are altă cifră de control, egalitatea nu poate fi adevărată. Copiilor nu le vorbești despre asta; ei știu de la verificarea înmulțirii că „ce faci cu numerele, faci și cu cifrele lor”.
+Orice împărțire cu rest se scrie ca o înmulțire și o adunare: 4321 = 59 × 73 + 14. Cifra de control a unui număr e ce rămâne din el după ce scoți toți de 9 (9, 99, 999...). 59 e 54 și încă 5, 73 e 72 și încă 1, 14 e 9 și încă 5 (54, 72 și 9 sunt din tabla lui 9). Când înmulțești și aduni, toate bucățile în care intră un 9 dau tot nouari și nu contează. Rămân 5 × 1 + 5 = 10, adică 1. Dacă deîmpărțitul are altă cifră de control, egalitatea nu poate fi adevărată. Copiilor nu le vorbești despre asta; ei știu de la verificarea înmulțirii că „ce faci cu numerele, faci și cu cifrele lor”.
 
 De unde vin scăpările. Verificarea se uită doar la egalitate, nu și la mărimea restului: 58 × 73 + 87 = 4321 e adevărat, doar că 87 nu poate fi rest la 73. De aici pasul 1. Când împărțitorul dă 9, câtul ori împărțitorul dă mereu 9, oricare ar fi câtul, deci verificarea vede doar restul: 256 × 9 + 6 = 2310 și 255 × 9 + 6 = 2301 dau amândouă cifra 6, deși doar al doilea e bun. Cifrele inversate scapă pentru că 59 și 95 au aceleași cifre, deci aceeași sumă.
 

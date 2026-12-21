@@ -40,7 +40,7 @@ Două idei, nu mai multe:
 
 ### De ce merge
 
-Fiecare zece e „9 și încă 1”, fiecare sută e „99 și încă 1”, fiecare mie e „999 și încă 1”. Așa că 4718 înseamnă patru de „999 și 1”, șapte de „99 și 1”, un „9 și 1” și 8. Dacă dai deoparte toate grupurile de 9, rămân exact 4 + 7 + 1 + 8. Suma cifrelor arată deci ce rămâne din număr după ce scoți toți nouarii din el. De aceea poți tăia un 9 sau un grup care face 9: e doar încă un 9 dat deoparte. Și de aceea 9, 18, 27 au suma 9: din ele nu rămâne nimic, iar noi scriem 9 în loc de 0. Copiilor nu le vorbești despre împărțire sau rest. Le arăți cercul și abacul.
+Fiecare zece e „9 și încă 1”, fiecare sută e „99 și încă 1”, fiecare mie e „999 și încă 1”. Așa că 4718 înseamnă patru de „999 și 1”, șapte de „99 și 1”, un „9 și 1” și 8. Dacă dai deoparte toate grupurile de 9, rămân exact 4 + 7 + 1 + 8. Suma cifrelor arată deci ce rămâne din număr după ce scoți toți de 9 (9, 99, 999...) din el. De aceea poți tăia un 9 sau un grup care face 9: e doar încă un 9 dat deoparte. Și de aceea 9, 18, 27 au suma 9: din ele nu rămâne nimic, iar noi scriem 9 în loc de 0. Copiilor nu le vorbești despre împărțire sau rest. Le arăți cercul și abacul.
 
 ### Legătura cu abacul
 
