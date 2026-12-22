@@ -28,7 +28,7 @@ Două idei, nu mai multe:
 
 **Cercul.** Un cerc cu zece puncte la distanțe egale. Sus e 10, apoi, în sensul acelor de ceasornic, 1, 2, 3, 4, 5 (jos), 6, 7, 8, 9. Perechile se unesc cu linii drepte: 1 cu 9, 2 cu 8, 3 cu 7, 4 cu 6. Toate liniile ies orizontale, una sub alta, pentru că perechile stau în oglindă față de linia care coboară de la 10 la 5. 5 stă singur jos: e perechea lui însuși.
 
-**Cercul crește.** Numărătoarea continuă pe aceleași raze (liniile care pleacă din centru spre cerc): 11 lângă 1, puțin mai departe de centru, 12 lângă 2 și așa mai departe. Pe o rază stau toate numerele care se termină cu aceeași cifră, iar zecile rotunde (10, 20, 30, 40) stau toate sus. Așa copilul vede că 37 e pe raza lui 7, deci până la zecea următoare îi lipsește tot 3.
+**Cercul crește.** Numărătoarea continuă pe aceleași raze: 11 lângă 1, puțin mai departe de centru, 12 lângă 2 și așa mai departe. Pe o rază stau toate numerele care se termină cu aceeași cifră, iar zecile rotunde (10, 20, 30, 40) stau toate sus. Așa copilul vede că 37 e pe raza lui 7, deci până la zecea următoare îi lipsește tot 3.
 
 **La ce folosește, pe rând:**
 
@@ -51,11 +51,9 @@ Fiecare număr de la 1 la 9 are o singură pereche până la 10. Pe cerc, perech
 23 + 41 + 35. Ultimele cifre sunt 3, 1 și 5: nicio pereche nu face 10, deci n-ai ce completa. Aduni direct, pe abac sau din cap. Copilul nu trebuie să forțeze perechi care nu există. Întrebarea pe care și-o pune: „Văd două ultime cifre care fac 10? Dacă nu, adun direct.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (5 minute).**
-„Puneți 37 pe abac. Adăugați 3.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce s-a întâmplat pe tija unităților?” Răspunsul pe care îl cauți: s-a golit. Mai faceți două: 48 + 2 și 61 + 9. Apoi: „Ce au în comun 7 cu 3, 8 cu 2 și 1 cu 9?” Copiii ajung singuri la „fac 10”. La final arăți materialul 3, „Pe abac, 37 + 3 = 40”.
+„Puneți 37 pe abac. Adăugați 3.” Aștepți să termine toți. „Ce s-a întâmplat pe tija unităților?” Răspunsul pe care îl cauți: s-a golit. Mai faceți două: 48 + 2 și 61 + 9. Apoi: „Ce au în comun 7 cu 3, 8 cu 2 și 1 cu 9?” Copiii ajung singuri la „fac 10”. La final arăți materialul 3, „Pe abac, 37 + 3 = 40”.
 
 **Momentul 2. Desenăm cercul (10 minute).**
 Împarți fișa „Cercul meu de zece” (materialul 4). „Sus e deja 10. Scrieți numerele de la 1 la 9 în jurul cercului, în sensul acelor de ceasornic.” Apoi: „Unește 1 cu prietenul lui, cel cu care face 10. Folosește o culoare.” La fel pentru 2, 3, 4, fiecare cu altă culoare. Nu le spui ce o să iasă. Întrebi: „Ce observați la linii?” Răspunsul: sunt drepte, culcate, una sub alta, ca treptele unei scări. „Și 5?” Nu are cu cine să se unească: e prieten cu el însuși. Abia acum arăți materialul 1, „Cercul celor zece puncte”, și copiii își compară desenul cu el.
@@ -65,8 +63,6 @@ Pe materialul 2, „Cercul care crește”, acoperi întâi numerele de peste 10
 
 **Momentul 4. Perechile la adunare (8 minute).**
 Scrii pe tablă: 6 + 7 + 4 + 3 + 5. „Cine vede două numere care fac 10?” 6 cu 4, 7 cu 3. Tai perechile pe tablă: 10 și încă 10 fac 20, plus 5 care a rămas: 25. Apoi 24 + 38 + 16 + 12. „Uitați-vă doar la ultimele cifre. Care fac 10?” 4 cu 6, 8 cu 2. 24 + 16 = 40; 38 + 12 = 50; 40 + 50 = 90. Tai fiecare număr folosit, ca să vadă că nu rămâne nimic netăiat. Un copil verifică pe abac, în ordine: tot 90.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. La ușor și mediu, fiecare răspuns se verifică pe abac: pui numărul, adaugi perechea, tija unităților trebuie să se golească. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -161,8 +157,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Perechi de 10 (joc de memorie).** Materiale: cartonașele de la materialul 5, primele două pagini (cifrele 1-9, câte patru din fiecare și opt de 5, ca să se poată face perechi). Cartonașele stau cu fața în jos. Pe rând, fiecare copil întoarce două. Dacă fac 10, le păstrează și mai întoarce o dată. Dacă nu, le întoarce la loc și vine rândul vecinului. Câștigă cine are cele mai multe perechi. Varianta grea, pentru copiii care termină repede: a treia pagină, cu numere de două cifre (37, 63, 48, 52...), iar perechea trebuie să facă 100.
 

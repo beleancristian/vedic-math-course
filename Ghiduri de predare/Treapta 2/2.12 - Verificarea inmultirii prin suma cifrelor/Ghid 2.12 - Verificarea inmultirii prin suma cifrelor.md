@@ -61,19 +61,15 @@ Cifrele inversate scapă pentru că 1216 și 1126 au aceleași cifre, deci aceea
 Nu te bazezi doar pe ea când contează sigur. 32 × 38 face 1216. Dacă cineva scrie 1126, sumele sunt 5 și 2, iar 5 × 2 = 10 dă 1; 1126 dă tot 1. Verificarea trece și rezultatul e greșit. Nici estimarea nu ajută aici (30 × 40 = 1200, ambele sunt aproape). Când trebuie să fii sigur, refaci calculul pe alt drum: pe abac dacă ai lucrat din cap, din cap dacă ai lucrat pe abac. Întrebarea pe care și-o pune copilul: „Nu se potrivește? Atunci caut greșeala. Se potrivește? Aproape sigur e bine.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (5 minute).**
-„Faceți pe abac 23 × 14.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 322. „De unde știți că e bine?” Răspunsul obișnuit: „Îl refac.” „Și dacă greșiți a doua oară la fel?” Apoi: „Nu ștergeți abacul. Atingeți fiecare tijă și adunați ce e pe ea.” 3 + 2 + 2 = 7. „Acum adunați cifrele lui 23. Dar ale lui 14?” 5 și 5. Scrii pe tablă, una lângă alta: 5, 5 și 7. La final arăți materialul 2, „Pe abac: 23 × 14 = 322”.
+„Faceți pe abac 23 × 14.” Aștepți să termine toți: 322. „De unde știți că e bine?” Răspunsul obișnuit: „Îl refac.” „Și dacă greșiți a doua oară la fel?” Apoi: „Nu ștergeți abacul. Atingeți fiecare tijă și adunați ce e pe ea.” 3 + 2 + 2 = 7. „Acum adunați cifrele lui 23. Dar ale lui 14?” 5 și 5. Scrii pe tablă, una lângă alta: 5, 5 și 7. La final arăți materialul 2, „Pe abac: 23 × 14 = 322”.
 
 **Momentul 2. Descoperim legătura (10 minute).**
 „Ce facem cu 5 și 5 ca să ajungem la 7?” Lași copiii să încerce. De obicei cineva adună: 5 + 5 = 10; 1 + 0 = 1. Nu e 7. Cineva încearcă înmulțirea: 5 × 5 = 25; 2 + 5 = 7. „O fi o întâmplare? Hai să mai încercăm.” Pe tablă: 12 × 13 = 156. 12 dă 3, 13 dă 4; 3 × 4 = 12, adică 3; 156 dă 1 + 5 + 6 = 12, adică 3. Apoi 21 × 32 = 672: 3 × 5 = 15, adică 6; 672 dă 15, adică 6. Faci pe tablă un tabel cu patru coloane: primul număr dă, al doilea dă, trebuie să dea, rezultatul dă. Regula o spun copiii: „Înmulțesc sumele, reduc și trebuie să iasă cât dă rezultatul.” Abia acum îi dai un nume: „Cifra asta o numim cifra de control.” Arăți materialul 1, „Verificarea prin suma cifrelor”.
 
 **Momentul 3. Prindem o greșeală (7 minute).**
-„Un copil a scris că 43 × 48 face 2024. Fără să refaceți înmulțirea: e bine?” 43 dă 7, 48 dă 3; 7 × 3 = 21, adică 3. 2024 dă 8. „3 și 8. Ce înseamnă?” Sigur e greșit. Corect e 2064, care dă 3. Apoi scurtătura: „97 × 94 face 9118. Ce putem tăia?” Nouarii (numerele scrise numai cu 9) din 97 și 94, apoi 9 și grupul 1 cu 8 din 9118. Rămân 7 × 4 = 28, adică 1, și 1. Se potrivește. Ultimul exemplu, pentru cifra 9: 38 × 45 = 1710. „Cât dă 45?” Se taie tot, deci 9, nu 0. 2 × 9 = 18, adică 9; 1710 dă 9.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+„Un copil a scris că 43 × 48 face 2024. Fără să refaceți înmulțirea: e bine?” 43 dă 7, 48 dă 3; 7 × 3 = 21, adică 3. 2024 dă 8. „3 și 8. Ce înseamnă?” Sigur e greșit. Corect e 2064, care dă 3. Apoi scurtătura: „97 × 94 face 9118. Ce putem tăia?” Nouarii din 97 și 94, apoi 9 și grupul 1 cu 8 din 9118. Rămân 7 × 4 = 28, adică 1, și 1. Se potrivește. Ultimul exemplu, pentru cifra 9: 38 × 45 = 1710. „Cât dă 45?” Se taie tot, deci 9, nu 0. 2 × 9 = 18, adică 9; 1710 dă 9.
 
 **Momentul 4. Exersăm (8 minute).**
 Exercițiile de la secțiunea 6, întâi ușor, apoi mediu. Fiecare copil scrie pe margine cele patru cifre, ca să vezi unde s-a încurcat. La exercițiile cu „nu”, un copil verifică pe abac și spune rezultatul corect. Nivelul greu e altfel: acolo verificarea iese la toate, iar copilul trebuie să refacă înmulțirea pe abac ca să afle dacă e bine. Îl dai doar celor care termină repede, sau după Detectiv.
@@ -169,8 +165,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Detectivul.** Materiale: „Fișa detectivului” (materialul 4), câte una de copil, și abacul fiecăruia. Dacă nu ai fișa, scrii pe tablă aceleași șase înmulțiri. Pe fișă sunt șase înmulțiri „rezolvate”; două sunt greșite: una are o cifră schimbată, cealaltă are două cifre vecine inversate. Copiii au două minute să găsească greșelile folosind doar suma cifrelor și completând tabelul. Nu le spui câte sunt greșite. De obicei o găsesc pe prima și declară restul bune. Apoi spui: „Mai e una.” Copiii o caută refăcând înmulțirile pe abac și așa află singuri ce nu prinde verificarea.
 

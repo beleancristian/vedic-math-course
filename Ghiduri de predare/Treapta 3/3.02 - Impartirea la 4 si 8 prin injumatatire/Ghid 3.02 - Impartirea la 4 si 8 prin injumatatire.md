@@ -70,14 +70,12 @@ La cât și rest: ce rămâne la a doua înjumătățire nu se adună simplu cu 
 Întrebarea pe care și-o pune copilul: „Împart la 4 sau la 8, iar numerele pe care le înjumătățesc sunt pare? Atunci înjumătățesc. Dacă nu, abacul.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Încălzirea: jumătăți (4 minute).**
 Rapid, cu toată grupa: „Jumătatea lui 48? A lui 86? A lui 70? A lui 90?” 24, 43, 35, 45. Apoi: „Jumătatea lui 17?” Unii spun 8 și ceva. „8 și rămâne 1.” Faceți la fel 13 și 19: 6 și rămâne 1; 9 și rămâne 1. La final: „Jumătatea lui 178?” 89. Dacă nu vine repede, amintește tăietura în bucăți pare: 160 și 18, adică 80 și 9.
 
 **Momentul 2. Pornim de pe abac (7 minute).**
-„Puneți 372 pe abac și împărțiți-l la 4, cum ați învățat.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Cât ați obținut?” 93. Copiii din R, care n-au împărțit încă pe abac, lucrează alături de un coleg din T și verifică la final pe abac: 93 × 4 = 372.
+„Puneți 372 pe abac și împărțiți-l la 4, cum ați învățat.” Aștepți să termine toți. „Cât ați obținut?” 93. Copiii din R, care n-au împărțit încă pe abac, lucrează alături de un coleg din T și verifică la final pe abac: 93 × 4 = 372.
 „Acum altfel. Împărțiți 372 la 2.” 186. „Și 186 la 2?” 93. „Ce observați?” Același rezultat ca la împărțirea la 4. „De ce?” Îi lași să caute. Răspunsul pe care îl cauți: pentru că 4 e 2 × 2; jumătate din jumătate e un sfert. „Și la 8?” De trei ori jumătate.
 
 **Momentul 3. Prima jumătate, de la stânga (6 minute).**
@@ -86,8 +84,6 @@ Abacul se pune deoparte. „Cum ați luat jumătatea lui 372 pe abac? Cu ce cifr
 **Momentul 4. Scara: ÷4 și ÷8 (7 minute).**
 „372 ÷ 4. Câte degete ridicăm?” Două. Copiii spun cu voce tare: „186, 93.” Arăți materialul 2, „Scara înjumătățirilor”, întâi partea stângă. „Uitați-vă: la fiecare treaptă înjumătățim și numărul, și pe 4. 372 ÷ 4 e cât 186 ÷ 2.” Povestea bomboanelor (secțiunea 4) ajută aici.
 Apoi 616 ÷ 8. „Câte degete?” Trei. 308, 154, 77. Arăți partea dreaptă a materialului. Înainte de verificare, estimarea: „616 e aproape de 640. Cât e 640 ÷ 8?” 80. „Deci 77 e credibil?” Da. Verificarea, dublând: 77, 154, 308, 616.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Fișa „Împart la 4 și la 8” (materialul 4), exercițiile 1-4, apoi exercițiile de la secțiunea 6, în ordine: ușor (÷4), apoi mediu (÷8), cât ajunge fiecare. La ușor fiecare rezultat se verifică pe abac; la mediu, prin dublare. Oralele le folosești între exerciții sau la final, cu toată grupa. La exercițiul 4 de pe fișă copiii dau de numere impare pe drum: lasă-i să spună singuri că nu iese exact.
@@ -186,8 +182,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Scara înjumătățirilor.** Fără materiale. Cei cinci copii stau în rând. Tu spui un număr de pornire, de exemplu 768. Primul copil spune jumătatea lui (384), al doilea jumătatea numărului spus de primul (192), apoi al treilea (96), al patrulea (48) și al cincilea (24). Apoi întrebi: „Cât e 768 ÷ 8?” Răspunde cel care a spus al treilea număr: 96. „Și 768 ÷ 4?” Cel de-al doilea: 192. Pentru copiii rapizi: „Și 768 ÷ 16?” Al patrulea: 48. Cine greșește trece la capătul rândului, iar scara pornește de la el cu un număr nou.
 

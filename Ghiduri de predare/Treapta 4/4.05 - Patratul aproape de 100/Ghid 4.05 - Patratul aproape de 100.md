@@ -72,8 +72,6 @@ La început se așază în două coloane, ca la „Aproape de 100”, cu număru
 67². Îi lipsesc 33 până la 100, iar 33 × 33 e mai greu decât exercițiul de la care ai pornit. Copilul îl face pe abac (67 × 67 = 4489); mai încolo va avea și o metodă pentru orice pătrat. Nici 75² nu e pentru bază: se termină în 5, deci cu „Pătratul numerelor terminate în 5” iese mai repede: 7 × 8 = 56, lipești 25, rezultat 5625. Întrebarea pe care și-o pune copilul: „Stă lângă 10, 100 sau 1000 și ce îi lipsește înmulțesc ușor din cap cu el însuși?” Ca reper pentru tine: ce lipsește să fie cel mult 19, după ce copiii și-au făcut pătratele de la 11 la 19.
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât îi lipsește lui 96 până la 100?” 4. „Lui 88?” 12. „Cât face 97 × 94, cu Aproape de 100?” 9118. Apoi: „Puneți pe abac 96 × 96.” Copiii lucrează cum știu. Tu scrii pe tablă 96 × 96 și, lângă, 96². „Cum se citește?” 96 la pătrat. Aștepți rezultatul de la toți: 9216. Îl scrii mare. „Azi îl facem din cap, cu ce știți deja.”
@@ -86,8 +84,6 @@ Te întorci la 97². „Cam cât trebuie să iasă? 97 e aproape de 100. Cât fa
 
 **Momentul 4. Peste 100 (4 minute).**
 „104². Cât îi lipsește până la 100?” Nimic, e peste. „Cu cât e peste?” Cu 4. „La Aproape de 100, peste 100 adunam în cruce. Aici?” 104 + 4 = 108; dreapta 4 × 4 = 16; rezultat 10816. „E corect să fie peste 10000?” Da, 104 e peste 100. Arăți materialul 3.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Pătratul aproape de 100” (materialul 6). Prima căsuță e rezolvată, ca model. Copiii completează pe rând: cât lipsește, stânga, dreapta, rezultatul. Ultimul rând e peste 100. Primele două le verifică pe abac; de acolo încolo, cu întrebarea „Are patru cifre?” (cinci, peste 100). Cine termină fișa trece la nivelul ușor, secțiunea 6.
@@ -187,8 +183,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Oglinda lui 100.** Materiale: o minge moale și „Oglinda lui 100” (materialul 7), printată o dată. Copiii stau în cerc. Tu spui un număr sub 100, de exemplu 97. Aruncă mingea unui copil; el spune pătratul (9409) și aruncă mingea mai departe. Cel care o prinde spune pătratul „oglinzii”, numărul la fel de departe de 100, dar deasupra: 103², adică 10609. Apoi spui alt număr. Cine greșește sau ezită mai mult de trei secunde iese din cerc o tură și devine arbitru: ține materialul 7 și verifică răspunsurile. După câteva ture întrebi: „Ce au la fel 9409 și 10609?” Ultimele două cifre, 09. „Și 94 cu 106?” Sunt la fel de departe de 100. Abia acum arăți materialul 7 pe ecran. Cu 5 copii: patru joacă, unul e arbitru, și arbitrul se schimbă la fiecare greșeală. Numerele le iei între 91 și 99, fără 90.
 

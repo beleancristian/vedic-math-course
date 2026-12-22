@@ -80,8 +80,6 @@ Fiecare sută conține un 88 și îi mai rămân 12. În 1102 sunt 11 sute și �
 1234 ÷ 67. Lui 67 îi lipsesc 33 și produsele cresc repede: 1 × 33 = 33, apoi 5 × 33 = 165, care nici nu mai încape pe două coloane. Restul iese 229 și trebuie corectat de trei ori până la 18 rest 28. Rezultatul e corect, dar pe abac iese mai repede și mai sigur (mai încolo copiii vor avea și „Împărțirea pe un rând”, bună pentru orice împărțitor). Nici împărțitorii puțin peste 100 (104, 112) nu sunt pentru metoda asta: au lecția lor, „Puțin peste 100”. Iar la 90 sau la alt număr terminat în 0 se împarte direct. Întrebarea pe care și-o pune copilul: „Împărțitorul e puțin sub 100 și ce îi lipsește se înmulțește ușor din cap?” Ca reper pentru tine: ce lipsește să fie cel mult 12.
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât îi lipsește lui 88 până la 100?” 12. „Lui 93?” 7. „Lui 97?” 3. Apoi: „Puneți pe abac 1102 ÷ 88.” Copiii din T și Y împart cum știu. Cei din R așteaptă rezultatul și îl verifică: 12 × 88 pe abac, plus 46. Scrii pe tablă 1102 ÷ 88 și rezultatul, 12 rest 46. „V-a luat ceva timp. Azi îl facem cu o înmulțire mică.”
@@ -91,8 +89,6 @@ Scrii 1102 ÷ 88 în așezarea în scris: 88 în stânga, cifrele 1 1 0 2 sus, b
 
 **Momentul 3. Produsul stă pe două coloane (5 minute).**
 „2131 ÷ 97, singuri.” Lipsesc 3. Unii copii scriu 6 sub a doua cifră și obțin câtul 27. Nu corectezi încă. Întrebi: „Cam cât trebuie să iasă? 97 e aproape de 100. Câte sute sunt în 2131?” 21. „Deci câtul e cam 21. Cine a obținut 27, unde a greșit?” Ajung la regula: produsul stă mereu pe două coloane, deci 6 se scrie 0 și 6, iar lui 97 îi lipsesc 03, nu 3. Rezultat 21 rest 94. Un copil verifică pe abac. Arăți materialul 2.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (8 minute).**
 Împarți fișa „Aproape de 100, la împărțire” (materialul 6). Prima căsuță e rezolvată, ca model; căsuțele goale arată unde se scrie fiecare produs. Primele două le verifică pe abac; de acolo încolo, cu estimarea („câte sute, atâta cât, cam”). Cine termină fișa trece la exercițiile de la nivelul ușor, secțiunea 6.
@@ -204,8 +200,6 @@ Ce găsești la fiecare nivel, ca să știi ce dai și când:
 - **Orale:** pe rând, cât îi lipsește unui număr până la 100 și împărțiri de trei cifre cu câtul de o cifră (câtul e prima cifră; restul, ultimele două plus prima cifră ori ce lipsește).
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Fabrica de împărțiri.** Materiale: tabla și un abac. Cei cinci copii stau în rând, ca la o bandă de lucru. Tu scrii exercițiul pe tablă, în așezarea în scris. Primul spune ce îi lipsește împărțitorului și îl scrie. Al doilea coboară prima cifră a câtului, spune primul produs și îl scrie pe două coloane. Al treilea adună coloana a doua și scrie al doilea produs. Al patrulea adună coloanele restului. Al cincilea face corectarea, dacă e nevoie, și verifică pe abac: câtul ori împărțitorul plus restul. Dacă un copil greșește, banda se oprește și cel de după el trebuie să găsească greșeala. La fiecare exercițiu nou, copiii se mută cu un loc; după cinci exerciții, fiecare a trecut pe la toate locurile. Exercițiile, cu drumul și răspunsul pentru tine:
 

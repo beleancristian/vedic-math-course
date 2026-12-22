@@ -64,11 +64,9 @@ Lângă 500: (500 + 3) × (500 + 3) = 250000 + 3000 + 9 = 253009. Stânga număr
 72²: e cu 22 peste 50. Regula merge (25 + 22 = 47; 22 × 22 = 484; 48 și 84, rezultat 5184), dar 22 × 22 e deja o înmulțire grea. Aici copilul înmulțește pe abac, iar mai încolo va avea o metodă pentru orice număr, „Pătratul general prin duplex”. Nici 97² nu e pentru 50: e lângă 100, deci „Pătratul aproape de 100” (97 − 3 = 94, apoi 09, rezultat 9409). La 45² și 55² merge și „Pătratul numerelor terminate în 5” (4 × 5 = 20, apoi 25, rezultat 2025); ambele drumuri sunt scurte. Întrebarea pe care și-o pune copilul: „E la cel mult 9 de 50? Atunci 25 plus sau minus. La 11-19 de 50, tot așa, cu transport. Mai departe, altă metodă.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
-„Cât e 5 × 5? Dar 50 × 50?” 2500. Scrii pe tablă 50² = 2500. „Faceți pe abac 51 × 51.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Apoi 52 × 52. Scrii rezultatele unul sub altul: 50² = 2500; 51² = 2601; 52² = 2704. „Ce se întâmplă cu primele două cifre?” 25, 26, 27: cresc cu câte 1. „Dar cu ultimele două?” 00, 01, 04. „Ghiciți 53².” Lași copiii să încerce. Răspunsul pe care îl vrei: 2809. Un copil verifică pe abac: 53 × 53 = 2809.
+„Cât e 5 × 5? Dar 50 × 50?” 2500. Scrii pe tablă 50² = 2500. „Faceți pe abac 51 × 51.” Aștepți să termine toți. Apoi 52 × 52. Scrii rezultatele unul sub altul: 50² = 2500; 51² = 2601; 52² = 2704. „Ce se întâmplă cu primele două cifre?” 25, 26, 27: cresc cu câte 1. „Dar cu ultimele două?” 00, 01, 04. „Ghiciți 53².” Lași copiii să încerce. Răspunsul pe care îl vrei: 2809. Un copil verifică pe abac: 53 × 53 = 2809.
 
 **Momentul 2. Scara de lângă 50 (7 minute).**
 Arăți materialul 1, „Pătratele de lângă 50”, cu coloana din stânga acoperită. „Uitați-vă la 54². De unde vine 29?” 25 + 4. „Și 16?” 4 × 4. „Verificați pe 58².” 25 + 8 = 33 și 8 × 8 = 64. Copiii spun regula. Abia acum descoperi coloana din stânga. „Ce se întâmplă sub 50?” 49² = 2401: stânga coboară, 25 − 1 = 24. „Ce au la fel 47² și 53²?” Aceeași dreaptă, 09. „Și stângile, 22 și 28?” Fac împreună 50. Arăți jumătatea de sus a materialului 2, cu 53² și 47² pe pași, și lipești materialul 1 pe perete.
@@ -82,8 +80,6 @@ Arăți materialul 3, „Pătratul tăiat”. „Pătratul mare are 50 pe 50. C�
 **Momentul 5. Lângă 500 și cu virgulă (5 minute).**
 „Cât e 500 la pătrat?” 5 × 5 = 25, cu patru zerouri: 250000. „Ce credeți că ține locul lui 25?” 250. „Și câte locuri are dreapta?” Trei. 503²: 250 + 3 = 253 și 009, rezultat 253009. Arăți ultimul rând din materialul 2. Pentru copiii din Y, încă un minut: „5,3 e 53 împărțit la 10. Deci 5,3² e 53² împărțit la 100.” 2809 ÷ 100 = 28,09. „E între 5 × 5 și 6 × 6?” Da, între 25 și 36.
 
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
-
 **Momentul 6. Exersăm (8 minute).**
 Întâi fișa copilului (materialul 4): la fiecare rând scrie cât de departe e, stânga, dreapta și rezultatul. Apoi exercițiile de la secțiunea 6, ușor și mediu, cât ajunge fiecare. Primele rezultate de la ușor se verifică pe tabelul de pe perete. Nivelul greu, cu virgulă, doar pentru copiii din Y care termină repede; cei din R și T care termină repede primesc varianta fără virgulă.
 
@@ -96,8 +92,8 @@ Scrii 72². „Merge regula?” Copiii încearcă: e cu 22 peste 50, deci 25 + 2
 ## 4. Cum le explici pe înțelesul lor
 
 - **Scara cu etaje.** „50² e etajul 25. Fiecare pas peste 50 te urcă un etaj, fiecare pas sub 50 te coboară unul. În dreapta scrii cât de departe ai mers, la pătrat.”
-- **Oglinda.** „47 și 53 stau la aceeași distanță de 50, unul de o parte, unul de alta. Au aceeași parte din dreapta, 09. Doar etajul e altul.”
-- **Dreapta are două locuri.** „Dreapta are două locuri. 9 intră cu un zero în față, 09. 169 nu mai încape: 1 iese din ea și se duce în stânga.”
+- **Oglinda.** „47 și 53 stau la aceeași distanță de 50, unul de o parte, unul de alta. Au aceeași coadă, 09. Doar etajul e altul.”
+- **Buzunarul cu două locuri.** „Dreapta are un buzunar cu două locuri. 9 intră cu un zero în față, 09. 169 nu mai încape: 1 iese din buzunar și se duce în stânga.”
 - **Pe abac.** „Cele două produse din mijloc, 5 ori 3 și 3 ori 5, fac 300. Asta e cu 3 sute mai mult decât 2500.” Copilul care se îndoiește verifică oricând pe abac.
 
 ## 5. Greșeli de urmărit și ce spui
@@ -184,8 +180,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 **Răspunsuri:** 1) 1225 · 2) 3364 · 3) 4096 · 4) 2601 · 5) 1764 · 6) 4489 · 7) 3249 · 8) 2704 · 9) 1521 · 10) 2025
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Cine e pătratul meu?** Materiale: materialul 5, prima pagină, printată o dată și decupată: 18 cartonașe cu numerele de la 41 la 59, fără 50. Fiecare copil primește trei cartonașe. La 5 copii se împart 15, iar 3 rămân la tine. Tu citești un pătrat, de exemplu 2809. Copilul care are numărul potrivit (53) ridică cartonașul și spune cum l-a găsit: „28 e 25 plus 3, 09 e 3 ori 3”. Un punct pentru cartonaș ridicat corect, minus un punct pentru cartonaș ridicat greșit. Când citești pătratul unui număr rămas la tine, nimeni nu trebuie să ridice nimic: cine stă cuminte a înțeles. Drumul copilului e invers: din 28 află 3 peste 50, deci 53; din 22 ar afla 3 sub 50, deci 47. Mai citește și un pătrat cu stânga sub 25, ca să caute și sub 50.
 

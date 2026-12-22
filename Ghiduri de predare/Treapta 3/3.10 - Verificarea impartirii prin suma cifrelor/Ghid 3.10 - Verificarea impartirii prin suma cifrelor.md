@@ -53,7 +53,7 @@ La început copilul scrie pe margine patru cifre, cu numele lor: cât, împărț
 
 ### De ce merge
 
-Orice împărțire cu rest se scrie ca o înmulțire și o adunare: 4321 = 59 × 73 + 14. Cifra de control a unui număr e ce rămâne din el după ce scoți toți de 9 (9, 99, 999...). 59 e 54 și încă 5, 73 e 72 și încă 1, 14 e 9 și încă 5 (54, 72 și 9 sunt din tabla lui 9). Când înmulțești și aduni, toate bucățile în care intră un 9 dau tot nouari și nu contează. Rămân 5 × 1 + 5 = 10, adică 1. Dacă deîmpărțitul are altă cifră de control, egalitatea nu poate fi adevărată. Copiilor nu le vorbești despre asta; ei știu de la verificarea înmulțirii că „ce faci cu numerele, faci și cu cifrele lor”.
+Orice împărțire cu rest se scrie ca o înmulțire și o adunare: 4321 = 59 × 73 + 14. Cifra de control a unui număr e ce rămâne din el după ce scoți toți nouarii. 59 e 54 și încă 5, 73 e 72 și încă 1, 14 e 9 și încă 5 (54, 72 și 9 sunt din tabla lui 9). Când înmulțești și aduni, toate bucățile în care intră un 9 dau tot nouari și nu contează. Rămân 5 × 1 + 5 = 10, adică 1. Dacă deîmpărțitul are altă cifră de control, egalitatea nu poate fi adevărată. Copiilor nu le vorbești despre asta; ei știu de la verificarea înmulțirii că „ce faci cu numerele, faci și cu cifrele lor”.
 
 De unde vin scăpările. Verificarea se uită doar la egalitate, nu și la mărimea restului: 58 × 73 + 87 = 4321 e adevărat, doar că 87 nu poate fi rest la 73. De aici pasul 1. Când împărțitorul dă 9, câtul ori împărțitorul dă mereu 9, oricare ar fi câtul, deci verificarea vede doar restul: 256 × 9 + 6 = 2310 și 255 × 9 + 6 = 2301 dau amândouă cifra 6, deși doar al doilea e bun. Cifrele inversate scapă pentru că 59 și 95 au aceleași cifre, deci aceeași sumă.
 
@@ -67,19 +67,15 @@ De unde vin scăpările. Verificarea se uită doar la egalitate, nu și la mări
 Nu te bazezi pe ea când împărțitorul dă 9. 2301 ÷ 9 face 256 rest 6? 256 dă 4; 4 × 9 = 36, adică 9; 9 + 6 = 15, adică 6; 2301 dă 6. Se potrivește, și totuși e greșit: corect e 255 rest 6, pentru că 255 × 9 + 6 = 2301. La 9, 18, 27, 36 și ceilalți din tabla lui 9 verificarea nu vede câtul, deci verifici prin înmulțire. Întrebările pe care și le pune copilul, în ordine: „Restul e mai mic decât împărțitorul? Cifrele se potrivesc? Împărțitorul nu dă 9? Dacă da la toate, am încredere.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de la ce știu (5 minute).**
-„Cât face 29 ÷ 4?” 7 rest 1. „De unde știți că e bine?” Răspunsul pe care îl cauți: 7 × 4 = 28, plus 1 fac 29. Scrii pe tablă: 29 = 7 × 4 + 1. Apoi: „Scrieți pe margine 3456. Acum împărțiți-l pe abac la 7.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 493 rest 5. „Verificați la fel ca la 29.” Un copil face pe abac 493 × 7 = 3451 și adaugă 5: 3456. „Cât a durat verificarea?” Aproape cât împărțirea. „La înmulțire aveam o verificare scurtă. Care era?” Cifra de control.
+„Cât face 29 ÷ 4?” 7 rest 1. „De unde știți că e bine?” Răspunsul pe care îl cauți: 7 × 4 = 28, plus 1 fac 29. Scrii pe tablă: 29 = 7 × 4 + 1. Apoi: „Scrieți pe margine 3456. Acum împărțiți-l pe abac la 7.” Aștepți să termine toți: 493 rest 5. „Verificați la fel ca la 29.” Un copil face pe abac 493 × 7 = 3451 și adaugă 5: 3456. „Cât a durat verificarea?” Aproape cât împărțirea. „La înmulțire aveam o verificare scurtă. Care era?” Cifra de control.
 
 **Momentul 2. Descoperim regula (10 minute).**
 „Hai s-o încercăm și aici. Cât dă 493? Dar 7?” 493 dă 7 (tai 9, rămân 4 și 3), iar 7 dă 7. „La înmulțire, ce făceam cu ele?” Le înmulțim: 7 × 7 = 49, adică 4. „Cât dă 3456?” 3 + 4 + 5 + 6 = 18, adică 9. „4 și 9. Nu se potrivesc. Dar împărțirea e bună, am verificat-o prin înmulțire. Ce am uitat?” Lași copiii să caute. Cineva se uită la 29 = 7 × 4 + 1 de pe tablă: restul. 5 dă 5; 4 + 5 = 9. Acum se potrivește. „O fi o întâmplare? Hai să mai încercăm una.” 4321 ÷ 73 face 59 rest 14: 59 dă 5, 73 dă 1, 14 dă 5; 5 × 1 + 5 = 10, adică 1; 4321 dă 1. Faci pe tablă un tabel cu coloanele cât, împărțitor, rest, trebuie să dea, deîmpărțitul dă. Regula o spun copiii: „Cât ori împărțitor, plus rest, și trebuie să iasă cât dă deîmpărțitul.” Abia acum arăți materialul 1, „Verificarea în șase pași”. La pasul 1 întrebi: „Restul poate fi mai mare decât împărțitorul?” Știu de pe abac că nu. „Bine. De ce îl punem primul, aflăm la joc.”
 
 **Momentul 3. Prindem o greșeală (6 minute).**
 „Un copil a scris că 4321 ÷ 73 face 69 rest 14. Fără să refaceți împărțirea: e bine?” 69 dă 6; 6 × 1 + 5 = 11, adică 2; 4321 dă 1. „2 și 1. Ce înseamnă?” Sigur e greșit. Apoi: „8765 ÷ 43 face 213 rest 36.” 213 dă 6, 43 dă 7; 6 × 7 = 42, adică 6. „Cât dă 36?” 9, se taie tot. „Atunci îl putem sări.” Rămâne 6, iar 8765 dă 26, adică 8. Greșit. Corect e 203 rest 36: 203 dă 5; 5 × 7 = 35, adică 8; 8765 dă 8. Ultimul exemplu, fără rest: 952 ÷ 7 face 136. „Ce adunăm acum?” Nimic: 1 × 7 = 7, iar 952 dă 7.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (8 minute).**
 Împarți „Tabelul verificărilor” (materialul 4). Exercițiile de la secțiunea 6, întâi ușor, apoi mediu. Copiii scriu fiecare împărțire în tabel și completează coloană cu coloană; începi mereu cu coloana „restul e mai mic?”. La exercițiile cu „nu”, un copil face împărțirea pe abac și spune rezultatul corect. Nivelul greu e altfel: acolo verificarea iese la toate și copilul trebuie să afle altfel dacă e bine. Îl dai doar celor care termină repede, sau după joc.
@@ -178,8 +174,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 **Cum se lucrează nivelul greu.** Copilul pune cele trei întrebări ale inspectorului, în ordine. Restul e prea mare la exercițiile 2, 5 și 8. La exercițiul 3 împărțitorul 27 dă 9, deci verificarea nu vede câtul; la fel la 6, care e bun, dar asta se află doar prin înmulțire. La exercițiul 10 câtul e mult prea mare: 28 × 1000 = 28000 și 28 × 2000 = 56000, deci câtul lui 45672 ÷ 28 trebuie să fie între 1000 și 2000, nu 6131. La celelalte, dacă totul e în regulă și copilul vrea să fie sigur, înmulțește pe abac.
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Ștampila inspectorului.** Materiale: cele zece cartonașe de la materialul 3 (prima pagină) și ștampilele (a doua pagină), printate o singură dată și decupate. Pentru 5 copii ajung exact: câte două cartonașe și câte patru ștampile de copil, două „APROBAT” și două „RESPINS”. Pe cartonașe sunt zece împărțiri „rezolvate”: cinci bune, trei cu o greșeală pe care verificarea o prinde și două cu o greșeală care îi scapă (un rest prea mare și un cât cu două cifre inversate). Fiecare copil are trei minute și voie doar la suma cifrelor. Scrie cu creionul în căsuțele de pe cartonaș cifra fiecărui număr și pune ștampila. Apoi fiecare își prezintă cartonașele, iar grupa votează. Nu le spui câte sunt greșite. De obicei cele două capcane ies aprobate. Atunci spui: „Două dintre cele aprobate sunt greșite.” Copiii le caută cu restul, cu numere rotunde și cu înmulțirea pe abac, și așa află singuri de ce restul se verifică primul. Dacă sunt mai puțini copii, cartonașele rămase le iei tu și le prezinți la final.
 

@@ -65,11 +65,9 @@ Două idei:
 7 × 3968. Bucățile dau 7 × 39 = 273 și 7 × 68 = 476, amândouă de trei cifre. Lipirea cere încă o adunare: 273 \| 476 devine 277 \| 76, adică 27776. Nu se câștigă nimic; aici e mai simplu cifră cu cifră, pe abac. Întrebarea pe care și-o pune copilul: „Bucățile mele se fac ușor din cap și fiecare iese cu două cifre, cel mult cu 1 în plus? Dacă da, tai. Dacă nu, merg cifră cu cifră.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (5 minute).**
-„Puneți 3456 pe abac.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Acoperiți cu mâna primele două tije. Ce număr vedeți pe ultimele două?” 56. „Acum acoperiți ultimele două. Ce vedeți pe primele două?” 34. „Dar 34 de ce? Ce tije sunt?” Miile și sutele. „Câte sute sunt în 3400?” Răspunsul pe care îl cauți: 34 de sute. Arăți materialul 1: „Am tăiat numărul în două bucăți. Fiecare bucată are două tije.”
+„Puneți 3456 pe abac.” Aștepți să termine toți. „Acoperiți cu mâna primele două tije. Ce număr vedeți pe ultimele două?” 56. „Acum acoperiți ultimele două. Ce vedeți pe primele două?” 34. „Dar 34 de ce? Ce tije sunt?” Miile și sutele. „Câte sute sunt în 3400?” Răspunsul pe care îl cauți: 34 de sute. Arăți materialul 1: „Am tăiat numărul în două bucăți. Fiecare bucată are două tije.”
 
 **Momentul 2. Prima tăietură (8 minute).**
 Scrii pe tablă 3456 + 2134, unul sub altul. „Cine face din cap 34 + 21?” 55. „Și 56 + 34?” 90. „Cum le punem la loc?” Lași copiii să propună. Ajung la 5590. Un copil verifică pe abac: tot 5590. Abia acum tragi pe tablă linia verticală, 34 \| 56 și 21 \| 34, și întrebi: „De ce merge?” Răspunsul: „34 de sute și 21 de sute fac 55 de sute.” Arăți materialul 2. Apoi, oral, cu toată grupa: 4718 + 2356. Stânga 70, dreapta 74, deci 7074. La final: „Și dacă un număr e mai scurt? 3456 + 213.” Copiii taie tot de la dreapta: 2 \| 13. Stânga 36, dreapta 69, deci 3669.
@@ -79,8 +77,6 @@ Scrii 3456 + 2164. Copiii calculează: stânga 55, dreapta 120. „Lipim? 55120?
 
 **Momentul 4. În dreapta stau mereu două cifre (5 minute).**
 Scrii 6381 − 2745. Copiii fac singuri: stânga 36, dreapta 36, deci 3636. Apoi 5698 − 2395. Stânga 33, dreapta 3. „Lipim: 333?” „5000 minus 2000 fac cam cât?” Cam 3000, deci patru cifre. „Unde s-a pierdut o cifră?” În dreapta: 3 trebuie scris 03. Rezultatul 3303. Apoi 3 × 4203: stânga 126, dreapta 9, scris 09, deci 12609. Arăți materialul 4. Copiii din R recunosc regula: pe abac, un produs de o cifră se pune tot pe două tije.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Fișa „Pe bucăți” (materialul 5), apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. Înainte de fiecare exercițiu, copilul spune câte cifre va avea rezultatul. La ușor și la mediu verifică din când în când pe abac. Oralele le folosești între exerciții sau la final, cu toată grupa. La orale se taie tot de la dreapta: 2 × 644 e 6 \| 44.
@@ -176,8 +172,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Foarfeca.** Materiale: o riglă, câte o tăbliță sau o foaie de copil, și exercițiile de mai jos. Scrii pe tablă un exercițiu. Un copil e foarfeca: vine cu rigla, o pune pe tablă acolo unde se taie și spune dinainte dacă trece ceva peste tăietură („trece” sau „nu trece”). Ceilalți patru își împart bucățile: doi calculează stânga, doi calculează dreapta, pe tăblițe. Apoi cele două perechi lipesc rezultatul cu voce tare. Dacă dreapta a trecut de 99, perechea din dreapta trebuie să le spună celor din stânga „mai primiți 1”. Un punct pentru grupă dacă rezultatul e corect. Foarfeca primește și ea un punct dacă a tăiat în același loc la ambele numere, două cifre de la dreapta, și a ghicit dacă trece ceva peste. Rolurile se schimbă la fiecare exercițiu, ca fiecare copil să fie foarfeca de două ori.
 

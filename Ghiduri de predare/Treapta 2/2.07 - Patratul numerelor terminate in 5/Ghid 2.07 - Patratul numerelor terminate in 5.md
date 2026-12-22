@@ -68,11 +68,9 @@ La virgulă e aceeași desfacere: 7,5 × 7,5 = 49 + 3,5 + 3,5 + 0,25 = 56,25.
 36²: nu se termină în 5. Dacă copilul aplică totuși regula, face 3 × 4 = 12, lipește 6 × 6 = 36 și scrie 1236; corect e 36 × 36 = 1296. 35 × 45: amândouă se termină în 5, dar nu e același număr. Regula ar da 1225; corect e 35 × 45 = 1575. Pentru acestea copilul înmulțește pe abac, cu cele patru produse. Întrebarea pe care și-o pune: „Se termină în 5? E înmulțit cu el însuși? Dacă răspund de două ori da, merge.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (8 minute).**
-Dacă în grupă sunt copii din R care nu știu semnul ², începi cu foaia cu pătrățele: „Desenați un pătrat cu 5 pătrățele pe o parte. Câte pătrățele are în total?” 25. „Asta e 5 la pătrat: 5 ori 5. Se scrie 5 cu un 2 mic sus.” Apoi: „Faceți pe abac 15 × 15.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. Apoi 25 × 25 și 45 × 45. Cine termină repede face și 55 × 55. Scrii rezultatele unul sub altul pe tablă: 225, 625, 2025, 3025. „Ce au la fel?” Se termină toate în 25. Acoperi 25 cu mâna. „Ce rămâne în față?” 2, 6, 20, 30. „La 25 × 25, ce stă în fața lui 5?” 2. „2 ori cât dă 6?” 3. „La 45, 4 ori cât dă 20?” 5. Copiii ajung singuri la „ce stă în față, ori următorul”. Dacă au făcut „Unitățile fac zece”, întrebi: „25 × 25 are tipar? În față aceeași cifră, unitățile fac 10?” Da, 5 + 5 = 10, și e așa la orice număr terminat în 5.
+Dacă în grupă sunt copii din R care nu știu semnul ², începi cu foaia cu pătrățele: „Desenați un pătrat cu 5 pătrățele pe o parte. Câte pătrățele are în total?” 25. „Asta e 5 la pătrat: 5 ori 5. Se scrie 5 cu un 2 mic sus.” Apoi: „Faceți pe abac 15 × 15.” Aștepți să termine toți. Apoi 25 × 25 și 45 × 45. Cine termină repede face și 55 × 55. Scrii rezultatele unul sub altul pe tablă: 225, 625, 2025, 3025. „Ce au la fel?” Se termină toate în 25. Acoperi 25 cu mâna. „Ce rămâne în față?” 2, 6, 20, 30. „La 25 × 25, ce stă în fața lui 5?” 2. „2 ori cât dă 6?” 3. „La 45, 4 ori cât dă 20?” 5. Copiii ajung singuri la „ce stă în față, ori următorul”. Dacă au făcut „Unitățile fac zece”, întrebi: „25 × 25 are tipar? În față aceeași cifră, unitățile fac 10?” Da, 5 + 5 = 10, și e așa la orice număr terminat în 5.
 
 **Momentul 2. Regula (6 minute).**
 Arăți materialul 1, „Pătratul numerelor terminate în 5”, cu jumătatea de jos acoperită. „Întâi verific: se termină în 5 și e înmulțit cu el însuși? Apoi stânga: ce stă în fața lui 5, ori următorul. Apoi lipesc 25.” Copiii încearcă pe caiet 35². Răspunsul: 3 × 4 = 12, deci 1225. Un copil verifică pe abac: 35 × 35 = 1225. Apoi 65², 85² și 95². Răspunsurile: 65² = 4225; 85² = 7225; 95² = 9025. La 95² întrebi: „9 ori următorul?” 9 × 10 = 90, deci 9025.
@@ -82,8 +80,6 @@ Arăți materialul 2, „Pătratele din 5 în 5”, și îl lipești pe perete. 
 
 **Momentul 4. Numere mai mari (5 minute).**
 Arăți jumătatea de jos a materialului 1: 115². „Ce stă în fața lui 5?” Mulți spun 1. „Uitați-vă bine: ce e înaintea lui 5, tot?” 11. „11 ori următorul?” 11 × 12 = 132. Rezultat 13225. „E cam cât trebuie? 100 ori 100?” 10000, deci are cel puțin cinci cifre. Apoi scrii 350². „Ce știm deja?” 35² = 1225. „350 e 35 cu un zero. În 350 × 350 sunt două zerouri.” Rezultat 122500. Estimarea: 300 × 300 = 90000, deci trece de 90000.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Întâi fișa copilului (materialul 4): la fiecare rând încercuiește DA sau NU; unde e DA, completează stânga și rezultatul. Jos are trei exerciții inverse și vecinii de la 10 la 30. Apoi exercițiile de la secțiunea 6, ușor și mediu, cât ajunge fiecare. Primele două din ușor se verifică pe tabelul de pe perete. Nivelul greu îl dai doar copilului care termină repede sau îl lași pentru ora următoare; virgula, doar copiilor din Y.
@@ -181,8 +177,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Bingo cu pătrate.** Materiale: materialul 5, printat o singură dată. Prima pagină are 10 bilete pentru runda 1, cu câte patru rezultate (225, 625, 1225, 2025, 3025, 4225, 5625, 7225, 9025), fiecare bilet altfel. A doua pagină are 10 bilete pentru runda 2, cu câte patru numere (15, 25, ..., 95). Paginile 3 și 4 sunt cartonașele de tras: 9 numere și 9 rezultate. Ajung pentru 5 copii, și rămân bilete pentru încă un joc. Mai ai nevoie de o pungă și de 20 de nasturi (sau bucățele de hârtie), câte 4 de copil.
 

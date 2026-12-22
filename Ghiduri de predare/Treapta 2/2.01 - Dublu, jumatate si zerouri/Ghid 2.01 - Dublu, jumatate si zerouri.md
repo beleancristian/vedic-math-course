@@ -66,8 +66,6 @@ Pentru 25 nu folosi exemplul cu monedele: la noi nu există monedă de 25 de ban
 7 × 8 îl știe din tablă, iar 12 × 4 îl face pe loc: trei dublări sau două ar fi un ocol. 43 × 6: 6 nu e în familie. Merge „ori 3, apoi dublu”, dar e mai simplu pe abac. Întrebarea pe care și-o pune copilul: „Înmulțesc cu 4, 8, 5, 25 sau 50? Și celălalt număr e mai mare decât ce știu din tablă? Dacă da la amândouă, dublez sau înjumătățesc.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Puneți pe abac 46 × 5.” Copiii lucrează cum știu. Aștepți rezultatul de la toți: 230. Îl scrii pe tablă. „Acum 46 × 10.” Răspund pe loc: 460, numărul se mută cu o tijă la stânga. Scrii 460 lângă 230. „Ce legătură vedeți între 460 și 230?” Îi lași să caute. Răspunsul pe care îl cauți: 230 e jumătate din 460. „De ce jumătate? Cât e 5 față de 10?” Jumătate din 10. Copiii au o bănuială: ori 5 înseamnă ori 10, apoi jumătate. O verifică: „38 × 5. Jumătate din voi pe abac, jumătate cu zero și jumătate.” Cei cu regula: 380, jumătate 190. Cei de pe abac: tot 190. Abia acum arăți materialul 1, „Pe abac, 46 × 10 și 46 × 5”.
@@ -80,8 +78,6 @@ Pentru 25 nu folosi exemplul cu monedele: la noi nu există monedă de 25 de ban
 
 **Momentul 4. 4 și 8 (5 minute).**
 „Până acum am înjumătățit. Acum invers. 4 e de câte ori 2?” De două ori: 2 × 2. „Atunci 35 × 4?” Dublu 70, dublu 140. „Și 8?” 2 × 2 × 2, trei dublări. 26 × 8: copiii ridică câte un deget la fiecare dublare: 52, 104, 208. Un copil verifică pe abac, cu înmulțirea obișnuită: 208. Arăți materialul 2, planșa cu toate cinci. Tabelul rămâne pe tablă.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Împarți fișa „Dublu, jumătate și zerouri” (materialul 3). Primul rând e rezolvat, ca model. Deasupra fiecărei căsuțe scrie mișcarea; căsuța cu marginea groasă e rezultatul. Primele două rânduri se verifică pe abac; de acolo încolo, cu estimarea și cu drumul invers. Cine termină fișa trece la exercițiile de la nivelul ușor și mediu, secțiunea 6. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -178,8 +174,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Lanțul dublărilor.** Materiale: o foaie și un creion. Copiii stau în cerc. Unul dintre ei e „cel care ascultă”: stă cu spatele la cerc, cu foaia în mână. Tu spui un număr și un înmulțitor, 4 sau 8: „37, ori 8!”. Cel care ascultă face calculul singur, din cap, și scrie rezultatul pe foaie, fără să-l arate. Ceilalți spun lanțul, pe rând, în cerc: primul spune dublul (74), al doilea dublul dublului (148), iar la ×8 al treilea încă o dublare (296). Apoi cel care ascultă își arată foaia. Dacă foaia și lanțul se potrivesc, toată grupa primește un punct. Dacă nu, verificați împreună, pe abac. Runda următoare pornește de la copilul care urmează în cerc, iar rolul de „cel care ascultă” se schimbă, ca fiecare copil să-l aibă o dată. Cu 5 copii: patru în cerc, unul ascultă. Numerele, cu răspunsurile pentru tine (×4, apoi ×8): 37 (148; 296), 26 (104; 208), 45 (180; 360), 19 (76; 152), 64 (256; 512), 38 (152; 304), 55 (220; 440), 73 (292; 584), 48 (192; 384), 29 (116; 232).
 

@@ -41,7 +41,7 @@ Două idei:
 
 Regula de la fiecare pas: **„ce am, ori 10, plus bucata nouă”**. Numărul din minte crește: 2, apoi 31, apoi 322.
 
-**Fără transport (nimic nu trece peste ordin; nivelul ușor).** 21 × 13: 2 × 1 = 2; 2 × 3 + 1 × 1 = 7; 1 × 3 = 3. Fiecare bucată are o singură cifră, deci se lipesc: 273. Regula dă același lucru: 2, apoi 27, apoi 273.
+**Fără transport (nivelul ușor).** 21 × 13: 2 × 1 = 2; 2 × 3 + 1 × 1 = 7; 1 × 3 = 3. Fiecare bucată are o singură cifră, deci se lipesc: 273. Regula dă același lucru: 2, apoi 27, apoi 273.
 
 **Cu un transport (nivelul mediu).** Din dreapta, la 15 × 12: stânga 1; crucea 1 × 2 + 5 × 1 = 7, deci 17; dreapta 5 × 2 = 10, deci 17 × 10 + 10 = 180. Din mijloc, la 51 × 51: stânga 25; crucea 5 × 1 + 1 × 5 = 10, deci 25 × 10 + 10 = 260; dreapta 1 × 1 = 1, deci 2601.
 
@@ -72,8 +72,6 @@ Vertical și încrucișat merge la orice două numere. „Când nu” înseamnă
 Întrebarea pe care și-o pune copilul, în ordinea asta: „Sunt amândouă aproape de 100? Au aceeași cifră în față și ultimele fac 10? Dacă nu, vertical și încrucișat.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Faceți 21 × 13 pe abac, cum știți. Spuneți cu voce tare fiecare înmulțire mică.” Tu scrii pe tablă, una sub alta, înmulțirile pe care le spun, în ordinea lor (de obicei 1 × 2, 1 × 1, 3 × 2, 3 × 1). Dacă ordinea lor e alta, o păstrezi pe a lor: contează doar pe ce tije ajunge fiecare produs. „Pe ce tije a ajuns fiecare?” Scrii lângă ele: sute, zeci, zeci, unități. „Care două au ajuns pe aceleași tije?” 1 × 1 și 3 × 2. „Dacă le adunăm dinainte, cât fac?” 7. „Deci câte bucăți avem, de fapt?” Trei: 2 sute, 7 zeci, 3 unități. Pe abac a ieșit 273.
@@ -83,8 +81,6 @@ Scrii mare pe tablă 21 deasupra lui 13, cifră sub cifră. „Care cifre au dat
 
 **Momentul 3. Când bucata are două cifre (8 minute).**
 Scrii 23 × 14. Copiii găsesc bucățile: 2, 11, 12. „Le lipim?” Dacă cineva spune 21112, bine că a spus. „Câte cifre poate avea o înmulțire de două cifre cu două cifre? Cea mai mare e 99 × 99 = 9801.” Patru, deci nu se lipesc. „Pe abac ce faci când pe o tijă se strâng mai mult de 9?” Trece o bilă pe tija din stânga. „Din cap o facem noi.” Apoi pe rând: „Am 2 sute. Câte zeci înseamnă asta?” 20. „Plus 11 zeci din cruce?” 31. „Și 31 de zeci plus 12 unități?” 322. Scrii regula pe tablă: „ce am, ori 10, plus bucata nouă”. Arăți materialul 2, „Numărul din minte crește”. Un copil verifică pe abac: 322. Apoi le spui direcția, limpede: „Pornim din stânga, ca pe abac. Ții minte tot numărul, pentru că mai crește până la final.” Mai faceți unul împreună, cu voce tare, cu transport din dreapta: 15 × 12 dă 1, apoi 17, apoi 180.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa „Vertical și încrucișat” (materialul 3): copilul scrie în căsuțe numărul din minte după fiecare pas. Cine termină fișa trece la exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. Înainte de fiecare exercițiu, estimarea spusă cu voce tare („iese între 200 și 600”). La ușor, verificarea se face pe abac; de la mediu încolo, cu suma cifrelor.
@@ -180,8 +176,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Pe care o alegi?** Materiale: cartonașele de la materialul 4, câte un set de copil: A (Aproape de 100), U (Unitățile fac zece), V (Vertical și încrucișat). Scrii pe tablă o pereche de numere. La „trei, doi, unu, sus!”, copiii ridică toți odată cartonașul cu metoda aleasă, apoi calculează. Un punct pentru alegere, un punct pentru rezultatul corect. La perechile cu tipar, V e și el corect, pentru că merge mereu, dar primește doar punctul pentru rezultat. Discuția e partea cea mai valoroasă: „Ai ales V la 96 × 97 și ți-a ieșit. Cât a durat, față de colegul cu A?”
 

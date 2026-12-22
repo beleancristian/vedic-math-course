@@ -41,7 +41,7 @@ Cu 26 × 11: 2; 2 + 6 = 8; 6. Rezultat 286.
 
 **Când felia din stânga e 9.** 95 × 11: bucățile 9, 14 și 5. 9 primește unu și devine 10. Rezultat 1045. În minte: 9; 9 × 10 + 14 = 104; 104 × 10 + 5 = 1045.
 
-**Numere de trei și patru cifre.** Aceeași regulă, cu toate perechile de vecini, de la stânga. 234 × 11: 2; 2 + 3 = 5; 3 + 4 = 7; 4. Rezultat 2574. Un număr de trei cifre are două perechi de vecini, deci două umpluturi. Cu transport (cifra care trece peste ordin, dintr-o coloană în alta), 387 × 11: bucățile 3, 11, 15 și 7; în minte 3, apoi 41, apoi 425, apoi 4257. Cu patru cifre, 4857 × 11: bucățile 4, 12, 13, 12 și 7; în minte 4, 52, 533, 5342, 53427.
+**Numere de trei și patru cifre.** Aceeași regulă, cu toate perechile de vecini, de la stânga. 234 × 11: 2; 2 + 3 = 5; 3 + 4 = 7; 4. Rezultat 2574. Un număr de trei cifre are două perechi de vecini, deci două umpluturi. Cu transport, 387 × 11: bucățile 3, 11, 15 și 7; în minte 3, apoi 41, apoi 425, apoi 4257. Cu patru cifre, 4857 × 11: bucățile 4, 12, 13, 12 și 7; în minte 4, 52, 533, 5342, 53427.
 
 **Lanțul.** 457 × 11: bucățile 4, 9, 12 și 7. 12 dă unu lui 9, care devine 10 și dă mai departe unu lui 4. Rezultat 5027. Cu numărul din minte nu e nevoie de nicio regulă nouă: 4; 4 × 10 + 9 = 49; 49 × 10 + 12 = 502; 502 × 10 + 7 = 5027.
 
@@ -80,8 +80,6 @@ Sutele vin doar din 430 (4). Unitățile vin doar din 43 (3). La zeci se întâl
 47 × 12. Tentația e să aplice sandvișul și să scrie 4, 11, 7, adică 517. Dar 517 e 47 × 11, nu 47 × 12. Corect: 47 × 12 = 470 + 94 = 564; se face pe abac sau cu metoda pentru 12-19 („Dublez și adaug vecinul”), care vine mai încolo. Nici 11 × 8 nu cere regula: e în tablă. Iar la numerele terminate în 0 (40 × 11 = 440) nu e nimic de adunat. Întrebarea pe care și-o pune copilul: „Celălalt număr e chiar 11 sau 111? Sau 22, 33, adică 11 dublat sau triplat? Dacă nu, nu e sandvișul.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Faceți pe abac 43 × 11, cum știți.” Aștepți rezultatul de la toți: 473. Îl scrii pe tablă. „Acum 26 × 11.” 286. Îl scrii sub primul. Nu spui nimic despre regulă.
@@ -91,8 +89,6 @@ Arăți tabla: 43 × 11 = 473; 26 × 11 = 286. „Uitați-vă la 43 și la 473. 
 
 **Momentul 3. Când umplutura trece de 9 (8 minute).**
 „68 × 11, cu sandvișul.” Bucățile ies 6, 14 și 8. Unii copii scriu 6148. Nu corectezi încă. Întrebi: „Cât face 68 × 10?” 680. „Și ori 11 e puțin mai mult. Câte cifre are rezultatul?” Trei. „6148 are patru. Ce facem cu 14?” Îi lași să propună. Dacă nu găsesc: „Pe abac ce faci când pe o tijă se strâng mai mult de 9 bile?” Trece una pe tija din stânga. „Atunci 1 din 14 trece în felia din stânga.” 6 devine 7, în umplutură rămâne 4: 748. Un copil verifică pe abac. Arăți materialul 3. Le arăți și drumul cu numărul din minte: 6; apoi 6 × 10 + 14 = 74; apoi 74 × 10 + 8 = 748. Apoi privirea înainte: „Înainte să spui prima cifră, uită-te: 6 + 8 trece de 9? Atunci începi direct cu 7.” Încă unul împreună, cu voce tare: 95 × 11. 9 + 5 trece de 9, deci 9 devine 10: 1045.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (8 minute).**
 Împarți fișa „Sandvișul lui 11” (materialul 5). Primul rând e modelul (43 × 11). Copiii completează feliile, umplutura și rezultatul. Primele patru rânduri sunt fără transport, ultimele patru cu transport; la ultimul, 98 × 11, felia 9 devine 10. Primele două rezultate le verifică pe abac; de acolo încolo, cu estimarea: „E puțin peste numărul ori 10?” Cine termină fișa trece la exercițiile ușoare, apoi la cele medii, de la secțiunea 6.
@@ -196,8 +192,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Ce se ascunde în 11?** Materiale: cartonașele de la materialul 6, decupate. Pagina 1 (cifrele mov) are 20 de cartonașe fără transport; pagina 2 (cifrele roz, cu „greu” scris în colț) are 20 de cartonașe cu transport, pentru varianta grea. Se printează o singură dată: cu 5 copii și câștigător la cinci cartonașe, 20 ajung. Se păstrează pentru orele următoare.
 

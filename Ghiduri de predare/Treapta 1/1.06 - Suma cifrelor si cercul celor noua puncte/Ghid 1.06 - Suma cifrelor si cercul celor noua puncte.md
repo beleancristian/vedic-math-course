@@ -34,13 +34,13 @@ Două idei, nu mai multe:
 
 **Cercul celor nouă puncte.** Un cerc cu nouă puncte la distanțe egale: sus e 9, apoi, în sensul acelor de ceasornic, 1, 2, 3, 4, 5, 6, 7, 8. Perechile lui 9 se unesc cu linii drepte, orizontale, una sub alta: 1 cu 8, 2 cu 7, 3 cu 6, 4 cu 5. 9 stă singur, sus.
 
-**Cercul crește.** Numărătoarea continuă pe aceleași raze (liniile care pleacă din centru), puțin mai departe de centru: 10 lângă 1, 11 lângă 2, 18 lângă 9, apoi 19 iar lângă 1. Pe aceeași rază stau toate numerele cu aceeași sumă a cifrelor: pe raza lui 5 stau 5, 14, 23, 32, 41. Sus stau 9, 18, 27, 36, 45. Fiecare pas mai departe pe o rază înseamnă +9.
+**Cercul crește.** Numărătoarea continuă pe aceleași raze, puțin mai departe de centru: 10 lângă 1, 11 lângă 2, 18 lângă 9, apoi 19 iar lângă 1. Pe aceeași rază stau toate numerele cu aceeași sumă a cifrelor: pe raza lui 5 stau 5, 14, 23, 32, 41. Sus stau 9, 18, 27, 36, 45. Fiecare pas mai departe pe o rază înseamnă +9.
 
 **Cifra lipsă (nivelul greu).** În 47_13 lipsește o cifră. Care, ca suma cifrelor să dea 9? Aduni ce ai: 4 + 7 + 1 + 3 = 15; 1 + 5 = 6. Până la 9 lipsesc 3, deci cifra e 3. Verificare: 4 + 7 + 3 + 1 + 3 = 18; 1 + 8 = 9. Dacă cifrele pe care le ai dau deja 9, cifra lipsă ar putea fi 0 sau 9; în exercițiile din ghid cazul acesta nu apare.
 
 ### De ce merge
 
-Fiecare zece e „9 și încă 1”, fiecare sută e „99 și încă 1”, fiecare mie e „999 și încă 1”. Așa că 4718 înseamnă patru de „999 și 1”, șapte de „99 și 1”, un „9 și 1” și 8. Dacă dai deoparte toate grupurile de 9, rămân exact 4 + 7 + 1 + 8. Suma cifrelor arată deci ce rămâne din număr după ce scoți toți de 9 (9, 99, 999...) din el. De aceea poți tăia un 9 sau un grup care face 9: e doar încă un 9 dat deoparte. Și de aceea 9, 18, 27 au suma 9: din ele nu rămâne nimic, iar noi scriem 9 în loc de 0. Copiilor nu le vorbești despre împărțire sau rest. Le arăți cercul și abacul.
+Fiecare zece e „9 și încă 1”, fiecare sută e „99 și încă 1”, fiecare mie e „999 și încă 1”. Așa că 4718 înseamnă patru de „999 și 1”, șapte de „99 și 1”, un „9 și 1” și 8. Dacă dai deoparte toate grupurile de 9, rămân exact 4 + 7 + 1 + 8. Suma cifrelor arată deci ce rămâne din număr după ce scoți toți nouarii din el. De aceea poți tăia un 9 sau un grup care face 9: e doar încă un 9 dat deoparte. Și de aceea 9, 18, 27 au suma 9: din ele nu rămâne nimic, iar noi scriem 9 în loc de 0. Copiilor nu le vorbești despre împărțire sau rest. Le arăți cercul și abacul.
 
 ### Legătura cu abacul
 
@@ -53,14 +53,12 @@ Fiecare zece e „9 și încă 1”, fiecare sută e „99 și încă 1”, fiec
 Suma cifrelor nu îți dă rezultatul unui calcul, doar îl verifică. Și nici verificarea nu prinde tot. 83 − 27 face 56. Dacă cineva scrie 65, cifrele sunt aceleași, doar întoarse, iar suma cifrelor e tot 2: verificarea trece, deși răspunsul e greșit. La fel o greșeală de exact 9: 56 și 47 au amândouă suma cifrelor 2. Ce reține copilul: „Dacă sumele nu se potrivesc, sigur am greșit. Dacă se potrivesc, probabil e bine.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Suma cifrelor pe abac (5 minute).**
 „Puneți 123 pe abac. Atingeți fiecare tijă și adunați cu voce tare ce e pe ea.” 1 + 2 + 3 = 6. „Asta e suma cifrelor lui 123.” Apoi 83: 8 + 3 = 11. „Au ieșit două cifre. Ce facem?” Lași copiii să propună; ajung la „le mai adunăm o dată”: 1 + 1 = 2. Regula o spun ei: „Adun până rămâne o singură cifră.” Încă una, pe patru tije: 4718. 4 + 7 + 1 + 8 = 20; 2 + 0 = 2.
 
 **Momentul 2. Ce face 9 (6 minute).**
-„Puneți 23. Suma cifrelor?” 5. „Adăugați 9.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 32. „Suma cifrelor acum?” 5. „Încă 9.” 41, tot 5. „Încă 9.” 50, tot 5. „Ce observați?” Suma rămâne 5. „De ce? Uitați-vă ce ați făcut cu bilele când ați pus 9.” Răspunsul pe care îl cauți: am scos o bilă de pe unități și am pus una pe zeci. „Una iese, una intră.” Abia acum arăți materialul 3, „Pe abac, 23 plus 9”. Concluzia o spun copiii: „9 nu schimbă suma cifrelor.”
+„Puneți 23. Suma cifrelor?” 5. „Adăugați 9.” Aștepți să termine toți: 32. „Suma cifrelor acum?” 5. „Încă 9.” 41, tot 5. „Încă 9.” 50, tot 5. „Ce observați?” Suma rămâne 5. „De ce? Uitați-vă ce ați făcut cu bilele când ați pus 9.” Răspunsul pe care îl cauți: am scos o bilă de pe unități și am pus una pe zeci. „Una iese, una intră.” Abia acum arăți materialul 3, „Pe abac, 23 plus 9”. Concluzia o spun copiii: „9 nu schimbă suma cifrelor.”
 
 **Momentul 3. Desenăm cercul (8 minute).**
 Împarți fișa „Cercul meu de nouă” (materialul 4). „Sus e deja 9. Scrieți numerele de la 1 la 8 în jurul cercului, în sensul acelor de ceasornic.” Apoi: „Unește 1 cu numărul cu care face 9. Folosește o culoare.” La fel pentru 2, 3 și 4, fiecare cu altă culoare. Nu le spui ce o să iasă. Întrebi: „Ce observați la linii?” Sunt drepte, culcate, una sub alta, ca la cercul de zece. „Dar perechile sunt aceleași ca la cercul de zece?” Nu: acolo 1 mergea cu 9, aici merge cu 8. „Și 9?” Stă singur, sus. Arăți materialul 1, „Cercul celor nouă puncte”, și copiii își compară desenul cu el.
@@ -69,9 +67,7 @@ Suma cifrelor nu îți dă rezultatul unui calcul, doar îl verifică. Și nici 
 Pe fișă, punctul 3: „Dacă merg mai departe după 9, unde ar sta 10? Dar 11?” Lângă 1, lângă 2. Copiii scriu până la 18. „Unde a ajuns 18?” Sus, lângă 9. Apoi arăți materialul 2, „Cercul care crește”. „Găsiți numerele de pe abac: 23, 32, 41.” Toate pe aceeași rază, a lui 5. „Ce faci când adaugi 9?” Faci un pas mai departe pe aceeași rază. „Ce au la fel numerele de sus, 9, 18, 27, 36, 45?” Toate au suma cifrelor 9.
 
 **Momentul 5. Tăiem ce face 9 (7 minute).**
-„Dacă 9 nu schimbă nimic, putem să-l tăiem?” Scrii pe tablă 4718. „Cine vede două cifre care fac 9?” 1 și 8. Le tai. 4 + 7 = 11; 1 + 1 = 2. „Ce a ieșit în momentul 1, fără tăiere?” Tot 2. Apoi 3456: copiii taie 3 cu 6 și 4 cu 5. „N-a mai rămas nimic. Cât e suma cifrelor?” Unii o să spună 0. Îi întorci la cerc: „Unde e 0 pe cerc?” Nu există; sus stă 9. Verificați fără tăiere: 3 + 4 + 5 + 6 = 18; 1 + 8 = 9. La final, 2873: „Aici ce tăiem?” Copiii care vin de la cercul de zece sar la 2 cu 8 și 7 cu 3. Întrebi: „2 și 8 fac 9?” Nu, fac 10. Nu e nevoie să tai nimic: 2 + 8 + 7 + 3 = 20; 2 + 0 = 2 (dacă tai 2 cu 7, rămâne tot 2). Copiii fac pe fișă punctul 4.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
+„Dacă 9 nu schimbă nimic, putem să-l tăiem?” Scrii pe tablă 4718. „Cine vede două cifre care fac 9?” 1 și 8. Le tai. 4 + 7 = 11; 1 + 1 = 2. „Ce a ieșit în momentul 1, fără tăiere?” Tot 2. Apoi 3456: copiii taie 3 cu 6 și 4 cu 5. „N-a mai rămas nimic. Cât e suma cifrelor?” Unii o să spună 0. Îi întorci la cerc: „Unde e 0 pe cerc?” Nu există; sus stă 9. Verificați fără tăiere: 3 + 4 + 5 + 6 = 18; 1 + 8 = 9. La final, 2873: „Aici ce tăiem?” Copiii care vin de la cercul de zece sar la 2 cu 8 și 7 cu 3. Întrebi: „2 și 8 fac 9?” Nu, fac 10. „Atunci care fac 9?” 2 cu 7. Le tai. Rămân 8 și 3: 8 + 3 = 11; 1 + 1 = 2. Verificați fără tăiere: 2 + 8 + 7 + 3 = 20; 2 + 0 = 2. Copiii fac pe fișă punctul 4.
 
 **Momentul 6. Exersăm (7 minute).**
 Exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. Regula la fiecare: „Tai cu creionul, apoi aduni ce a rămas.” La primele exerciții, copilul face calculul în ambele feluri, cu tăiere și fără: trebuie să iasă aceeași cifră. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -93,7 +89,7 @@ Scrii pe tablă 38 + 7 = 45. „Să vedem dacă e bine, cu suma cifrelor.” 38 
 
 - **Se oprește la două cifre.** La 4718 spune 20. Ce spui: „Suma cifrelor are voie să aibă o singură cifră. Ai terminat?” Mai adună o dată: 2 + 0 = 2.
 - **Scrie 0 când se taie tot.** La 3456 spune 0. Ce faci: „Arată-mi 0 pe cerc.” Nu există. Sus stă 9. Verificați împreună fără tăiere: 3 + 4 + 5 + 6 = 18; 1 + 8 = 9.
-- **Taie perechi care fac 10 în loc de 9.** La 2873 taie 2 cu 8 și 7 cu 3, apoi spune 9. Corect: 2 + 8 + 7 + 3 = 20; 2 + 0 = 2. Întrebarea: „Cele două cifre tăiate fac 9?”
+- **Taie perechi care fac 10 în loc de 9.** La 2873 taie 2 cu 8 și 7 cu 3, apoi spune 9. Corect: se taie doar 2 cu 7 și rămâne 8 + 3 = 11; 1 + 1 = 2. Întrebarea: „Cele două cifre tăiate fac 9?”
 - **Folosește aceeași cifră de două ori.** La 181 taie primul 1 cu 8, apoi încă o dată 8 cu al doilea 1, și spune 9. Corect: 1 + 8 + 1 = 10; 1 + 0 = 1. Regula: tai cu creionul; o cifră tăiată nu mai există.
 - **Sare o cifră la adunare.** La numerele lungi, de 6-7 cifre, adună doar ce îi sare în ochi. Regula: fiecare cifră e ori tăiată, ori adunată; la final nu rămâne nicio cifră neatinsă.
 - **Verificarea care le prinde pe toate:** calculul făcut în ambele feluri, cu tăiere și fără. Trebuie să iasă aceeași cifră.
@@ -167,8 +163,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Raza mea.** Materiale: cartonașele de la materialul 5. Primele trei pagini au cifrele mari de la 1 la 9, pentru podea. A patra pagină are 20 de numere pentru nivelul ușor (19, 55, 101, 230...), a cincea 20 de numere pentru nivelul greu (4718, 3456, 999...). Pui pe podea cele nouă cartonașe mari în cerc, cu 9 în capătul dinspre tablă și 1-8 în sensul acelor de ceasornic, ca pe cercul din materialul 1. Fiecare copil primește un cartonaș cu un număr. La semnal, fiecare merge la raza lui: cifra pe care o dă suma cifrelor numărului său. Copiii de pe aceeași rază își verifică unul altuia numerele. Tura următoare: copiii își schimbă cartonașele sau primesc altele noi. După ce merge ușor, treceți la numerele roz. Ultima pagină a PDF-ului e pentru tine: acolo scrie pe ce rază stă fiecare număr.
 

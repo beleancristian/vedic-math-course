@@ -68,11 +68,9 @@ Pe tablă se așază în două coloane (materialul 1):
 
 ### Când NU se folosește
 
-67 × 72. Le lipsesc 33 și 28, iar 33 × 28 e mai greu decât exercițiul de la care ai pornit. Aici copilul lucrează pe abac (mai încolo va avea și metoda „vertical și încrucișat”, bună pentru orice numere). Nici 97 × 43 nu e pentru bază: 97 e aproape de 100, dar 43 e departe. Întrebarea pe care și-o pune copilul: „Sunt amândouă aproape de 100 și ce le lipsește se înmulțește ușor din cap?” Ca reper pentru tine: ce lipsește să fie cel mult 12.
+67 × 72. Le lipsesc 33 și 28, iar 33 × 28 e mai greu decât exercițiul de la care ai pornit. Aici copilul lucrează pe abac (mai încolo va avea și metoda „vertical și încrucișat”, bună pentru orice numere). Nici 97 × 43 nu e pentru bază: 97 e aproape de 100, dar 43 e departe. Întrebarea pe care și-o pune copilul: „Sunt amândouă aproape de 100 și ce le lipsește se înmulțește ușor din cap?” Ca reper pentru tine: ce lipsește să fie cel mult 12. La nivelul mediu apar și numere cărora le lipsesc până la 16 (84 × 93): sunt acolo pentru transport.
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât îi lipsește lui 97 până la 100?” 3. „Lui 94?” 6. „Lui 88?” 12. Apoi: „Puneți pe abac 97 × 94.” Copiii lucrează cum știu. Tu scrii 97 × 94 pe tablă și aștepți rezultatul de la toți: 9118. Îl scrii mare, lângă exercițiu. „V-a luat ceva timp. Azi îl facem din cap.”
@@ -82,8 +80,6 @@ Scrii mic, în dreapta lui 97, un 3, iar în dreapta lui 94, un 6. „Ce sunt 3 
 
 **Momentul 3. În dreapta stau două cifre (5 minute).**
 „97 × 98, cu regula.” Lipsesc 3 și 2; 97 − 2 = 95; 3 × 2 = 6. Unii copii scriu 956. Nu corectezi încă. Întrebi: „Cam cât trebuie să iasă? 97 și 98 sunt aproape de 100. Cât face 100 × 100?” 10000. „Deci câte cifre are rezultatul?” Patru. „956 are trei. Unde lipsește o cifră?” Ajung la 9506: în dreapta scriu 06. Regula o spun ei: „În dreapta stau mereu două cifre, câte zerouri are 100.” Un copil verifică pe abac: 9506. Arăți materialul 2.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (8 minute).**
 Împarți fișa „Aproape de 100” (materialul 5). Prima căsuță e rezolvată, ca model. Copiii completează pe rând: cât lipsește, stânga, dreapta, rezultatul. Primele două le verifică pe abac; de acolo încolo, cu întrebarea „Are patru cifre și e sub 10000?”. Cine termină fișa trece la exercițiile de la nivelul ușor, secțiunea 6.
@@ -187,8 +183,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Duelul bazei.** Materiale: tabla și un abac. Doi copii: unul lucrează pe abac, celălalt cu baza, pe tablă. Tu arăți o pereche de numere. Cine termină primul, cu rezultatul corect, câștigă runda; apoi schimbă rolurile. Ceilalți copii verifică rezultatul. Perechile, cu răspunsurile pentru tine: 96 × 97 (9312), 98 × 95 (9310), 99 × 93 (9207), 94 × 94 (8836), 92 × 98 (9016), 104 × 102 (10608). După câteva runde strecori 67 × 72 (4824) și discutați cu toată grupa: „De ce a câștigat abacul de data asta?” Așa ajung singuri la „când nu”. Cu o grupă de 5: doi joacă, trei verifică, apoi se schimbă.
 

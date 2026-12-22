@@ -58,8 +58,6 @@ Pe foaia cu pătrățele se vede cu ochii. Un pătrat de 10 pe 10 are 100 de pă
 46 × 53. 46 + 53 = 99, iar jumătatea lui 99 nu e număr întreg: nu există un mijloc bun. Copilul lucrează pe abac (mai încolo va avea „Vertical și încrucișat”, bună pentru orice numere); rezultatul e 46 × 53 = 2438. Nici 34 × 40 nu e pentru mijloc: mijlocul e 37, iar pătratul lui 37 nu-l știe nimeni din cap. Un caz aparte e 43 × 47: metoda merge (45 × 45 − 2 × 2 = 2025 − 4 = 2021), dar la „Unitățile fac zece” e mai scurt: zecile sunt aceleași și 3 + 7 = 10, deci 4 × 5 = 20; 3 × 7 = 21; rezultat 2021. Întrebarea pe care și-o pune copilul: „Adun și împart la 2. Iese un număr întreg al cărui pătrat îl știu?”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 Un minut de încălzire, fără scris: „Cât face 5 ori 5?” 25. „Dar 50 ori 50?” 2500. „30 ori 30?” 900. Apoi: „Puneți pe abac 47 × 53.” Copiii lucrează cum știu. Tu scrii 47 × 53 pe tablă și aștepți rezultatul de la toți: 2491. Îl scrii mare, lângă exercițiu. „Azi îl facem din cap, în două socoteli mici.”
@@ -69,8 +67,6 @@ Desenezi pe tablă o linie cu numerele de la 45 la 55. „Arătați-mi unde stă
 
 **Momentul 3. De ce e minus (8 minute).**
 Împarți fișa de tăiat (materialul 3), foarfeca și lipiciul. „Câte pătrățele are pătratul mare?” 100. „Decupați-l. Acum tăiați colțul cu X. Câte pătrățele are colțul?” 9. „Câte au rămas?” 91. „Tăiați pe linia punctată fâșia de sus, întoarceți-o și lipiți-o în dreapta. Ce formă a ieșit?” Un dreptunghi. „Numărați-i laturile.” 7 și 13. „Deci cât face 7 ori 13?” 91, adică 100 − 9. Întrebarea care leagă tot: „Ce număr stă la mijloc între 7 și 13? Cât e distanța?” 10 și 3. Arăți materialul 2. Al doilea pătrat de pe fișă (colțul de 2 pe 2, deci 8 × 12) rămâne pentru copiii care termină repede sau pentru acasă.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (8 minute).**
 Împarți fișa „La mijloc” (materialul 4). Prima căsuță e rezolvată, ca model. Fiecare copil spune cu voce tare, la fiecare căsuță: „mijlocul 30, distanța 1, 900 minus 1”. Primele două le verifică pe abac; de acolo încolo, cu întrebarea „E puțin sub pătratul mijlocului?”. Cine termină fișa trece la exercițiile de la nivelul ușor, secțiunea 6.
@@ -170,8 +166,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Frânghia mijlocului.** Materiale: o frânghie sau o linie trasă cu creta pe podea și cartonașele de la materialul 6. Pui cartonașele de la 40 la 60 în ordine, lângă frânghie. Doi copii stau pe 47 și pe 53. Al treilea merge până la mijloc și spune „50”. Al patrulea numără pașii de la mijloc la un capăt: „3”. Al cincilea spune rezultatul: „2500 minus 9, 2491”. Tu verifici pe abac, apoi copiii schimbă rolurile și primesc o pereche nouă. Grupa de 5 copii acoperă exact cele cinci roluri. Perechile, cu răspunsurile pentru tine: 47 × 53 (2491), 48 × 52 (2496), 45 × 55 (2475), 44 × 56 (2464), 41 × 59 (2419). Când merge bine, muți cartonașele de la 20 la 40 (28 × 32 dă 896; 25 × 35 dă 875), iar pentru copiii care au făcut pătratele terminate în 5, de la 25 la 45, cu mijlocul 35 (29 × 41 dă 1189; 28 × 42 dă 1176; 26 × 44 dă 1144).
 

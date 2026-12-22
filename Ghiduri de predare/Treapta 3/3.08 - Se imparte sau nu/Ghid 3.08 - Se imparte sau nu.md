@@ -69,7 +69,7 @@ Aduni fiecare echipă. Dacă sumele sunt egale sau diferă cu 11 (sau cu 22), nu
 
 - **2, 5, 10:** 10 = 2 × 5, deci orice număr de zeci se împarte la 2, la 5 și la 10. Din 4736 rămâne de judecat doar 6.
 - **4 și 8:** 100 = 4 × 25, deci toate sutele se împart la 4 și contează doar ultimele două cifre. 1000 = 8 × 125, deci la 8 contează ultimele trei. Iar „ultima plus de două ori penultima”: 76 înseamnă 7 zeci și 6; fiecare zece e 8 + 2, iar partea de 8 se împarte oricum la 4. Rămâne de judecat 7 × 2 + 6 = 20.
-- **3 și 9:** fiecare zece e „9 și încă 1”, fiecare sută „99 și încă 1”. Dacă dai deoparte toți de 9 (9, 99, 999...), rămâne exact suma cifrelor. De aceea suma cifrelor e restul la 9. Iar 9 = 3 × 3, deci ce se împarte la 9 se împarte și la 3; la 3 contează sumele 3, 6 și 9.
+- **3 și 9:** fiecare zece e „9 și încă 1”, fiecare sută „99 și încă 1”. Dacă dai deoparte toți nouarii, rămâne exact suma cifrelor. De aceea suma cifrelor e restul la 9. Iar 9 = 3 × 3, deci ce se împarte la 9 se împarte și la 3; la 3 contează sumele 3, 6 și 9.
 - **6 și 12:** 6 = 2 × 3 și 12 = 4 × 3, cu perechi care nu au nimic în comun. 2 și 6 se suprapun: amândouă conțin un 2, de aceea 18 le păcălește.
 - **11:** 10 = 11 − 1, deci fiecare zece „lipsește cu 1” de la un multiplu de 11. 100 = 99 + 1 = 9 × 11 + 1, deci fiecare sută „trece cu 1”. 1000 = 1001 − 1 = 91 × 11 − 1, deci fiecare mie iar lipsește cu 1. De aici echipele: ce e în echipa unităților se adună, ce e în echipa zecilor se scade.
 - **De ce prinde restul la 11 cifrele inversate.** Două cifre vecine diferite, schimbate între ele, trec dintr-o echipă în cealaltă, deci restul la 11 se schimbă. Suma cifrelor nu ține cont de ordine, de aceea verificarea prin suma cifrelor nu vede inversarea.
@@ -90,8 +90,6 @@ Copiilor nu le explici toate astea. Le arăți partea gri din materialul 2 („s
 Întrebarea pe care și-o pune copilul: „Am o regulă pentru numărul ăsta? Dacă da, mă uit la ultimele cifre sau la suma cifrelor. Dacă nu, împart.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 ### Prima oră: ultima cifră, suma cifrelor, 4, 6 și 12
 
@@ -108,8 +106,6 @@ La final, restul: „4718 e cu 2 mai mult decât 4716. Ce rest rămâne la împ�
 
 **Momentul 4. Două reguli deodată: 6 și 12 (5 minute).**
 „6 e 2 × 3. Ca să se împartă la 6, ce trebuie să treacă un număr?” Și regula lui 2, și regula lui 3. Scrii 6118: e par, dar suma cifrelor dă 7. „Se împarte la 6?” Nu. Apoi: „12 e 2 × 6. Merge: la 2 și la 6?” Scrii 18: se împarte la 2, se împarte la 6. „Se împarte 18 la 12?” Copiii numără: 12, 24; 18 e între ele. Nu. „Deci perechea 2 și 6 ne-a păcălit. 12 e și 4 × 3.” 4056: 56 se împarte la 4, suma cifrelor dă 6, deci și la 3. Da.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Fișa „Se împarte sau nu?” (materialul 5), primul tabel, apoi exercițiile de la secțiunea 6: tot nivelul ușor și, de la mediu, doar cele cu 4, 6 și 12 (8 și 11 rămân pentru a doua oră). La primele exerciții, fiecare răspuns se verifică: un copil din T împarte pe abac. Oralele le folosești între exerciții.
@@ -231,8 +227,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Porțile.** Materiale: cartonașele porților (materialul 6), 10 cartonașe, printate o singură dată: 2, 3, 4, 5, 6, 8, 9, 10, 11, 12. Pentru 5 copii ajung câte cinci porți pe rundă. Fiecare copil e paznicul unei porți și ține cartonașul ei. Tu scrii pe tablă un număr. La „trei!”, fiecare paznic ridică cartonașul dacă numărul trece prin poarta lui, adică se împarte exact. Un punct pentru fiecare decizie corectă, și când ridici, și când nu ridici. După fiecare rundă, cartonașele se mută la vecinul din dreapta. Pe cartonaș scrie mic regula porții, ca ajutor.
 

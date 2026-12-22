@@ -80,8 +80,6 @@ Copiii au văzut ceva asemănător la „Suma cifrelor și cercul celor nouă pu
 Întrebarea pe care și-o pune copilul: „Vreau doar da sau nu? Împărțitorul se termină în 9 sau îi știu cheia? Dacă da, lanțul. Dacă vreau restul, împart.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți 19 pe abac. Adăugați 19. Încă o dată.” Copiii spun numerele pe rând, iar tu le scrii pe tablă: 19, 38, 57, 76, 95. Tabla lui 19 rămâne pe tablă toată ora. Apoi: „Se împarte 133 exact la 19?” Copiii din T împart pe abac: câtul 7, restul 0. Cei din R caută prin înmulțire: 19 × 7 = 133. „Ce ați aflat?” Da, se împarte. „Eu v-am întrebat doar da sau nu. Voi ați aflat și câtul. Azi vă arăt un drum mai scurt, doar pentru da sau nu.”
@@ -91,8 +89,6 @@ Scrii 133 pe tablă. „Tai ultima cifră.” Tai 3 cu creta. „Ce am tăiat? 3
 
 **Momentul 3. Alte chei (7 minute).**
 „De ce tocmai 2? Ce număr rotund e lângă 19?” 20, adică 2 zeci. „Atunci care e cheia lui 29?” 3. „Și a lui 39? A lui 49?” 4 și 5. Încercăm una: 1073 la 29. 107 + 9 = 116; 11 + 18 = 29. Da. „Și 7? 7 nu se termină în 9.” Lași copiii să caute. Dacă nu găsesc: „Căutați în tabla lui 7 un număr terminat în 9.” 49. „49 plus 1?” 50, deci cheia lui 7 e 5. Încercați: 343 la 7. 34 + 15 = 49. Da. Apoi 13: „Ce număr din tabla lui 13 se termină în 9?” 39, deci cheia 4. 1001 la 13: 104, apoi 26. Da. Împarți „Cheile și tablele” (materialul 2) și o arăți și pe ecran. Spui clar: „La 7 cheia e 5, nu 7. 7 e doar numărul cu care am înmulțit ca să ajungem la 49.”
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (8 minute).**
 Exercițiile de la secțiunea 6, întâi ușor, apoi mediu. Fiecare copil scrie lanțul în caiet, cu săgeți. Copiii din T verifică primele cinci pe abac, prin împărțire: la „da” restul trebuie să fie 0, la „nu” altceva decât 0. Copiii din R le verifică la final cu răspunsurile tale. Nivelul greu îl dai doar celor care termină repede.
@@ -189,8 +185,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Paznicul porții.** Materiale: cartonașele de la materialul 4, printate o singură dată și decupate (două pagini, 40 de cartonașe: câte 12 pentru porțile lui 19, 29 și 7, plus 4 goale). Pe fiecare cartonaș scrie poarta și cheia, deci se pot folosi și printate alb-negru. „Cheile și tablele” stă pe masă.
 

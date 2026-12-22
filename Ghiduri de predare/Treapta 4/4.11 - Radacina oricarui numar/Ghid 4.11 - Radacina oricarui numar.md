@@ -85,8 +85,6 @@ Pentru tine: e formula pătratului unei sume, citită invers. Pentru copii e des
 Întrebarea pe care și-o pune copilul: „Știu că iese exact? Atunci Rădăcina care iese exact. Împărțitorul iese 2 sau 4? Atunci iau răspunsul din tabelul pătratelor.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Metoda de data trecută ne păcălește (5 minute).**
 Scrii √5321. „Faceți-o cum ați învățat la Rădăcina care iese exact.” Copiii ajung la: 53 dă 7, ultima cifră 1 dă 71 sau 79, 53 e sub 56, deci 71. „Verificați pe abac: 71 × 71.” Iese 5041, nu 5321. „Ce s-a întâmplat?” 5321 nu iese exact, iar metoda nu ne-a avertizat. „Atunci ce rădăcină are? Între ce numere?” Cu tabelul sau pe abac: 72 × 72 = 5184 și 73 × 73 = 5329. Deci 72 și încă ceva: 5321 − 5184 = 137. „Azi găsim și 72, și 137, fără să încercăm pătrate la nimereală.” Dacă un copil din Y spune că pe abac a scos rădăcina și din numere care nu ies exact, îl lași să povestească pe scurt cum.
@@ -99,8 +97,6 @@ Faceți √2116 împreună pe tablă, cu voce tare: „21: cel mai mare pătrat 
 
 **Momentul 4. Corecturile (8 minute).**
 Scrii √1444 și îi lași să încerce singuri. Cineva ajunge la 9 și se blochează la 04 minus 81. Bine că s-a blocat. „La Împărțirea pe un rând ce făceai când pasul următor ieșea negativ?” Micșoram cifra cu 1. „Și restul?” Creștea cu împărțitorul. Deci 8, rest 0 + 6 = 6; 64 − 64 = 0; 38. Apoi √2401: 80 la 8 ar da 10. „Poate o cifră să fie 10?” Nu, pui 9. Rest 80 − 72 = 8; 81 − 81 = 0; 49. Arăți materialul 3, „Cele două corecturi”. Scrii pe tablă regula: „Iese negativ: cifra scade cu 1, restul crește cu împărțitorul. Iese 10: pui 9.”
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (7 minute).**
 Împarți fișa „Rădăcina oricărui număr” (materialul 4). Primul exercițiu e modelul. Ultimele două au câte o atenționare scrisă pe ele. Cine termină fișa trece la exercițiile de la secțiunea 6: întâi ușor, apoi mediu, cu tabelul pătratelor (materialul 5) pe masă. Fiecare rezultat se verifică pe abac, cu rădăcina × rădăcina + restul. Copilului care termină și mediul îi arăți zecimala (secțiunea 5, „Copilul care termină repede”).
@@ -200,15 +196,13 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Ștafeta Vargamūla.** Materiale: cartonașele de la materialul 6 (10 numere de 4 cifre: primele patru ies exact, de la 5 la 8 nu ies exact, ultimele două sunt 1444 și 2401; cele cu corectură sau cu împărțirea care dă 10 au scris sus „corectură!” sau „iese 10!”, ca să știi dinainte), tabla, tabelul pătratelor, un abac. Tu ții cartonașul și scrii numărul pe tablă; ce e jos pe cartonaș (rădăcina, restul și drumul pe pași) e pentru tine și pentru copilul care verifică. Cinci copii, cinci roluri:
 
 1. Primul spune partea din față, prima cifră și restul.
 2. Al doilea spune împărțitorul.
 3. Al treilea face împărțirea și spune cifra a doua și restul.
-4. Al patrulea face verificarea (scade pătratul cifrei noi) și anunță „zero”, „rest ...” sau „corectură!”. La „corectură!”, al treilea refece împărțirea cu cifra mai mică, ajutat de echipă.
+4. Al patrulea face verificarea (scade pătratul cifrei noi) și anunță „zero”, „rest ...” sau „corectură!”. La „corectură!”, al treilea refece împărțirea cu cifra mai mică.
 5. Al cincilea verifică totul pe abac, cu rădăcina × rădăcina + restul, sau cu tabelul pătratelor.
 
 Grupa ia un punct pentru fiecare număr terminat corect. Apoi rolurile se mută cu un loc. Cu 5 copii, în 5 runde fiecare trece o dată prin toate rolurile; cele 10 cartonașe ajung pentru două rotiri, deci pagina se printează o singură dată.

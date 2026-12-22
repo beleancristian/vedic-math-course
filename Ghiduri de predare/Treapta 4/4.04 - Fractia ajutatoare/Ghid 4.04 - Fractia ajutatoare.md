@@ -87,8 +87,6 @@ La 13 și la 7 nu e nimic nou: o fracție nu se schimbă dacă înmulțești sus
 7/12. Numitorul e par, deci nu se termină în 9, 1, 3 sau 7. Aici se face împărțire obișnuită: 7/12 dă 0,5833... Nici 3/40 nu are nevoie de fracția ajutătoare: numitorul se termină în 0, iar 3/40 = 0,075 se termină repede, ca împărțire obișnuită. Întrebarea pe care și-o pune copilul: „În ce se termină numitorul? 9, 1, 3 sau 7: fracția ajutătoare. Cifră pară sau 5: împart obișnuit.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 ### Prima oră: numitorul se termină în 9
 
@@ -100,8 +98,6 @@ Scrii pe tablă 1/19. „Cine își amintește cum am scos zecimalele?” Lași 
 
 **Momentul 3. Rețeta lui Tirthaji (8 minute).**
 Scrii pe tablă 46/49. „Cu ce pornim?” Unii vor spune 4. Întrebi: „Care e numărătorul?” 46. „Atunci cu 46.” 46 la 5 dă 9, rest 1; 19 dă 3, rest 4; 43 dă 8, rest 3; 38 dă 7. 46/49 ≈ 0,9387. Estimare: 46/50 = 0,92, puțin mai mic, deci se potrivește. Arăți materialul 1, „Cum citești fracția ajutătoare”. „Tirthaji scrie rețeta așa: 0,7 peste 4 și 4,6 peste 5. Ce înseamnă virgula?” Răspunsul pe care îl vrei, după ce îi lași să ghicească: prima cifră care iese e prima după virgulă. Încheiești cu partea de jos a materialului: „Dacă împart 0,7 la 4, ca pe un număr, iese 0,175. Dar 7/39 dă 0,1794. Fracția ajutătoare nu e răspunsul. E rețeta.”
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (12 minute).**
 Exercițiile ușoare de la secțiunea 6, pe fișa de calcul, cu estimarea scrisă înainte. Cine termină trece la exercițiile medii cu număr impar (1, 3, 5, 7, 9): au numitorii 69 și 79, tot terminați în 9. Exercițiile medii cu număr par au numitorul terminat în 1 și rămân pentru ora a doua. Cine vrea pune răspunsul pe abac.
@@ -223,8 +219,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Vama numitorilor (a doua oră sau ora următoare).** Materiale: cele patru porți (materialul 6), puse pe masă: „Se termină în 9”, „Se termină în 1”, „Înmulțesc întâi”, „Nu trece”; cele 20 de cartonașe cu fracții (materialul 7), în teanc, cu fața în jos. Cu 5 copii, fiecare trage 4 cartonașe, deci ajung. Pe rând, copilul trage un cartonaș, îl pune la poarta potrivită și spune cu voce tare la cât va împărți și cu ce pornește. Grupa confirmă sau contestă. Un punct pentru poartă, un punct pentru împărțitor și numărul de pornire. La „Nu trece” nu are ce număr să spună, deci ia două puncte doar pentru poartă. În runda a doua scoți cele patru cartonașe de la „Nu trece”; din celelalte 16, fiecare copil primește 3 și scrie pentru fiecare primele trei zecimale; cartonașul care rămâne îl faceți împreună. Verificați cu grupa, după tabelul de mai jos.
 

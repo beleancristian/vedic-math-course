@@ -90,8 +90,6 @@ Tot drumul, pentru tine:
 Întrebarea pe care și-o pune copilul: „Numitorul are în el doar 2 și 5? Atunci se termină și împart obișnuit. E 9, 99, 11 sau 7? Citesc tiparul. Se termină în 9, ca 19 sau 29? Împart la cheie.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 ### Prima oră: tiparele lui 9, 99, 11 și roata lui 7
 
@@ -108,8 +106,6 @@ Apoi 1/11. 10 la 11 dă 0, rest 10; 100 la 11 dă 9, rest 1; și iar de la capă
 **Momentul 4. Roata lui 7 (9 minute).**
 „Acum 1 la 7. O facem împreună, fiecare copil câte un pas.” Scrii pe tablă, pe rând: 10 la 7 dă 1, rest 3; 30 dă 4, rest 2; 20 dă 2, rest 6; 60 dă 8, rest 4; 40 dă 5, rest 5; 50 dă 7, rest 1. „Ce rest avem acum?” 1, ca la început. „Deci?” De aici se repetă: 1/7 = 0,(142857). Încercuiești resturile: 1, 3, 2, 6, 4, 5. „Care rest n-a apărut?” Toate au apărut.
 Apoi întrebarea care contează: „Cât e 3/7? Uitați-vă pe tablă: unde am avut restul 3?” După prima cifră. „Deci 3/7 merge ca 1/7 de acolo încolo.” 0,(428571). Scrii cele șase cifre în cerc pe tablă și copiii citesc 3/7 pornind de la 4. „Cum aflăm de unde pornim, fără să căutăm pe tablă?” Facem doar prima cifră: 30 la 7 dă 4. Arăți materialul 2, „Roata lui 7”. „Uitați-vă la pornirile pentru 1/7, 2/7, 3/7 și mai departe. Ce observați?” 1, 2, 4, 5, 7, 8: cifrele roții, în ordine crescătoare. La final, 23/7: „Câți de 7 încap în 23?” 3, rest 2. „Deci 3 întregi și 2/7”: 3,(285714).
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Exercițiile de la secțiunea 6: tot nivelul ușor, apoi mediul. La primele două de la fiecare nivel, copilul verifică făcând primele două cifre prin împărțire. Oralele le folosești între exerciții, cu toată grupa. Nivelul greu rămâne pentru ora a doua.
@@ -230,8 +226,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Ștafeta lui 19.** Fără materiale, doar tabla. Cei 5 copii stau în cerc, tu la tablă. Primul copil primește „1” și spune cu voce tare: „1 la 2 dă 0, rest 1.” Tu scrii 0 după „0,”. Al doilea face numărul de împărțit din restul primit și cifra scrisă („10”) și continuă: „10 la 2 dă 5, rest 0.” Cercul se învârte (sunt 9 pași până la jumătate, deci primii patru copii spun câte doi pași) până când cineva primește 18 și strigă „jumătate!”. Atunci grupa spune în cor cifrele rămase, ca perechi din 9 ale celor scrise (9, 4, 7, 3, 6, 8, 4, 2, 1), iar tu le scrii. La final toată grupa citește perioada de 18 cifre. Cine greșește un pas nu iese din joc: greșeala se corectează imediat, cu toată grupa, și tura merge mai departe.
 

@@ -68,8 +68,6 @@ La rest: 73 e 70 și 3, adică 14 bancnote de 5 lei și încă 3 lei. Dublat, 14
 235 ÷ 7: oricât ai dubla 7 (14, 28, 56), nu ajungi la 10 sau la 100, deci metoda n-are pe ce să se prindă. Aici e abacul. Nici 35 ÷ 5 nu e pentru metoda asta: e din tablă, iar tabla e mai rapidă decât orice dublare. Întrebarea pe care și-o pune copilul: „Împărțitorul, dublat o dată sau de două ori, face 10 sau 100? Și numărul e mai mare decât cele din tablă? Dacă da la amândouă, dublez și mut.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de la înmulțire, pe abac (7 minute).**
 „Puneți pe abac 46 × 5.” Aștepți rezultatul de la toți: 230. „Cum ați fi făcut-o din cap, la lecția cu dublu și jumătate?” Pun un zero, 460, iau jumătatea, 230. Scrii pe tablă drumul, cu săgeți: 46 → 460 → 230. „Acum invers. Am 230. Cât e 230 ÷ 5?” Răspund pe loc: 46, că de acolo am plecat. „Cum mă întorc pe drum, de la 230 la 46?” Îi lași să caute. Răspunsul pe care îl cauți: dublez (460), apoi tai zeroul (46). Desenezi săgețile înapoi, sub cele de dus. „Deci ce facem când împărțim la 5?” Copiii spun regula: dublez și tai zeroul. O verifică pe 380 ÷ 5: 760, apoi 76. Copiii din T și Y verifică pe abac, cu împărțirea obișnuită; cei din R verifică 76 × 5. Abia acum arăți materialul 1, „Pe abac, 230 ÷ 5”: tăiatul zeroului e aceeași mutare cu o tijă la dreapta pe care o știu.
@@ -79,8 +77,6 @@ La rest: 73 e 70 și 3, adică 14 bancnote de 5 lei și încă 3 lei. Dublat, 14
 
 **Momentul 3. 50 și 25 (8 minute).**
 „5 dublat face 10. Dar 50 dublat?” 100. „Atunci ce facem la împărțit la 50?” Dublu și două tije la dreapta. 1350 ÷ 50: 2700, apoi 27. Verificarea: „27 × 50?” 2700, jumătate, 1350. Apoi: „Și 25? De câte ori trebuie să-l dublez pe 25 ca să ajung la 100?” 25, 50, 100: de două ori. „Atunci numărul îl dublez tot de două ori.” 675 ÷ 25: copiii ridică câte un deget la fiecare dublare, 1350, 2700, apoi două tije la dreapta: 27. „Cam cât trebuia să iasă? Cât e 700 ÷ 25?” 28, deci 27 e în regulă. Arăți materialul 2, planșa cu toate trei. Tabelul rămâne pe tablă. Înainte de fiecare exercițiu, copiii spun cu voce tare mișcarea: „dublu, dublu, două tije”.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa „Împart la 5 prin dublare” (materialul 3). Primul rând e rezolvat, ca model. Deasupra fiecărei căsuțe scrie mișcarea; căsuța cu marginea groasă e rezultatul. Fiecare rezultat se verifică prin înmulțire (instrucțiunea 3 de pe fișă); primele două rânduri, cei din T și Y le verifică și pe abac. Cine termină fișa trece la exercițiile de la ușor și mediu, secțiunea 6. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -181,8 +177,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Bancomatul.** Materiale: cartonașele „Bancomatul” (materialul 4), 24 de bucăți pe două pagini, printate o singură dată și decupate. Un copil e bancomatul. Ceilalți patru vin pe rând și trag câte un cartonaș din teancul tău, cu fața în jos, apoi citesc cererea cu voce tare: „Vreau 235 de lei, numai în bancnote de 5!”. Bancomatul spune câte bancnote dă înainte să numeri tu până la trei. Pentru 25 nu există bancnotă, așa că acolo cererea e în plicuri: „Vreau 675 de lei în plicuri de câte 25 de lei!”. Răspuns corect: rămâne bancomat. Răspuns greșit sau prea încet: cel care a cerut devine bancomat. Cu 5 copii, cele 24 de cartonașe ajung pentru 6 runde a câte 4 cereri. Ultimele șase cartonașe au scris „cu rest”: bancomatul spune câte bancnote dă și câți lei rămân („47 de bancnote și rămân 2 lei”). Le scoți din teanc până când grupa a făcut momentul 5.
 

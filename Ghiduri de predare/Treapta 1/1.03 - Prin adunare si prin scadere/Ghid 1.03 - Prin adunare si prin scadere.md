@@ -63,11 +63,9 @@ Cât lipsește până la zecea rotundă se află cu perechile lui 10: la 28 te u
 Întrebarea pe care și-o pune copilul: „Numărul pe care îl adun sau îl scad e cu 1, 2 sau 3 sub o zece rotundă? Dacă da, rotunjesc. Dacă nu, merg direct.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
-„Puneți 38 pe abac. Adăugați 7.” Aștepți să termine toți. Cine termină repede rezolvă exercițiul următor sau verifică pe abac rândul vecinului. „Ce au făcut degetele? Spuneți pe rând.” Răspunsul pe care îl cauți: pe unități au scos 3, pe zeci au pus o bilă. „Cât valorează bila de pe zeci?” 10. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 3. Scrii pe tablă: plus 7, scot 3, pun o zece. Apoi: „Puneți 62. Scădeți 8.” Pe zeci au scos o bilă, pe unități au pus 2. Scrii: minus 8, scot o zece, pun 2. Arăți materialele 1 și 2. „Asta e matematică vedică. O faceți de când ați învățat prietenii mari. Azi o facem fără abac.”
+„Puneți 38 pe abac. Adăugați 7.” Aștepți să termine toți. „Ce au făcut degetele? Spuneți pe rând.” Răspunsul pe care îl cauți: pe unități au scos 3, pe zeci au pus o bilă. „Cât valorează bila de pe zeci?” 10. „Deci ce ați făcut, de fapt?” Am pus 10 și am scos 3. Scrii pe tablă: plus 7, scot 3, pun o zece. Apoi: „Puneți 62. Scădeți 8.” Pe zeci au scos o bilă, pe unități au pus 2. Scrii: minus 8, scot o zece, pun 2. Arăți materialele 1 și 2. „Asta e matematică vedică. O faceți de când ați învățat prietenii mari. Azi o facem fără abac.”
 
 **Momentul 2. Din cap, fără abac (8 minute).**
 Abacul se pune deoparte. Scrii 38 + 7. „Faceți ca degetele, dar din cap. Ce puneți întâi?” Zecea. Scrii 38 + 10 − 3. „Cât e 38 + 10?” 48. „Și acum?” 45. Completezi: 38 + 7 = 38 + 10 − 3 = 45. Întrebi: „Pe abac ați scos întâi 3 și apoi ați pus zecea. Aici am pus întâi zecea. Iese la fel?” Un copil verifică pe abac: tot 45. „Din cap e mai ușor așa, pentru că 38 + 10 se vede dintr-o privire.” Apoi 62 − 8: copiii propun singuri 62 − 10 + 2 = 54.
@@ -75,8 +73,6 @@ Acum întrebarea importantă: „La plus am scos 3. La minus am pus 2. De ce o d
 
 **Momentul 3. Unde abacul nu are formulă (7 minute).**
 „Pe abac, cum adunați 28?” Tijă cu tijă: 2 pe zeci, 8 pe unități. „Din cap, 28 e aproape de ce?” De 30. Scrii 465 + 28. Copiii: 465 + 30 = 495, minus 2, 493. Un copil verifică pe abac, tijă cu tijă. Apoi 713 − 49: 713 − 50 = 663, plus 1, 664. La final 256 + 99. „Cu 99 e cel mai ușor: pun 100 și scot 1.” 355.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (10 minute).**
 Fișa „Săritura mare și pasul mic” (materialul 4), apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. La ușor și la mediu copilul spune formula cu voce tare înainte să scrie rezultatul și verifică din când în când pe abac. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -91,13 +87,13 @@ Scrii 46 + 32. „Rotunjim 32 la 40?” Copiii încearcă: 46 + 40 − 8. „E m
 
 - **Restul de la magazin.** „Cumperi o carte de 28 de lei și ai doar bancnote de 10. Dai 30 și primești 2 înapoi. Ai plătit 28. La adunare e la fel: pui 30, scoți 2.”
 - **Săritura mare și pasul mic.** „Sari o zece întreagă, că e ușor. Dacă ai sărit prea departe, faci un pas mic înapoi.” Cu mâna: un arc mare înainte, apoi un pas mic înapoi. La scădere, arcul mare merge înapoi și pasul mic înainte.
-- **Prea mult, deci dau înapoi.** „Ți-a pus mama prea mult suc în pahar? Torni puțin înapoi. Ai luat prea puține bomboane din cutie? Mai iei.” Merge bine la copiii care încurcă direcția corecturii.
+- **Prea mult, deci dau înapoi.** „Ți-a pus mama prea mult suc în pahar? Torni puțin înapoi. Ai luat prea multe bomboane din cutie? Pui câteva la loc.” Merge bine la copiii care încurcă direcția corecturii.
 - **Pe abac.** „Degetele tale știu deja: plus 7 înseamnă scot 3 și pun o zece. Acum o spunem cu voce tare.”
 
 ## 5. Greșeli de urmărit și ce spui
 
 - **Corectează în direcția greșită la adunare.** 38 + 7 iese 51: a adunat și cei 3, în loc să-i scoată. Ce întrebi: „Trebuia să pui 7. Ai pus 10. Ai pus prea mult sau prea puțin?” Apoi estimarea: 38 + 7 trebuie să iasă între 40 și 50.
-- **Corectează în direcția greșită la scădere.** 53 − 8 iese 41: a mai scos 2, în loc să-i pună înapoi. Ce întrebi: „Trebuia să scoți 8. Ai scos 10. Ai scos prea mult sau prea puțin? Deci pui înapoi sau mai scoți?” Estimarea: 53 − 8 trebuie să iasă între 40 și 50, iar 41 e prea aproape de 40 pentru un 8.
+- **Corectează în direcția greșită la scădere.** 53 − 8 iese 41: a mai scos 2, în loc să-i pună înapoi. Ce întrebi: „Trebuia să scoți 8. Ai scos 10. Ai scos prea mult sau prea puțin? Deci pui înapoi sau mai scoți?” Estimarea nu ajută aici, pentru că și 41 e între 40 și 50. Ajută proba: 41 + 8 = 49, nu 53.
 - **Greșește cât lipsește până la zecea rotundă.** La 28 spune că îi lipsesc 3 până la 30. Întrebarea: „Care e perechea lui 8?” E 2.
 - **La greu scoate cifra unităților în loc de cât lipsește.** 465 + 28 iese 487: a pus 30 și a scos 8, în loc de 2. Întrebarea: „Cât îi lipsește lui 28 până la 30?”
 - **Verificarea care le prinde pe toate:** estimarea înainte de calcul („între ce zeci iese?”) și proba cu operația inversă: 45 − 7 trebuie să dea înapoi 38.
@@ -171,10 +167,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
 
-
-**Magazinul fără mărunțiș.** Materiale: materialul 5, decupat: etichetele de preț (pagina 1), bancnotele de 10 lei (pagina 2, printată de trei ori: ajung pentru 4 cumpărători × 10 bancnote = 40) și monedele de 1 leu (pagina 3). În loc de monede merg și nasturi sau jetoane. Pe masă pui etichetele, cu fața în sus. Un copil e vânzătorul și ține cutia cu monede. Ceilalți sunt cumpărători și primesc fiecare 10 bancnote, adică 100 de lei.
+**Magazinul fără mărunțiș.** Materiale: materialul 5, decupat: etichetele de preț (pagina 1), bancnotele de 10 lei (pagina 2, printată de trei ori: 4 cumpărători × 10 bancnote = 40) și monedele de 1 leu (pagina 3). În loc de monede merg și nasturi sau jetoane. Pe masă pui etichetele, cu fața în sus. Un copil e vânzătorul și ține cutia cu monede. Ceilalți sunt cumpărători și primesc fiecare 10 bancnote, adică 100 de lei.
 Pe rând, fiecare cumpărător alege un lucru și spune tot drumul cu voce tare: „Am 100 de lei. Acuarelele costă 28. Dau 30 și primesc 2 înapoi. Îmi rămân 72.” Vânzătorul verifică, dă restul în monede, iar cumpărătorul își numără banii: 7 bancnote și 2 monede fac 72. La a doua cumpărătură: „Am 72. Pixul costă 19. Dau 20 și primesc 1. Îmi rămân 53.” Dacă cumpărătorul greșește socoteala, dă rândul mai departe. După fiecare tură, vânzătorul devine cumpărător, iar vecinul lui devine vânzător. Jocul e metoda, făcută cu mâinile: 100 − 28 = 100 − 30 + 2 = 72.
 
 **Scara (fără materiale, bun de încălzire).** Spui un număr de pornire, de exemplu 23. Pe rând, fiecare copil adaugă 9 și spune tot drumul: „plus zece, minus unu: 32”. Următorul: „plus zece, minus unu: 41”. Cine greșește sau se oprește iese din rând până la tura următoare. Varianta grea: strigi pe sărite „plus nouă!” sau „minus opt!”.

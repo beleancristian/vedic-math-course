@@ -93,8 +93,6 @@ Un triplet combinat cu el însuși: (3, 4, 5) cu (3, 4, 5) dă 16 − 9 = 7, apo
 Întrebarea pe care și-o pune copilul: „Fac pătratele celor două mici și le adun. Dă exact pătratul celui mare?”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Triunghiul din caiet (5 minute).**
 „În caiet, pe liniile pătrățelelor, desenați un colț: 3 pătrățele în sus și 4 pătrățele spre dreapta. Uniți capetele cu o linie oblică.” Apoi: „Cât de lungă e linia oblică, în pătrățele?” Fiecare pune fâșia de hârtie pe linia oblică și însemnează lungimea cu creionul. Apoi așază fâșia pe o linie a caietului. Răspunsul pe care îl cauți: exact 5 pătrățele. „Încercați cu 2 în sus și 3 spre dreapta.” De data asta linia oblică iese între 3 și 4 pătrățele, nu fix. „Deci 3, 4, 5 au ceva special.”
@@ -110,8 +108,6 @@ Scrii (6, 8, 10). „E triplet?” Da: 36 + 64 = 100. „Seamănă cu cineva?”
 
 **Momentul 5. Fabrica de triplete (10 minute).**
 Arăți materialul 2. „Alegem două numere: m = 2 și n = 1. Primul număr: 2 × 2 − 1 × 1. Al doilea: 2 × 2 × 1. Al treilea: 2 × 2 + 1 × 1.” Copiii calculează: 3, 4, 5. „Pe cine am fabricat?” Apoi m = 3 și n = 2, tot împreună: 9 − 4 = 5; 2 × 3 × 2 = 12; 9 + 4 = 13. Apoi jocul „Fabrica de triplete” (secțiunea 7), cu partea C din fișă, cât ține timpul.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 6. Exersăm (dacă mai e timp).**
 Exercițiile de la secțiunea 6: ușor, apoi mediu. La ușor, fiecare răspuns se face cu tabelul pătratelor. La mediu, copilul spune familia și de câte ori: „(7, 24, 25) de trei ori.” Oralele le folosești între exerciții, cu toată grupa. Ce nu se face rămâne pentru ora următoare.
@@ -206,8 +202,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Fabrica de triplete.** Pentru 5 copii. Materiale: două zaruri (o pereche care circulă ajunge; dacă aveți, câte două de copil), partea C din fișa copilului, tabelul pătratelor, tabla.
 

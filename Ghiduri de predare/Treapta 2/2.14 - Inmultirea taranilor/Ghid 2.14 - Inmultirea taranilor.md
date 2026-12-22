@@ -70,8 +70,6 @@ Nu e o metodă pe care o alegi pentru viteză. O folosești ca joc, ca verificar
 Exemplul de „nu”: 98 × 97. Cu tabelul: stânga 97, 48, 24, 12, 6, 3, 1, adică șapte rânduri; dreapta 98, 196, 392, 784, 1568, 3136, 6272; se păstrează 98, 3136 și 6272, iar suma e 98 + 3136 + 6272 = 9506. Cu „Aproape de 100” iese în câteva secunde: 97 − 2 = 95 și 3 × 2 = 6, scris 06, deci 9506. Nici 6 × 7 nu cere tabel: e în tablă. Întrebarea pe care și-o pune copilul: „Vreau răspunsul repede? Atunci aleg altă metodă. Vreau să verific pe alt drum sau să mă joc? Atunci tabelul.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți pe abac 13 × 24.” Copiii lucrează cum știu. Scrii rezultatul mare, într-un colț al tablei: 312. Apoi o încălzire rapidă, fără scris: „Dublul lui 24?” 48. „Dublul lui 48?” 96. „Dublul lui 96?” 192. „Jumătatea lui 12?” 6. „Și jumătatea lui 13?” Unii spun „6 și jumătate”. „Bine. Dar dacă nu vrei jumătăți? Câte întregi încap?” 6, și rămâne 1.
@@ -86,8 +84,6 @@ Mai departe, la fel, cu copiii care spun numerele: 6 coșuri de 48 dau 3 coșuri
 „Uitați-vă în stânga: 13, 6, 3, 1. Pe ce rânduri a rămas un coș deoparte?” La 13 și la 3 (și ultimul coș, la 1). „Și la 6?” Nimic. „Ce au la fel 13, 3 și 1?” Sunt impare. „Și 6?” Par. Regula o spun copiii: „Unde stânga e impară, rândul rămâne. Unde e pară, se taie.” Tai pe tablă rândul cu 6. Arăți materialul 1, „13 × 24 cu tabelul țăranului”.
 Acum copiii verifică regula pe un exercițiu nou: „5 × 23. Jumătate din voi pe abac, jumătate cu tabelul.” Cu tabelul: 5 și 23; 2 și 46, se taie; 1 și 92. Rămân 23 + 92 = 115. Pe abac: tot 115.
 Dacă grupa merge repede, o întrebare pentru cei mari: „Faceți pe abac 6 × 48 și 3 × 96.” Amândouă dau 288: jumătate într-o parte, dublu în cealaltă, iese la fel.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 4. Exersăm (10 minute).**
 Împarți fișa „Tabelul țăranului” (materialul 3). Prima căsuță, 5 × 23, e modelul pe care tocmai l-ați făcut. Copiii completează pe rând: stânga jumătate, dreapta dublul, până la 1; taie rândurile pare; adună; fac aceeași înmulțire pe abac. Spune-le dinainte că nu se umplu mereu toate cele cinci rânduri: te oprești la 1. Cine termină fișa trece la exercițiile de la secțiunea 6.
@@ -183,8 +179,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Țăranii la târg.** Materiale: cartonașele de la materialul 4 (o pagină, 10 cartonașe, printată o singură dată și decupată), 5 foi A4 albe și 5 markere groase, câte una de copil. Cei cinci copii stau în rând, fiecare cu foaia și markerul lui; fiecare copil e un rând din tabel. Primul copil trage un cartonaș, scrie pe foaie cele două numere (stânga și dreapta) și le spune cu voce tare. Al doilea scrie jumătatea din stânga (fără rest) și dublul din dreapta, le spune, și tot așa. Pe toate cartonașele, la al cincilea copil în stânga ajunge exact 1. La semnalul tău, „Pară, jos!”, copiii cu număr par în stânga se așază. Cei rămași în picioare își citesc numerele din dreapta, iar toată grupa le adună. Tu verifici pe abac. La runda următoare, primul copil trece la coada rândului, așa că fiecare ajunge pe rând și primul, și ultimul.
 

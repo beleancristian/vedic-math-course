@@ -58,15 +58,13 @@ Ca să împartă la 4, copilul înjumătățește de două ori: 36, apoi 18, apo
 
 - **Unde se potrivește.** Planurile de lecție ale modulului R pomenesc tabla lui 5 ca „ori 10, apoi jumătate” și tabla lui 6 ca „ori 3, apoi ori 2”, dar nu e confirmat că așa se predă la clasă. Întreabă copiii dacă au auzit-o: dacă da, au mutat deja numere dintr-o parte în alta, fără să-i dea un nume. Înmulțirea cu 10 pe abac înseamnă că cifrele se mută cu o tijă spre stânga. Metoda duce exercițiul spre un număr rotund, unde rămâne de făcut un singur produs din tablă. La 35 × 18, pe abac sunt patru produse din tablă (3 × 1, 3 × 8, 5 × 1, 5 × 8); cu perechea ușoară e unul singur, 7 × 9. Abacul rămâne verificarea: la primele exerciții, rezultatul din cap se verifică pe abac.
 - **Unde nu se potrivește.** Pe abac numerele se pun așa cum sunt date; nimeni nu le schimbă înainte. Aici primul lucru pe care îl faci e să schimbi exercițiul. Copilul trebuie să știe sigur că perechea nouă dă același rezultat, altfel nu are încredere în ea. Ce îi spui: „Pe abac pui numerele cum le primești. Din cap ai voie să le schimbi, dar numai așa: unul crește de două ori, celălalt scade de două ori.”
-- **La virgulă (doar Y).** Înmulțiri cu virgulă pe abac nu sunt în modulul Y scris; virgula apare acolo la adunare și scădere. Copilul nu are deci un drum pe abac cu care să compare 0,25 × 36. Verifică așa: „un sfert din 36” e 9, iar invers, 9 × 4 = 36. Dacă ai acces la materialele video ale modulului Y, te uiți acolo cum se fac înmulțirile cu virgulă; dacă nu, lucrezi doar cu numere întregi.
+- **La virgulă (doar Y).** Înmulțiri cu virgulă pe abac nu sunt în modulul Y scris; virgula apare acolo la adunare și scădere. Copilul nu are deci un drum pe abac cu care să compare 0,25 × 36. Verifică așa: „un sfert din 36” e 9, iar invers, 9 × 4 = 36. Dacă în materialele video ale modulului Y apar și înmulțiri cu virgulă, te uiți acolo cum se fac.
 
 ### Când NU se folosește
 
 35 × 17. 17 e impar: jumătatea lui e 8,5, iar 70 × 8,5 nu e mai ușor. Aici copilul lucrează pe abac: 35 × 17 = 595. Nici 23 × 18 nu câștigă nimic: 23 dublat e 46, care nu e rotund, iar 46 × 9 = 414 e la fel de greu ca exercițiul de la început. Întrebarea pe care și-o pune copilul: „Dacă îl dublez pe unul, iese un număr rotund? Iar celălalt se înjumătățește fără rest? Dacă nu, fac altfel.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Puneți 35 × 18 pe abac.” Copiii lucrează cum știu. Scrii 35 × 18 pe tablă și aștepți rezultatul de la toți: 630. Îl scrii mare. Apoi: „Acum, fără abac: cât face 70 × 9?” Răspund repede: 630. Scrii 70 × 9 = 630 sub primul. „Ce observați?” Același rezultat. „E o întâmplare? Cum ajungem de la 35 la 70?” Dublu. „Și de la 18 la 9?” Jumătate. Mai încercați una, ca să vadă că nu e o întâmplare: jumătate din grupă face 45 × 16 pe abac, cealaltă jumătate face 90 × 8 din cap. Amândouă dau 720. Abia acum arăți materialul 2, „35 × 18 = 70 × 9”, și spuneți regula împreună: „Dublu aici, jumătate acolo.”
@@ -79,8 +77,6 @@ Dacă ai o ciocolată adevărată, o arăți. Dacă nu, desenezi pe tablă un dr
 
 **Momentul 4. Perechile mari (7 minute).**
 Scrii 25 × 36. „Ce prieten îi trebuie lui 25?” 4. „Are 36 un 4 ascuns în el?” Îi lași să caute. Ajung la 36 = 4 × 9. „Deci ce facem?” 25 cu 4 fac 100, rămâne 9: 100 × 9 = 900. Cine nu vede 4-ul poate merge pas cu pas, dublu și jumătate de două ori: 50 × 18, apoi 100 × 9. Tot 900. Apoi 125 × 24. „Ce prieten îi trebuie lui 125?” 8. „Unde e 8-ul în 24?” 24 = 8 × 3. Deci 1000 × 3 = 3000. Arăți materialul 3, partea de jos. Un copil verifică 25 × 36 pe abac.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Împarți fișa „Caută perechea ușoară” (materialul 5). Prima căsuță e modelul. Printre ele e o capcană, 35 × 17: acolo copilul scrie NU și face exercițiul pe abac. Primele două rezultate se verifică pe abac. Cine termină fișa trece la exercițiile de la secțiunea 6: ușor, apoi mediu, apoi greu. Înainte de greu îi dai materialul 4 și îi arăți pe scurt 75 × 28. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -176,8 +172,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Perechile prietene (joc de memorie).** Materiale: cartonașele de la materialul 6. Prima pagină e pentru toată grupa: câte trei de 2, 5, 4, 25, 8 și 125, plus 7 și 13, care nu au pereche. Cartonașele stau cu fața în jos. Pe rând, fiecare copil întoarce două. Dacă produsul lor e exact 10, 100 sau 1000, copilul spune produsul cu voce tare („4 cu 25, o sută!”), păstrează cartonașele și mai întoarce o dată. Dacă nu, le întoarce la loc și vine rândul vecinului. 8 cu 25 fac 200, care e rotund, dar nu e pereche prietenă: nu se păstrează. Câștigă cine are cele mai multe perechi.
 

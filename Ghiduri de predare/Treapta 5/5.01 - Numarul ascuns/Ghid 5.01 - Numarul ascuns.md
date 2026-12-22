@@ -72,8 +72,6 @@ Nici x² = 49 (x înmulțit cu el însuși) nu e pentru metoda asta: nu ai o în
 Întrebarea pe care și-o pune copilul: „x apare o singură dată și nu e înmulțit cu el însuși? Atunci desfac de la coadă. Altfel, caut altă cale.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (5 minute).**
 „Puneți 37 pe abac. Cât trebuie să adăugați ca să ajungeți la 100?” Copiii spun 63 (toate din 9 și ultimul din 10). „Adăugați 63.” Pe abac iese 100. Scrii pe tablă: x + 37 = 100. „x e numărul pe care nu-l știam. L-ați aflat deja: x = 63.” Apoi două povești, spuse cu voce tare: „Am avut niște lei, am cheltuit 17 și mi-au rămas 25. Câți am avut?” (42, pentru că 25 + 17 = 42). „Șase copii au primit la fel de multe bomboane, 42 în total. Câte a primit fiecare?” (7). Le scrii: x − 17 = 25 și 6x = 42. „6x înseamnă 6 ori x.”
@@ -86,8 +84,6 @@ Arăți materialul 2, „Balanța stă dreaptă”, cu panourile 2 și 3 acoperi
 
 **Momentul 4. Ce se desface întâi? (7 minute).**
 „Dimineața vă puneți întâi șoseta, apoi pantoful. Seara ce scoateți întâi?” Pantoful. „La fel la numărul ascuns: ce s-a făcut ultima dată, desfaci primul.” Scrii x ÷ 4 + 3 = 10. „Ce i s-a făcut lui x?” Împărțit la 4, apoi plus 3. „Ce desfacem întâi?” Plus 3: 10 − 3 = 7. Apoi împărțit la 4, deci înmulțim: 7 × 4 = 28. Un copil verifică pe abac: 28 ÷ 4 + 3 = 10. Apoi greșeala, arătată de tine: „Un copil a făcut așa la 2x + 6 = 20: 20 ÷ 2 = 10, apoi 10 − 6 = 4. Verificați-l.” Pun 4: 2 × 4 + 6 = 14, nu 20. „Ce a greșit?” Ordinea. Corect: 20 − 6 = 14; 14 ÷ 2 = 7. Dacă grupa merge repede, arăți partea de jos a materialului 1: 4(2x + 3) = 44. „Ce se face ultima dată la o paranteză?” Înmulțirea cu 4, deci o desfaci prima.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 „Fișa copilului” (materialul 3), exercițiul 1. Regula e una singură: nicio ecuație nu e gata până nu scrii verificarea, cu numărul pus în locul lui x. Cine termină face exercițiile 2 și 3 de pe fișă, apoi exercițiile de la secțiunea 6: ușor, apoi mediu; greul e pentru cine a văzut paranteza. Oralele le folosești între exerciții, cu toată grupa: „x plus 12 fac 35. Cât e x?”
@@ -184,8 +180,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Mașina de numere.** Materiale: câte o tăbliță sau o foaie și un marker pentru fiecare copil. Un copil e „mașina”: se gândește la un număr de la 1 la 12 și îl scrie într-un colț al tăbliței, ascuns, ca să nu-l uite. Apoi spune cu voce tare ce face cu el, în doi sau trei pași: „L-am înmulțit cu 4, am adunat 7 și mi-a ieșit 35.” Ceilalți patru scriu pe tăbliță numărul ascuns și ridică toți odată tăblițele. Mașina își arată numărul și toți verifică împreună: pun numărul în povestea mașinii și calculează (4 × 7 + 7 = 35). Fiecare răspuns corect primește un punct. Mașina primește un punct dacă cel puțin trei au ghicit, ca să nu aleagă pași încâlciți. Regula pentru mașină: împarte doar dacă iese exact. Rolul de mașină trece la următorul copil. Cu 5 copii, fiecare e mașină o dată: 5 runde, cam 10 minute.
 

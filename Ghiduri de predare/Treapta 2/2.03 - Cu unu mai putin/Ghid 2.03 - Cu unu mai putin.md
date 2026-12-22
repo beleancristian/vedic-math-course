@@ -18,7 +18,7 @@ _Pentru cine predă. Tot ce îți trebuie pentru lecție e aici: ce predai, cum,
 Două idei, nu mai multe:
 
 1. **99 e 100 fără unu, iar 9 e 10 fără unu.** Deci înmulțești cu numărul rotund și scoți numărul o dată: 87 × 99 e 8700 − 87. La 19, 29, 49 e la fel: rotunjești în sus, apoi scoți o dată.
-2. **La 9, 99 și 999, scăderea se poate citi direct.** În stânga scrii numărul cu unu mai puțin, în dreapta cât îi lipsește până la 10, 100 sau 1000. Dreapta are atâtea cifre câți de 9 sunt. Merge doar când numărul nu e mai lung decât nouarii (numerele scrise numai cu cifra 9).
+2. **La 9, 99 și 999, scăderea se poate citi direct.** În stânga scrii numărul cu unu mai puțin, în dreapta cât îi lipsește până la 10, 100 sau 1000. Dreapta are atâtea cifre câți de 9 sunt. Merge doar când numărul nu e mai lung decât nouarii.
 
 **Semnul că a înțeles:** la 64 × 99 spune din cap „63... 36”, adică 6336, fără abac. La 47 × 999 scrie singur 047 înainte să calculeze. Iar la 234 × 99 spune că scurtătura nu merge, pentru că 234 are trei cifre și 99 doar doi de 9.
 
@@ -64,8 +64,6 @@ Scurtătura merge doar când numărul are cel mult atâtea cifre câți de 9 are
 234 × 99. Numărul are trei cifre, iar 99 doar doi de 9. Dacă aplici scurtătura, iese 233 și 766, adică 233766, mult prea mult: 234 × 100 e doar 23400. Aici faci ca la prima idee: 234 × 100 = 23400, apoi 23400 − 234 = 23166. Nici 87 × 98 nu e pentru lecția de azi: 98 nu e format numai din 9. Pentru 98 copilul folosește „Aproape de 100”: 87 − 2 = 85; 13 × 2 = 26; rezultat 8526. Întrebarea pe care și-o pune copilul: „Celălalt număr e 9, 99 sau 999? Numărul meu are cel mult atâtea cifre câți de 9 sunt? Dacă da, scurtătura. Dacă e 19, 29, 49, rotunjesc în sus și scot o dată.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de la tabla lui 9 (5 minute).**
 „Spuneți-mi tabla lui 9, de la 2 × 9.” Scrii rândurile pe tablă, unul sub altul, până la 9 × 9. „Uitați-vă la 7 × 9 = 63. Ce legătură are 6 cu 7?” Răspunsul pe care îl cauți: e cu unu mai puțin. „Și 3 cu 7?” Fac 10 împreună, sunt prieteni mari. „Merge și la 4 × 9?” Copiii verifică: 3 și 6, adică 36. Îi lași să verifice singuri toate rândurile. Arăți materialul 1.
@@ -78,8 +76,6 @@ Scurtătura merge doar când numărul are cel mult atâtea cifre câți de 9 are
 
 **Momentul 4. La 999 și zeroul din față (6 minute).**
 „763 × 999. Câte cifre stau în dreapta?” Trei, câți de 9 sunt. Stânga 762, dreapta 237: 762237. „Verificăm: 762 + 237?” 999. Apoi: „47 × 999.” Unii copii scriu 46 și 53. Întrebi: „Cât face 47 × 1000?” 47000. „Deci câte cifre are rezultatul?” Cinci. „4653 are patru. Unde lipsește ceva?” Ajung la ideea că 47 se scrie 047: stânga 46, dreapta 953, rezultat 46953. Ultimul: „98 × 99.” Dreapta e 2. „Câte cifre stau în dreapta?” Două, deci 02: 9702. Arăți materialul 4.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Cu unu mai puțin” (materialul 5). Prima căsuță e rezolvată, ca model. Copiii completează pe rând: stânga, dreapta, rezultatul. Primele două le verifică pe abac; de acolo încolo, cu „stânga plus dreapta fac 99”. Cine termină fișa trece la exercițiile de la secțiunea 6: întâi mediu (×99), apoi ușor (×9, ori 10 și scot o dată), apoi greu.
@@ -180,10 +176,8 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
 
-
-**Ștafeta lui 99.** Fără materiale. Cinci copii în rând. Tu spui un număr de două cifre, de exemplu 64. Primul copil spune stânga (63), al doilea dreapta (36), al treilea tot rezultatul (6336), al patrulea verifică cu voce tare, stânga plus dreapta, și spune „bate” (fac baza: 99 sau 999) sau „nu bate”, iar al cincilea spune următorul număr. După fiecare număr, toți se mută cu un loc, ca fiecare să treacă prin toate rolurile. Numerele, cu rezultatele pentru tine: 64 × 99 = 6336; 83 × 99 = 8217; 71 × 99 = 7029; 45 × 99 = 4455; 98 × 99 = 9702; 36 × 99 = 3564; 27 × 99 = 2673. Mai încolo spui 999 în loc de 99, sau un număr scurt, ca să apară zeroul din față: 58 × 999 = 57942; 312 × 999 = 311688; 7 × 99 = 693.
+**Ștafeta lui 99.** Fără materiale. Cinci copii în rând. Tu spui un număr de două cifre, de exemplu 64. Primul copil spune stânga (63), al doilea dreapta (36), al treilea tot rezultatul (6336), al patrulea verifică cu voce tare, stânga plus dreapta, și spune „bate” (fac 99, iar la înmulțirea cu 999 fac 999) sau „nu bate”, iar al cincilea spune următorul număr. După fiecare număr, toți se mută cu un loc, ca fiecare să treacă prin toate rolurile. Numerele, cu rezultatele pentru tine: 64 × 99 = 6336; 83 × 99 = 8217; 71 × 99 = 7029; 45 × 99 = 4455; 98 × 99 = 9702; 36 × 99 = 3564; 27 × 99 = 2673. Mai încolo spui 999 în loc de 99, sau un număr scurt, ca să apară zeroul din față: 58 × 999 = 57942; 312 × 999 = 311688; 7 × 99 = 693.
 
 **Magazinul cu prețuri în 9.** Materiale: patru obiecte mici de pe masă (un creion, o gumă, un caiet, o riglă) și patru bilețele scrise de mână: 9 lei, 19 lei, 29 lei, 49 de lei. Un copil e casierul, ceilalți patru cumpără: „trei bucăți din cel de 19 lei”. Casierul spune totalul cu „rotunjesc și scot”: 3 × 20 = 60, minus 3, adică 57. Cumpărătorul verifică pe abac. După fiecare cumpărătură, casierul se schimbă. Comenzile, cu totalurile pentru tine: 7 × 9 = 63; 3 × 19 = 57; 4 × 29 = 116; 2 × 49 = 98; 6 × 19 = 114; 5 × 29 = 145; 3 × 49 = 147.
 

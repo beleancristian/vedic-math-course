@@ -80,8 +80,6 @@ Privirea înainte merge la orice înmulțire. „Când nu” înseamnă aici „
 Întrebarea pe care și-o pune copilul: „Au numerele un tipar? Tiparul îmi dă direct prima parte. Nu au? Privirea înainte.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Faceți 73 × 7 pe abac. Începeți cu 7 × 7.” După ce au pus 49, îi oprești: „Dacă ar trebui să spuneți acum rezultatul cu voce tare, cu ce ați începe?” Cei mai mulți spun „patru sute...”. „Continuați cu 3 × 7.” Pe abac iese 511. „Ce s-a întâmplat cu 4?” S-a făcut 5. „Deci «patru sute» era greșit. Pe abac, bilele au reparat singure. Dacă o spuneam cu voce tare, n-o mai puteam lua înapoi. Ce trebuia să știm înainte să vorbim?” Răspunsul pe care îl cauți: ce vine din 21, adică cele 2 zeci.
@@ -94,8 +92,6 @@ Scrii 23 × 14. „Cum ați făcut-o la Vertical și încrucișat?” 2, apoi 31
 
 **Momentul 4. A doua privire (5 minute).**
 Scrii 38 × 29. „Fiecare pe foaie, fără să vorbiți.” Unii vor scrie 1002. Nu spui încă cine are dreptate. Faceți împreună suma cifrelor: 38 dă 2, 29 dă 2, 2 × 2 = 4; 1002 dă 3. „Ceva nu e bine. Unde?” Bucățile: 6, 43, 72. „Ce vine din dreapta peste cruce?” 7: 43 + 7 = 50. „Și acum, din cruce peste stânga?” 5, nu 4. 6 + 5 = 11. Rezultatul: 1102, iar 1102 dă 4. Arăți materialul 3, „A doua privire”. Copiii spun regula cu cuvintele lor: „Dacă unitățile crucii și zecile din dreapta fac 10, mai trece 1.”
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Spune de la prima cifră” (materialul 4): copilul scrie bucățile, câte cifre are rezultatul, apoi rezultatul cifră cu cifră, de la stânga, fără radieră. Cine termină fișa face exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. La ușor, verificarea se face pe abac; de la mediu încolo, cu suma cifrelor. Oralele le spui cu toată grupa, între exerciții sau la final: copiii răspund cu voce tare, de la prima cifră.
@@ -192,8 +188,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Fără radieră.** Materiale: cartonașele de la materialul 5 (12 înmulțiri); câte o foaie albă și un marker de copil, fără radieră. Arăți un cartonaș timp de trei secunde, apoi îl întorci. Copiii scriu rezultatul cifră cu cifră, de la stânga; o cifră scrisă nu se mai taie. Rezultat corect, fără nicio cifră tăiată: două puncte. Rezultat corect, cu o cifră tăiată și rescrisă alături: un punct. La final, fiecare copil spune la ce exercițiu a tăiat și de ce. Aproape mereu răspunsul e „nu m-am uitat înainte”. Cartonașele merg în ordine: întâi cele cu o cifră (1-4), apoi cele la care ajunge o privire (5-8), apoi cele cu a doua privire (9-12).
 

@@ -57,11 +57,9 @@ La oglindă: (20 + 7) × (80 + 7) = 20 × 80 + 20 × 7 + 7 × 80 + 7 × 7 = 1600
 43 × 48: unitățile fac 11, nu 10. 43 × 57: unitățile fac 10, dar în față sunt 4 și 5, cifre diferite. 24 × 24: în față e la fel, dar unitățile fac 8. Pentru toate acestea copilul înmulțește pe abac sau din cap, cu cele patru produse. Întrebarea pe care și-o pune: „În față e aceeași cifră? Unitățile fac 10? Dacă răspund de două ori da, merge.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (7 minute).**
-„Faceți pe abac 43 × 47, cum ați învățat.” Aștepți să termine toți (cine termină repede rezolvă exercițiul următor): 2021. „Acum 40 × 50.” 2000. „Și 3 × 7?” 21. „Ce observați la 2021?” Răspunsul pe care îl cauți: e 2000 și încă 21. Mai faceți unul la fel: 62 × 68 = 4216, iar 60 × 70 = 4200 și 2 × 8 = 16. Apoi întrebi: „Ce au la fel 43 și 47? Dar 62 și 68?” Aceeași cifră în față. „Și unitățile?” 3 și 7, 2 și 8: fac 10, sunt prietenii mari. „20 e 4 ori cât? Și 42 e 6 ori cât?” 5 și 7. Copiii ajung singuri la „cifra din față ori următoarea”. La final arăți materialul 2, „Pe abac: 43 × 47”. Dacă un copil n-a ajuns încă la înmulțirea cu două cifre pe abac, stă lângă un coleg care a ajuns și citește el numărul de pe abac.
+„Faceți pe abac 43 × 47, cum ați învățat.” Aștepți să termine toți: 2021. „Acum 40 × 50.” 2000. „Și 3 × 7?” 21. „Ce observați la 2021?” Răspunsul pe care îl cauți: e 2000 și încă 21. Mai faceți unul la fel: 62 × 68 = 4216, iar 60 × 70 = 4200 și 2 × 8 = 16. Apoi întrebi: „Ce au la fel 43 și 47? Dar 62 și 68?” Aceeași cifră în față. „Și unitățile?” 3 și 7, 2 și 8: fac 10, sunt prietenii mari. „20 e 4 ori cât? Și 42 e 6 ori cât?” 5 și 7. Copiii ajung singuri la „cifra din față ori următoarea”. La final arăți materialul 2, „Pe abac: 43 × 47”. Dacă un copil n-a ajuns încă la înmulțirea cu două cifre pe abac, stă lângă un coleg care a ajuns și citește el numărul de pe abac.
 
 **Momentul 2. Regula (7 minute).**
 Arăți materialul 1, „Unitățile fac zece”, cu jumătatea de jos acoperită. „Întâi verificăm tiparul: în față aceeași cifră, unitățile fac 10. Apoi stânga: cifra din față ori următoarea. Apoi dreapta: unitățile înmulțite. Și le lipim.” Copiii încearcă pe caiet: 53 × 57, apoi 36 × 34, apoi 25 × 25. La primul, un copil verifică pe abac. Răspunsurile: 53 × 57 = 3021; 36 × 34 = 1224; 25 × 25 = 625. La 36 × 34 întrebi: „Contează că 6 e primul și 4 al doilea?” Nu contează.
@@ -71,8 +69,6 @@ Scrii 41 × 49. Lași copiii să calculeze singuri. Mulți scriu 209. Nu le spui
 
 **Momentul 4. Are tipar sau n-are? (8 minute).**
 Împarți cartonașele de pe prima pagină (materialul 5). „Faceți două grămezi: are tipar și n-are tipar. La fiecare cartonaș spuneți cu voce tare: în față e la fel? Unitățile fac 10?” Pe cele fără tipar le discutați pe rând: la 43 × 48 unitățile fac 11, la 43 × 57 cifrele din față diferă, la 24 × 24 unitățile fac 8. Apoi copiii își împart cartonașele cu tipar și le calculează. Primele cinci se verifică pe abac. Răspunsurile sunt la secțiunea 8.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (10 minute).**
 Întâi fișa copilului (materialul 4): la fiecare rând încercuiește DA sau NU, apoi completează. Căsuța din dreapta are două locuri, ca să nu uite zeroul. Apoi exercițiile de la secțiunea 6, ușor și mediu, cât ajunge fiecare. Înainte de mediu, arăți pe tablă 153 × 157: „Ce e la fel la ambele, în afară de ultima cifră?” 15. „15 ori următorul?” 15 × 16 = 240. Dreapta 21. Rezultat 24021. Produsele vecinilor sunt în colțul fișei. Nivelul greu e oglinda: îl dai doar copilului care termină repede, cu materialul 3 (secțiunea 5), sau îl lași pentru ora următoare.
@@ -169,8 +165,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Perechea de tipar.** Materiale: cartonașele de pe a doua pagină a materialului 5 (20 de numere, fiecare cu un partener cu care face tipar: 43 cu 47, 62 cu 68, 85 cu 85, 41 cu 49, 36 cu 34, 71 cu 79, 53 cu 57, 94 cu 96, 22 cu 28, 15 cu 15). Înainte de joc alegi din pachet atâtea perechi câți jucători sunt, le amesteci și dai fiecăruia un cartonaș. Cu grupa de 5 intri și tu în joc, ca să iasă 6 jucători și 3 perechi. La semnal, fiecare își caută partenerul: aceeași cifră în față, unitățile fac 10. Perechea calculează împreună produsul și îl scrie pe tablă. Altă pereche verifică pe abac. Apoi strângi cartonașele și joacă din nou, cu alte perechi. Pentru cei rapizi, poți pune în pachet și perechi-oglindă, de exemplu 27 cu 87.
 
@@ -198,4 +192,4 @@ Toate sunt în folderul `Materiale/`, lângă acest ghid, ca PDF pentru print (A
 
 ## 9. Ce urmează după această lecție
 
-Tiparul de azi are un caz special cu lecția lui: numerele terminate în 5 înmulțite cu ele însele (2.07), unde dreapta e mereu 25. Urmează „valoarea medie” (2.08), o altă familie de numere cu tipar, apoi înmulțirea care merge la orice numere, vertical și încrucișat (2.09), exact pentru cazuri ca 43 × 57 de la închidere. Verificarea prin suma cifrelor (2.12) va da copiilor încă o cale de a prinde greșeala cu 43 × 48, pe care estimarea n-o prinde.
+Tiparul de azi are un caz special cu lecția lui: numerele terminate în 5 înmulțite cu ele însele (2.07), unde dreapta e mereu 25. Urmează „La mijloc” (2.08), o altă familie de numere cu tipar, apoi înmulțirea care merge la orice numere, vertical și încrucișat (2.09), exact pentru cazuri ca 43 × 57 de la închidere. Verificarea prin suma cifrelor (2.12) va da copiilor încă o cale de a prinde greșeala cu 43 × 48, pe care estimarea n-o prinde.

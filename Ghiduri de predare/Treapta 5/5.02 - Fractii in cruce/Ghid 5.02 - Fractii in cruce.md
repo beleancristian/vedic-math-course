@@ -81,8 +81,6 @@ La comparare, ambele fracții se aduc la numitorul 63: 3/7 = 27/63 și 4/9 = 28/
 Când numitorii sunt egali: 2/7 + 3/7. Aduni doar sus: 5/7. Crucea ar da (2 × 7 + 7 × 3)/49 = 35/49, pe care trebuie apoi să-l simplifici. La fel când un numitor intră de un număr întreg de ori în celălalt: 1/4 + 3/8. 4 intră în 8, deci 1/4 = 2/8, iar 2/8 + 3/8 = 5/8. Crucea dă (1 × 8 + 4 × 3)/32 = 20/32 = 5/8, cu o simplificare în plus. Întrebarea pe care și-o pune copilul: „Numitorii sunt la fel, sau unul intră în celălalt? Atunci aduc la numitorul mare. Altfel, crucea.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 ### Prima oră: adunarea, scăderea și compararea
 
@@ -100,8 +98,6 @@ Scrii mare 2/3 + 4/5, una lângă alta. „Care numere au dat 15?” 3 și 5: tr
 
 **Momentul 5. Care e mai mare? (6 minute).**
 Scrii 3/7 și 4/9. „Care e mai mare? Ridicați mâna, fără să calculați.” De obicei grupa se împarte. „Hai să le aducem la bucăți la fel. Jos ar fi 63. Câte bucăți de 63 are 3/7?” 3 × 9 = 27. „Și 4/9?” 4 × 7 = 28. „Mai avem nevoie de 63?” Nu, e la fel la amândouă. Arăți materialul 3, „Care e mai mare?”. Regula o spun copiii: produsul stă deasupra fracției al cărei numărător a intrat în el. Încă una împreună: 5/8 sau 7/11. 5 × 11 = 55 și 7 × 8 = 56, deci 7/11, la mustață.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 6. Exersăm (8 minute).**
 Fișa „Fracții în cruce” (materialul 6, prima pagină). Cine o termină trece la exercițiile de la secțiunea 6, ușor, apoi mediu. Înainte de fiecare adunare, estimarea spusă cu voce tare: „trece de 1” sau „nu trece de 1”.
@@ -221,8 +217,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Scara fracțiilor.** Materiale: cartonașele de la materialul 7 (20 de fracții, printate o dată și decupate) și câte o foaie de ciorne de copil. Fiecare dintre cei 5 copii trage un cartonaș. Toți trebuie să se așeze în rând, de la fracția cea mai mică la cea mai mare, fără să treacă la zecimale. Doi vecini își compară fracțiile prin cruce, cu voce tare („3 ori 9 fac 27, 4 ori 7 fac 28, treci în dreapta mea”), și schimbă locul dacă trebuie. Tu cronometrezi. La final, grupa verifică fiecare pereche de vecini. Se trag cartonașe noi și se încearcă un timp mai bun. Un pachet ajunge pentru 4 runde; apoi se amestecă din nou.
 

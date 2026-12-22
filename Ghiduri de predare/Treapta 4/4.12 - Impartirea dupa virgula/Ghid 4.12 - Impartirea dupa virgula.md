@@ -98,8 +98,6 @@ Rotunjirea: 59,1917 stă între 59,191 și 59,192. Până la 59,192 sunt 3 zecim
 Întrebarea pe care și-o pune copilul: „Împărțitorul are drum scurt, prin dublare sau înjumătățire? Dacă nu, începe cu 1? Atunci împărțire lungă. Altfel, împart pe un rând și trec de virgulă.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Ce facem cu restul? (7 minute).**
 „Faceți pe un rând 986 ÷ 42, cum știți.” Aștepți: 23 rest 20. Un copil verifică pe abac: 23 × 42 + 20 = 986. Apoi povestea: „Avem 986 de lei de împărțit la 42 de copii. Fiecare primește 23 de lei și rămân 20 de lei. Îi ținem în buzunar?” Copiii spun că se pot împărți și ei. „Cum? 20 de lei nu ajung pentru câte un leu de copil.” Îi lași să caute. Răspunsul pe care îl cauți: îi schimbăm în monede de 10 bani. „Câte monede de 10 bani sunt 20 de lei?” 200. „Împărțiți 200 de monede la 42 de copii.” 4 de copil, pentru că 4 × 42 = 168, și rămân 32 de monede. „Deci cât primește fiecare?” 23 de lei și 40 de bani, adică 23,4 lei. Ultima întrebare: „Ce am făcut, de fapt, cu restul 20?” I-am pus un zero și am împărțit mai departe.
@@ -112,8 +110,6 @@ Scrii 4321 ÷ 73 și spui: „Pe acesta îl știți: 59 rest 14. Mergem până l
 
 **Momentul 4. „Până la” sau „rotunjit”? (6 minute).**
 Mergeți încă doi pași la 4321 ÷ 73: 13 la 7 dă 1, rest 6; 60 − 3 = 57; 57 la 7 ar da 8, dar 10 − 24 nu se poate, deci 7. Pe tablă: 59,1917. „Dacă ți se cere până la a treia zecimală, ce scrii?” 59,191. „Dar dacă ți se cere rotunjit la trei zecimale?” Întrebi: „59,1917 e mai aproape de 59,191 sau de 59,192?” Desenezi o linie scurtă cu cele două capete; copiii pun 59,1917 mai aproape de 59,192. Arăți materialul 3, „Până la sau rotunjit”. Regula o spun copiii: „a patra e 5 sau mai mult, a treia crește”. Apoi înapoi la bani: 986 ÷ 42 până la a doua zecimală dă 23,47 (atât poate primi fiecare, în bani adevărați); rotunjit la bani, 23,48 (cel mai aproape de partea fiecăruia).
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Împarți fișa „Împărțirea după virgulă” (materialul 4). Primul rând e modelul. Ultimele două exerciții au câte o corecție și scrie pe ele. Cine termină fișa trece la exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu. Fiecare rezultat se verifică pe abac, fără virgulă: câtul fără virgulă ori împărțitorul, plus restul.
@@ -215,8 +211,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Bancherii.** Materiale: cartonașele de la materialul 5 (10 cartonașe cu o sumă de lei și un număr de copii; primele șase fără corecție, ultimele patru cu corecție, marcate „corecție!”), tabla, abacul unui copil. Tu ții cartonașul și scrii pe tablă, de exemplu, „965 lei la 41 de copii”. Jos pe cartonaș sunt, pentru tine, câtul cu trei zecimale și suma rotunjită la bani. Grupa de cinci împarte pe un rând, pe tablă, fiecare cu rolul lui:
 

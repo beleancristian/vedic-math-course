@@ -7,7 +7,7 @@ _Pentru cine predă. Tot ce îți trebuie pentru lecție e aici: ce predai, cum,
 | | |
 |---|---|
 | **Ce învață copiii** | Orice număr stă între doi vecini rotunzi. Copilul spune pe loc cu cât e peste cel de jos și cu cât e sub cel de sus, apoi alege vecinul mai apropiat. La adunare, merge întâi până la zecea rotundă și apoi adaugă restul: 38 + 5 = 40 + 3 = 43. |
-| **Ce trebuie să știe dinainte** | Zeci și unități pe abac (37 înseamnă 3 zeci și 7 unități). Regina sau bila de 5 (7 pe unități e bila de 5 și încă 2). Prietenii mari, adică perechile lui 10, spuse pe loc. Pentru sute și mii ajută regula „Toate din 9 și ultimul din 10”; dacă nu au făcut-o încă, merge și în doi pași, iar regula e scrisă mai jos, la Metoda. |
+| **Ce trebuie să știe dinainte** | Zeci și unități pe abac (37 înseamnă 3 zeci și 7 unități). Bila de 5 (7 pe unități e bila de 5 și încă 2). Prietenii mari, adică perechile lui 10, spuse pe loc. Pentru sute și mii ajută regula „Toate din 9 și ultimul din 10”; dacă nu au făcut-o încă, merge și în doi pași, iar regula e scrisă mai jos, la Metoda. |
 | **Pentru cine** | Copiii din R, T și Y. Pentru ei partea cu zecile e o încălzire: o fac repede, pe abac și din cap. Timpul se duce pe alegerea vecinului mai apropiat, pe sute și pe completarea la adunare. Lecția merge și la copiii mai mici, din S și M, doar cu zecile. |
 | **Cât durează** | Cam 40 de minute. Miile (nivelul greu) sunt pentru copiii care merg repede sau pentru ora următoare. Jocul se poate muta la începutul orei următoare. |
 | **Ce pregătești** | Abacul fiecăruia; fișa „Vecinii rotunzi”, câte una de copil; materialele 1-4 deschise pe ecranul mare sau printate; pentru joc, cartonașele decupate. Toate sunt la secțiunea 8. |
@@ -66,8 +66,6 @@ Completarea folosește a doua scriere: 38 + 5 = 40 − 2 + 5 = 40 + 3 = 43. La 3
 Întrebarea pe care și-o pune copilul: „Unul dintre numere e cu 1, 2 sau 3 sub o zece rotundă și unitățile trec peste zece? Dacă da, completez. Dacă nu, adun direct.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (6 minute).**
 „Puneți 37 pe abac. Cu cât e 37 mai mare decât 30?” Copiii se uită la tija unităților: 7. „Și câte îi mai trebuie ca să ajungă la 40?” 3, prietenul mare al lui 7. Faceți la fel cu 82, 19 și 64. Fiecare copil spune cele două propoziții, cu degetul pe tija unităților: „82: cu 2 peste 80, cu 8 sub 90.” Apoi întrebi: „Ce observați la cele două numere pe care le-ați spus de fiecare dată? 7 și 3, 2 și 8, 9 și 1.” Fac 10. „De ce?” Pentru că de la 30 la 40 sunt zece pași. Abia acum arăți materialul 1, „Vecinii rotunzi ai lui 37”, și scrii pe tablă: 37 = 30 + 7; 37 = 40 − 3.
@@ -80,8 +78,6 @@ Completarea folosește a doua scriere: 38 + 5 = 40 − 2 + 5 = 40 + 3 = 43. La 3
 
 **Momentul 4. Completarea la adunare (8 minute).**
 „Puneți 38 pe abac. Adăugați 5.” Pe abac au scos bila de 5 de pe unități și au pus o bilă pe zeci: 43. „Acum din cap. Cât îi lipsește lui 38 până la 40?” 2. „Din 5 dau 2. Câte rămân?” 3. „40 și 3?” 43. „Iese la fel ca pe abac?” Da. Scrii pe tablă: 38 + 5 = 40 + 3 = 43. Apoi 37 + 47: „Cine vrea să ajungă la 40? Cât îi trebuie?” 3. „De unde îi luăm?” Din 47, care rămâne 44. 40 + 44 = 84. Arăți materialul 3, „Întâi până la zecea rotundă”. Verificarea rapidă, cu ultima cifră: 7 + 7 = 14, deci rezultatul se termină în 4.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Fișa „Vecinii rotunzi” (materialul 5), apoi exercițiile de la secțiunea 6, în ordine: ușor, apoi mediu, apoi greu, cât ajunge fiecare. La ușor, copilul verifică din când în când pe abac. La întrebările „cât îi lipsește”, verificarea e adunarea: numărul plus ce a găsit trebuie să dea numărul rotund. Oralele le folosești între exerciții sau la final, cu toată grupa.
@@ -178,8 +174,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Magnetul.** Materiale: cartonașele de la materialul 6, printate o singură dată și decupate. Prima pagină are zecile rotunde (10, 20... 100) și sutele rotunde (100, 200... 1000); 100 apare de două ori, câte unul pentru fiecare rând. A doua pagină are 20 de numere de două cifre, a treia 20 de numere de trei cifre. Cu 5 copii ajung pentru patru ture la fiecare nivel.
 Pe jos sau pe o masă lungă așezi în rând zecile rotunde, de la 10 la 100, cu un pas între ele. Fiecare copil trage un cartonaș cu un număr de două cifre, fără să-l arate. La „Magnetul!”, fiecare merge și se așază lângă zecea care îl „trage” și spune propoziția: „37, cu 3 sub 40.” Cine are un număr terminat în 5 se așază fix între cele două zeci și spune „la mijloc, cu 5 de fiecare parte”. Tu verifici pe rând, apoi copiii schimbă cartonașele. Varianta grea: rândul cu sutele, de la 100 la 1000, și cartonașele cu trei cifre („368, cu 32 sub 400”).

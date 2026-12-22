@@ -9,7 +9,7 @@ _Pentru cine predă. Tot ce îți trebuie pentru lecție e aici: ce predai, cum,
 | **Ce învață copiii** | Să adune și să scadă din cap numere de două și trei cifre începând cu cifra cea mai mare, ca pe abac. Pe două drumuri: „corectez din mers” (țin în minte un număr care crește și îl îndrept când vine o zece de la dreapta) și „mă uit înainte” (înainte să spun o cifră, mă uit la coloana din dreapta, ca cifra spusă să fie deja cea bună). |
 | **Ce trebuie să știe dinainte** | Adunarea și scăderea pe abac cu numere de trei cifre, cu prietenii mari. Să țină în minte un număr de două-trei cifre cât mai face un calcul mic. Ajută dacă au făcut Prin adunare și prin scădere și Suma cifrelor și cercul celor nouă puncte (suma cifrelor e o verificare bună la adunare). |
 | **Pentru cine** | Copiii din R, T și Y. Pe abac lucrează de la stânga de ani de zile. Nou e că acum nu au abacul în față și că o cifră spusă cu voce tare nu se mai poate schimba. Lecția le dă obiceiul direcției pentru tot cursul: și înmulțirile de mai târziu merg tot de la stânga. |
-| **Cât durează** | Cam 40 de minute. Adunarea e miezul lecției. Scăderea (momentul 4 și nivelul greu al exercițiilor) se poate muta la începutul orei următoare. Cazul în care coloana din dreapta dă fix 9 (456 + 348) e pe fișă la exercițiul 2: cine termină repede îl ia și explică ce s-a întâmplat. |
+| **Cât durează** | Cam 40 de minute. Adunarea e miezul lecției. Scăderea (momentul 4 și nivelul greu al exercițiilor) se poate muta la începutul orei următoare. Cazul în care coloana din dreapta dă fix 9 (456 + 348) nu apare la secțiunea 6. Apare o singură dată, pe fișa copilului, la exercițiul 2. |
 | **Ce pregătești** | Abacul fiecăruia; fișa „De la stânga la dreapta”, câte una de copil (5 bucăți); materialele 1, 2, 3 și 4 deschise pe ecranul mare sau printate; pentru joc, câte o tăbliță de scris și un marker de copil (merge și o foaie A4 pusă într-o folie). Toate sunt la secțiunea 8. |
 | **Numele** | Pentru copii: Calculul de la stânga la dreapta. Pentru tine: nu are sutră proprie. E un mod de lucru: aduni și scazi pe coloane pornind de la cifra cea mai mare, iar trecerea peste zece o hotărăști înainte să spui cifra. |
 
@@ -47,9 +47,9 @@ Regula: **„cifra coloanei, plus 1 dacă vecinul din dreapta trece peste zece�
 
 **Prima coloană poate da 10 sau mai mult.** La nivelul mediu apar rezultate de patru cifre. La prima coloană spui tot ce iese: 814 + 244 începe cu 10 (8 + 2, iar zecile 1 + 4 nu trec), apoi 5, apoi 8, adică 1058.
 
-**Când vecinul dă fix 9.** 456 + 348: la zeci, 5 + 4 = 9, nu trece. Dar la unități 6 + 8 = 14 trece, iar zecile ajung la 10 și trec și ele. Deci sutele sunt 8, nu 7, și rezultatul e 804. Pe drumul „mă uit înainte”, când vecinul dă fix 9 te uiți încă o coloană mai departe. Pe drumul „corectez din mers” cazul se rezolvă singur: 7, apoi 79, apoi 79 × 10 + 14 = 804. În exercițiile din ghid cazul acesta nu apare; îl ții pentru copiii rapizi.
+**Când vecinul dă fix 9.** 456 + 348: la zeci, 5 + 4 = 9, nu trece. Dar la unități 6 + 8 = 14 trece, iar zecile ajung la 10 și trec și ele. Deci sutele sunt 8, nu 7, și rezultatul e 804. Pe drumul „mă uit înainte”, când vecinul dă fix 9 te uiți încă o coloană mai departe. Pe drumul „corectez din mers” cazul se rezolvă singur: 7, apoi 79, apoi 79 × 10 + 14 = 804. Cazul apare o singură dată, pe fișa copilului, la exercițiul 2, unde se merge pe „corectez din mers”. Privirea înainte cu două coloane o ții pentru copiii rapizi.
 
-**Scăderea, pe 813 − 345, cu privirea înainte (regula „mă uit înainte").**
+**Scăderea, pe 813 − 345, cu privirea înainte.**
 
 - Sutele: 8 − 3 = 5. Te uiți la zeci: sus e 1, jos e 4, sus e mai mic. Zecile vor lua 1 de la sute. Scrii 4.
 - Zecile: cu cel luat, 11 − 4 = 7. Te uiți la unități: sus e 3, jos e 5, sus e mai mic. Scrii 6.
@@ -78,8 +78,6 @@ Regula: **„sus minus jos, minus 1 dacă la vecinul din dreapta sus e mai mic�
 Întrebarea pe care și-o pune copilul: „Am două numere cu mai multe cifre, de mărimi apropiate? De la stânga. Adun un număr mic sau scad dintr-un număr rotund? Folosesc metoda lui.”
 
 ## 3. Desfășurarea lecției
-**Reguli comune: corecturile se fac cu exemplu anonim, la tablă, nu pe numele copilului; nimeni nu e pus să greșească în fața grupei.**
-
 
 **Momentul 1. Pornim de pe abac (7 minute).**
 „Puneți 436 pe abac. Adunați 287, de la stânga: întâi sutele.” După sute îi oprești: „Ce ați pus pe tija sutelor?” 6. „Acum zecile.” După zeci: „Uitați-vă la tija sutelor. A rămas 6?” Nu, e 7. „De unde a venit bila în plus?” Zecile au trecut peste zece. „Acum unitățile.” După unități: „S-a mai schimbat ceva în stânga?” Zecile, din 1 în 2. „Care cifră a rămas cum ați pus-o prima dată?” Doar unitățile. Arăți materialul 1, „Pe abac: 436 + 287, de la stânga”. Concluzia o spun copiii: „Cifra din stânga se mai schimbă când vine o zece de la dreapta.”
@@ -92,8 +90,6 @@ Abacul se pune deoparte. „Faceți la fel, dar în minte. Sutele?” 6. „Vin 
 
 **Momentul 4. Scăderea (7 minute).**
 „Pe abac, 813 − 345, de la stânga.” După sute: 5. După zeci: „Ce s-a întâmplat cu tija sutelor?” A scăzut: 4. „De ce?” Pe zeci aveam 1 și trebuia să scoatem 4. Am luat o bilă de la sute. „Deci la scădere, vecinul din dreapta poate cere 1.” Din cap, cu privirea înainte: „Sutele: 8 − 3 = 5. La zeci, sus e mai mic decât jos?” Da. „Atunci?” 4. Zecile: 11 − 4 = 7; la unități sus e mai mic, deci 6. Unitățile: 13 − 5 = 8. Rezultatul: 468. Arăți materialul 4. Verificarea o face un copil, prin adunare: 468 + 345 = 813. Dacă ora e prea plină, momentul acesta deschide ora următoare.
-
-_(Pauză activă, un minut: ridicați-vă, întindeți degetele.)_
 
 **Momentul 5. Exersăm (8 minute).**
 Fișa „De la stânga la dreapta” (materialul 5), apoi exercițiile de la secțiunea 6, în ordine: ușor, mediu, greu, cât ajunge fiecare. La ușor și la mediu copilul spune cu voce tare, înainte de fiecare cifră, ce vede la vecin („trece” sau „nu trece”). La adunare, verificarea se face pe abac sau cu suma cifrelor; la scădere, prin adunare. Oralele le folosești între exerciții sau la final, cu toată grupa, pe drumul „corectez din mers”.
@@ -190,8 +186,6 @@ _Răspunsurile sunt calculate automat, nu scrise de mână._
 <!-- exercitii:end -->
 
 ## 7. Jocurile
-**Reguli pentru toate jocurile:** sunt scrise pentru 5 copii și se adaptează la numărul copiilor din grupă; la varianta blândă, cine greșește primește un indiciu și continuă, fără eliminare.
-
 
 **Prima cifră câștigă.** Materiale: câte o tăbliță (sau o foaie A4 într-o folie) și un marker pentru fiecare dintre cei 5 copii. Scrii pe tablă o adunare de două numere de trei cifre. Copiii scriu doar prima cifră a rezultatului și ridică tăblița toți odată, la semnalul tău. Fiecare primă cifră corectă ia un punct. Cine a scris 8 în loc de 9 vede pe loc de ce trebuia să se uite la zeci. Apoi ceri a doua cifră, apoi a treia, tot cu tăblițele ridicate odată. După câteva runde treci la scăderi. Câștigă cine are cele mai multe puncte.
 
